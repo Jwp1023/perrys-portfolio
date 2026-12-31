@@ -1,0 +1,3921 @@
+{
+ "ticker": "GT",
+ "company": "Goodyear",
+ "side": "short",
+ "pitched": "2026-12-24",
+ "target": 1.78,
+ "authors": "Jack Perry",
+ "rating": "Consumer Discretionary / Tires",
+ "bench": "SPY",
+ "stats": [
+  [
+   "Price",
+   "$3.12"
+  ],
+  [
+   "52-week range",
+   "$2.88 - $10.62"
+  ],
+  [
+   "Market cap ($M)",
+   "$902"
+  ],
+  [
+   "Enterprise value ($M)",
+   "$7,619"
+  ],
+  [
+   "Beta",
+   "1.28"
+  ],
+  [
+   "Shares out. (M)",
+   "289"
+  ]
+ ],
+ "estimates": [
+  [
+   "$M",
+   "FY25A",
+   "FY26E",
+   "FY27E",
+   "FY28E"
+  ],
+  [
+   "Sales",
+   "18,280",
+   "17,567",
+   "17,856",
+   "18,178"
+  ],
+  [
+   "EBITDA",
+   "1,815",
+   "1,300",
+   "1,510",
+   "1,678"
+  ],
+  [
+   "EPS",
+   "$0.47",
+   "−$1.25",
+   "−$0.40",
+   "−$0.02"
+  ]
+ ],
+ "statsNote": "Price is the December 24, 2026 close. EPS is adjusted.",
+ "lede": "Goodyear's cheap debt comes due in 2028, just as wages catch up and cheaper tires cap pricing. The Street still expects a profit.",
+ "points": [
+  "2028 Maturities Reset Goodyear's Cost of Debt",
+  "Wage Inflation Eats into Fayetteville Savings",
+  "Cheaper Tires Cap Goodyear's Pricing"
+ ],
+ "writeup": [
+  {
+   "rows": [
+    {
+     "h": "Business Overview"
+    },
+    {
+     "p": "Founded in 1898, Goodyear (GT) is one of the largest tire makers, with brands such as Goodyear, Cooper, and Kelly, and 49 plants in 19 countries. Roughly 70% of units sold are replacement tires, and the Americas region accounted for roughly 60% of its over $18B in FY25 sales. With volume declining, GT has attempted to restructure the business by selling its chemical business and off-road tire segment and, most recently, announcing the closure of its Fayetteville plant. Declining sales and three guidance cuts in 2026 have worried investors, reflected in a spike in CDS spreads and a stock decline of over 60% this past year. While peers like Michelin and Bridgestone are up roughly 20%, GT has been hit hardest and is positioned to keep lagging into 2028."
+    }
+   ],
+   "side": [
+    "units"
+   ]
+  },
+  {
+   "wide": "peers"
+  },
+  {
+   "rows": [
+    {
+     "h": "Thesis 1: 2028 Maturities Reset Goodyear's Cost of Debt"
+    },
+    {
+     "p": "Goodyear will refinance its 2028 debt, leading to FY28 interest expense of ~$497M, ~15% higher than the Street, and an EPS hit of ~$0.16. Goodyear has carried significant debt for years, and its near 5x net debt-to-EBITDA ratio is starting to show up in GT's upcoming debt repayments. GT has a $1.2B debt wall in 2028. This stems from $150M of 7% senior notes due March 2028, €400M ($455M) of 2.75% senior notes due August 2028, and $619M drawn on its European revolver maturing in January 2028. With GT's cash balance at only $812M, investors are increasingly concerned about its ability to pay down or refinance this debt, as shown by its CDS at 1,075bps, while direct competitors such as Continental and Michelin are at 86bps and 37bps, respectively."
+    },
+    {
+     "p": "Although the credit market has reflected its concerns about GT's debt situation, I believe the Street has understated the impact on equity. Currently, consensus has interest expense falling from $451M in FY27 to $433M in FY28, implying GT's average borrowing cost drops from 6.8% to 6.6% in the same year its cheapest debt comes due. However, I conducted a proprietary analysis of 10 refinancings since 2023, comparing each new coupon with the old bond's yield before the deal, and found a positive correlation of 0.75. The most stressed companies, Tronox and Hertz, refinanced at roughly 49%-67% of their old bond's yield, but had to pledge collateral to get there. I forecast GT will follow suit and refinance its 2028 notes with secured debt."
+    },
+    {
+     "p": "Based on GT's 2032 notes, which yield about 17%, that range implies a coupon of 8.3%-11.4%. I use 10%, over 6 points higher than the ~3.8% GT pays on its 2028 notes today. Combined with a 1.5-point increase on the European revolver, and assuming GT refinances the revolver and 7% notes by mid-2027 and the euro notes by January 2028, this adds ~$47M to FY28 interest expense. Since GT currently gets no US tax benefit on its losses, nearly all of that falls to shareholders, a ~$0.16 hit to FY28 EPS that eats ~22% of the Street's $214M of FY28 free cash flow. On top of that, each secured refinancing puts new lenders ahead of shareholders and leaves less for the equity."
+    }
+   ],
+   "side": [
+    "wall",
+    "refi",
+    "cds"
+   ]
+  },
+  {
+   "pair": [
+    "interest",
+    "cover"
+   ]
+  },
+  {
+   "rows": [
+    {
+     "h": "Thesis 2: Wage Inflation Eats into Fayetteville Savings"
+    },
+    {
+     "p": "Goodyear will give back 15% of its $270M Fayetteville closure savings to wage increases in 2028, reducing Americas operating income by $40M and driving a $0.14 EPS decline. In July 2026, Goodyear announced the closure of its Fayetteville plant, citing the need to cut capacity and lower its cost per tire in the Americas. The closure is expected to save about $90M in 2027 and $270M a year from 2028. The Street currently has those savings almost entirely flowing into its Americas profits, with segment operating income going from $234M in FY27 to $521M in FY28. Even though that is still below the $735M GT made in FY25, the $287M jump in one year assumes almost none of the savings leak out."
+    },
+    {
+     "p": "My view on the savings effort is that we have seen this before, specifically in Germany, where GT promised $100M in EMEA savings by 2026 and booked ~$92M of it through Q1-Q3 '26, but EMEA still posted a $4M loss as $148M of higher conversion costs absorbed it. The same thing happened company-wide, with $292M of savings against $458M of conversion costs. This is more of a concern now, as more than half of GT's ~63,000 employees are unionized, and its new USW contract for its US plants kept cost-of-living adjustments after GT failed to cut profit sharing and premium pay, so wages there will rise with inflation. Many believe wage inflation will begin to ease, but my historical analysis of hiking cycles versus wage inflation peaks shows that this isn't the case. In the past 9 major hiking cycles since 1972, wage inflation peaked, at the median, roughly 12 months after rates peaked. With the Fed hiking again since September 2026, that puts peak wage pressure in 2027-28, the same time the Fayetteville savings come in. I estimate that ~15% of the $270M in Fayetteville savings will be given back to wage increases, which I see as conservative since it only assumes about 1% wage inflation on GT's estimated ~$4B labor base, compared to ~3.8% manufacturing wage growth today."
+    }
+   ],
+   "side": [
+    "costs",
+    "wages"
+   ]
+  },
+  {
+   "pair": [
+    "americas",
+    "emea"
+   ]
+  },
+  {
+   "rows": [
+    {
+     "h": "Thesis 3: Cheaper Tires Cap Goodyear's Pricing"
+    },
+    {
+     "p": "Goodyear's declining pricing power, paired with stagnant volume, will leave FY28 revenue $127M below the Street and lead to an EPS hit of ~$0.11. GT's reported revenue has fallen every quarter this year, and the only growth it has shown, +1.6% organic in Q3, came from price and mix as tire units have declined for 17 consecutive quarters. GT has leaned on a higher ASP per tire to offset this, which masks the fact that demand for its products is deteriorating. Given the competitive landscape, I believe GT isn't in a position to raise its ASP enough to offset flat volume."
+    },
+    {
+     "p": "Brands can only justify higher prices if they have a sustainable moat, and with GT's product offerings, there isn't a strong one, but they still charge as if there is. One of GT's mainstream tires, the Assurance All-Season, is priced roughly 60% higher than Chinese-owned brands in the same size, and those brands have been increasing production not only in China, but also in Southeast Asia and Mexico. With direct competitors pressuring GT's price premium, sales in the coming years will rely heavily on volume growth, which is also under pressure."
+    },
+    {
+     "p": "In March 2026, the U.S. Tire Manufacturers Association projected passenger replacement tires would grow 0.6% this year. By December, that forecast was cut to around -2%. This isn't only the case in the U.S.; replacement consumer tires in Europe also declined 1% YoY in Q3 '26."
+    },
+    {
+     "p": "This gives me conviction that volume in the Americas and EMEA will stay flat through FY28 and that ASP will only rise about 2% a year from inflation and price/mix. That puts FY28 revenue at ~$18.18B compared to the Street's ~$18.31B. Since much of GT's factory cost is fixed, I estimate flat volume costs ~$152M of sales versus my growth case, at about 22 cents of operating income per dollar, or ~$33M. That is a ~$0.11 hit to FY28 EPS."
+    }
+   ],
+   "side": [
+    "tires",
+    "revenue"
+   ]
+  },
+  {
+   "wide": "volume"
+  },
+  {
+   "cols": [
+    [
+     {
+      "h": "Risk: Goodyear Raises Price Faster than its Costs Rise"
+     },
+     {
+      "p": "If Goodyear can keep raising prices and customers are more price-inelastic than before, volume may be a headwind, but incremental margins on price increases can offset this and drive top-line and bottom-line growth for GT."
+     },
+     {
+      "p": "Mitigant: Much of the gain comes from mix, not pure pricing power, as 18-inch and larger tires rose from 39% to 44% of consumer units in a year. Management also guided Q4 raw materials to a $170M headwind against only $60M of price/mix.",
+      "strong": true
+     }
+    ],
+    [
+     {
+      "h": "Risk: Broad US Tire Import Limits Give Goodyear's US Plants Room to Raise Price and Volume"
+     },
+     {
+      "p": "Currently, US tire duties target only certain countries, like China, Thailand, and Vietnam. With the steelworkers' union requesting a Section 201 investigation in September, there's the possibility of restrictions on all tire imports into the U.S."
+     },
+     {
+      "p": "Mitigant: No investigation has been opened yet, and Goodyear imports tires too, with tariffs and other costs already a $48M headwind in Q3. It also doesn't change the $1.22B of debt due in 2028.",
+      "strong": true
+     }
+    ]
+   ]
+  },
+  {
+   "rows": [
+    {
+     "h": "Valuation"
+    },
+    {
+     "p": "Together, my theses take FY28 EPS from ~$0.40 to -$0.02, vs. the Street's $0.48. With EPS near zero, I valued GT on an EV/EBITDA basis and used a compressed 3.75x multiple, below the ~4.0x it trades at today (FY28 EBITDA, year-end 2027 net debt). My EBITDA is in line with the Street, but higher interest from refinancing means less of it reaches shareholders, with interest coverage of 3.4x vs. the Street's 3.9x. Applying this multiple to my FY28 EBITDA of $1,678M and subtracting the projected $5.6B of net debt and $160M of minority interest, I reached a target share price of $1.78, roughly 43% below the current $3.12."
+    }
+   ],
+   "side": [
+    "target"
+   ]
+  },
+  {
+   "pair": [
+    "bridge",
+    "eps"
+   ]
+  },
+  {
+   "table": [
+    [
+     "Company",
+     "Ticker",
+     "Price",
+     "Mkt cap ($M)",
+     "EV ($M)",
+     "EV/Sales",
+     "EV/EBITDA",
+     "P/E",
+     "ND/EBITDA"
+    ],
+    [
+     "Lear",
+     "LEA",
+     "$102.22",
+     "4,930.0",
+     "6,989.2",
+     "0.29x",
+     "3.90x",
+     "6.21x",
+     "1.15x"
+    ],
+    [
+     "Adient",
+     "ADNT",
+     "$15.01",
+     "1,120.0",
+     "2,774.0",
+     "0.19x",
+     "3.05x",
+     "5.56x",
+     "1.82x"
+    ],
+    [
+     "BorgWarner",
+     "BWA",
+     "$50.01",
+     "10,040.0",
+     "11,440.0",
+     "0.79x",
+     "5.12x",
+     "8.59x",
+     "0.63x"
+    ],
+    [
+     "Dana",
+     "DAN",
+     "$22.45",
+     "2,190.0",
+     "3,585.0",
+     "0.35x",
+     "2.63x",
+     "6.87x",
+     "1.02x"
+    ],
+    [
+     "Aptiv",
+     "APTV",
+     "$37.58",
+     "7,610.0",
+     "11,443.0",
+     "0.86x",
+     "4.89x",
+     "6.22x",
+     "1.64x"
+    ],
+    [
+     "Michelin",
+     "ML FP",
+     "$35.47",
+     "23,468.8",
+     "29,993.6",
+     "1.02x",
+     "5.73x",
+     "11.26x",
+     "1.25x"
+    ],
+    [
+     "Bridgestone",
+     "5108 JP",
+     "$27.21",
+     "33,215.7",
+     "32,968.5",
+     "1.09x",
+     "5.66x",
+     "13.54x",
+     "−0.04x"
+    ],
+    [
+     "Continental",
+     "CON GR",
+     "$84.25",
+     "16,798.6",
+     "24,648.9",
+     "1.59x",
+     "8.00x",
+     "11.88x",
+     "2.55x"
+    ],
+    [
+     "Pirelli",
+     "PIRC IM",
+     "$6.92",
+     "7,483.3",
+     "9,899.6",
+     "1.30x",
+     "5.87x",
+     "12.36x",
+     "1.43x"
+    ],
+    [
+     "Goodyear",
+     "GT",
+     "$3.12",
+     "901.7",
+     "7,699.7",
+     "0.43x",
+     "5.40x",
+     "NM",
+     "4.76x"
+    ],
+    [
+     "High",
+     "",
+     "$102.22",
+     "33,215.7",
+     "32,968.5",
+     "1.59x",
+     "8.00x",
+     "13.54x",
+     "2.55x"
+    ],
+    [
+     "Low",
+     "",
+     "$6.92",
+     "1,120.0",
+     "2,774.0",
+     "0.19x",
+     "2.63x",
+     "5.56x",
+     "−0.04x"
+    ],
+    [
+     "Mean",
+     "",
+     "$42.35",
+     "11,872.9",
+     "14,860.2",
+     "0.83x",
+     "4.98x",
+     "9.16x",
+     "1.27x"
+    ],
+    [
+     "Median",
+     "",
+     "$35.47",
+     "7,610.0",
+     "11,440.0",
+     "0.86x",
+     "5.12x",
+     "8.59x",
+     "1.25x"
+    ]
+   ],
+   "cls": "comps",
+   "self": 10,
+   "title": "Comparable companies",
+   "cap": "Sales, EBITDA and EPS are next twelve months. High, low, mean and median exclude Goodyear."
+  }
+ ],
+ "figs": {
+  "peers": {
+   "type": "lines",
+   "title": "Goodyear fell while tire peers rose",
+   "sub": "Share price, start = 100. Each in its own currency.",
+   "legend": [
+    [
+     "Goodyear",
+     "var(--c1)",
+     "ln"
+    ],
+    [
+     "Michelin",
+     "var(--c3)",
+     "ln"
+    ],
+    [
+     "Bridgestone",
+     "var(--c4)",
+     "ln"
+    ],
+    [
+     "Continental",
+     "var(--c2)",
+     "ln"
+    ],
+    [
+     "Pirelli",
+     "var(--mute)",
+     "ln"
+    ]
+   ],
+   "dates": true,
+   "ends": true,
+   "x": [
+    "2025-12-29",
+    "2025-12-30",
+    "2025-12-31",
+    "2026-01-02",
+    "2026-01-05",
+    "2026-01-06",
+    "2026-01-07",
+    "2026-01-08",
+    "2026-01-09",
+    "2026-01-12",
+    "2026-01-13",
+    "2026-01-14",
+    "2026-01-15",
+    "2026-01-16",
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-13",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-20",
+    "2026-03-23",
+    "2026-03-24",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-27",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-04-01",
+    "2026-04-02",
+    "2026-04-06",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-10",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-16",
+    "2026-04-17",
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-01",
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12",
+    "2026-06-15",
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-06",
+    "2026-07-07",
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-10",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-20",
+    "2026-07-21",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24",
+    "2026-07-27",
+    "2026-07-28",
+    "2026-07-29",
+    "2026-07-30",
+    "2026-07-31",
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-07",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-21",
+    "2026-08-24",
+    "2026-08-25",
+    "2026-08-26",
+    "2026-08-27",
+    "2026-08-28",
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-18",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-24",
+    "2026-09-25",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "series": [
+    {
+     "name": "Goodyear",
+     "color": "var(--c1)",
+     "v": [
+      100.0,
+      101.7,
+      99.55,
+      101.36,
+      100.45,
+      105.23,
+      103.3,
+      104.09,
+      104.89,
+      103.98,
+      103.75,
+      102.5,
+      105.91,
+      103.3,
+      101.93,
+      106.48,
+      108.52,
+      109.2,
+      108.52,
+      108.52,
+      107.39,
+      109.2,
+      106.93,
+      106.02,
+      113.18,
+      116.14,
+      116.14,
+      119.77,
+      119.55,
+      103.41,
+      107.73,
+      106.14,
+      107.27,
+      100.68,
+      101.02,
+      99.66,
+      101.59,
+      99.09,
+      99.89,
+      96.25,
+      96.02,
+      93.75,
+      93.75,
+      89.89,
+      90.91,
+      88.41,
+      85.23,
+      83.75,
+      80.8,
+      82.73,
+      80.34,
+      77.05,
+      76.59,
+      76.59,
+      72.73,
+      72.27,
+      69.89,
+      72.16,
+      72.5,
+      73.3,
+      75.23,
+      73.18,
+      71.48,
+      75.34,
+      76.25,
+      75.57,
+      77.05,
+      76.14,
+      80.11,
+      80.23,
+      80.68,
+      79.89,
+      77.73,
+      76.48,
+      74.89,
+      80.23,
+      82.05,
+      81.25,
+      80.57,
+      80.11,
+      80.23,
+      81.14,
+      80.8,
+      80.11,
+      80.45,
+      80.45,
+      77.95,
+      80.45,
+      82.95,
+      77.95,
+      73.98,
+      67.61,
+      66.59,
+      66.02,
+      65.8,
+      64.09,
+      63.75,
+      63.64,
+      63.41,
+      66.7,
+      66.93,
+      68.52,
+      69.2,
+      70.45,
+      69.32,
+      67.73,
+      67.05,
+      65.91,
+      64.32,
+      64.89,
+      65.91,
+      67.05,
+      66.7,
+      68.07,
+      72.73,
+      74.89,
+      71.7,
+      70.0,
+      70.34,
+      67.84,
+      67.05,
+      71.48,
+      73.18,
+      77.73,
+      75.45,
+      75.0,
+      73.41,
+      74.89,
+      78.75,
+      79.77,
+      73.86,
+      75.45,
+      77.39,
+      75.45,
+      75.68,
+      76.59,
+      80.68,
+      82.84,
+      82.27,
+      82.84,
+      84.66,
+      79.89,
+      81.93,
+      80.8,
+      83.64,
+      82.73,
+      80.45,
+      78.98,
+      79.89,
+      81.7,
+      78.86,
+      76.82,
+      73.18,
+      68.52,
+      69.2,
+      68.64,
+      70.23,
+      69.43,
+      68.75,
+      67.39,
+      68.07,
+      66.36,
+      67.84,
+      68.18,
+      70.45,
+      71.14,
+      69.89,
+      72.16,
+      71.25,
+      68.07,
+      70.57,
+      69.43,
+      71.02,
+      66.48,
+      65.34,
+      62.95,
+      61.02,
+      60.45,
+      59.66,
+      58.64,
+      58.52,
+      57.39,
+      57.05,
+      62.39,
+      60.68,
+      57.61,
+      58.3,
+      57.05,
+      56.82,
+      56.48,
+      57.16,
+      55.0,
+      53.18,
+      52.95,
+      53.3,
+      53.98,
+      53.18,
+      51.02,
+      51.82,
+      49.77,
+      50.23,
+      48.75,
+      47.16,
+      48.18,
+      48.86,
+      50.34,
+      48.52,
+      48.98,
+      49.89,
+      50.11,
+      50.34,
+      48.75,
+      50.45,
+      50.45,
+      51.7,
+      50.57,
+      49.55,
+      47.5,
+      45.68,
+      45.68,
+      45.8,
+      46.82,
+      46.36,
+      43.75,
+      41.93,
+      41.02,
+      39.77,
+      41.82,
+      41.93,
+      40.68,
+      39.43,
+      39.43,
+      38.86,
+      35.8,
+      37.61,
+      39.66,
+      37.05,
+      35.34,
+      37.95,
+      38.41,
+      38.98,
+      36.59,
+      35.57,
+      34.43,
+      33.86,
+      33.98,
+      35.45,
+      34.43,
+      33.07
+     ]
+    },
+    {
+     "name": "Michelin",
+     "color": "var(--c3)",
+     "v": [
+      100.0,
+      100.25,
+      100.32,
+      101.56,
+      102.06,
+      103.83,
+      103.93,
+      104.54,
+      105.49,
+      106.52,
+      106.73,
+      106.73,
+      107.41,
+      106.56,
+      105.14,
+      107.37,
+      111.13,
+      110.28,
+      108.75,
+      109.25,
+      109.85,
+      111.06,
+      111.09,
+      111.45,
+      114.35,
+      118.28,
+      116.76,
+      116.87,
+      116.02,
+      115.8,
+      114.71,
+      120.3,
+      122.18,
+      120.48,
+      118.99,
+      118.71,
+      118.6,
+      119.63,
+      121.79,
+      121.55,
+      121.05,
+      121.9,
+      116.65,
+      112.12,
+      113.11,
+      111.06,
+      109.96,
+      106.63,
+      109.5,
+      109.85,
+      106.09,
+      105.1,
+      104.32,
+      105.78,
+      105.56,
+      101.77,
+      100.82,
+      101.63,
+      102.41,
+      103.72,
+      103.54,
+      102.76,
+      102.66,
+      103.44,
+      105.99,
+      105.21,
+      105.21,
+      103.54,
+      108.22,
+      107.34,
+      107.9,
+      107.02,
+      108.5,
+      108.61,
+      110.17,
+      114.88,
+      114.25,
+      113.25,
+      112.9,
+      113.82,
+      113.18,
+      113.61,
+      111.55,
+      110.38,
+      109.28,
+      109.28,
+      109.28,
+      110.52,
+      113.86,
+      113.54,
+      112.83,
+      112.86,
+      111.84,
+      111.84,
+      112.47,
+      110.99,
+      110.38,
+      109.11,
+      110.31,
+      110.56,
+      111.66,
+      107.55,
+      110.6,
+      109.85,
+      111.66,
+      111.23,
+      112.86,
+      112.3,
+      112.83,
+      112.97,
+      112.65,
+      113.78,
+      114.99,
+      114.25,
+      117.43,
+      118.99,
+      119.56,
+      118.07,
+      118.36,
+      118.25,
+      115.77,
+      118.96,
+      120.09,
+      119.81,
+      118.36,
+      119.6,
+      120.48,
+      123.03,
+      124.42,
+      124.2,
+      121.26,
+      121.37,
+      123.56,
+      123.07,
+      121.12,
+      122.4,
+      124.63,
+      124.45,
+      123.49,
+      124.24,
+      124.06,
+      122.32,
+      121.93,
+      123.71,
+      122.11,
+      121.69,
+      122.25,
+      123.92,
+      123.18,
+      122.68,
+      120.52,
+      121.08,
+      122.47,
+      121.83,
+      122.86,
+      122.64,
+      123.53,
+      122.71,
+      122.5,
+      120.55,
+      120.8,
+      122.18,
+      122.64,
+      124.31,
+      123.28,
+      124.52,
+      121.69,
+      123.25,
+      124.03,
+      123.6,
+      122.01,
+      123.49,
+      124.59,
+      122.82,
+      119.63,
+      118.78,
+      118.57,
+      118.11,
+      117.12,
+      117.58,
+      118.85,
+      117.22,
+      118.18,
+      120.41,
+      119.24,
+      118.71,
+      119.77,
+      119.74,
+      120.16,
+      119.6,
+      117.29,
+      117.01,
+      118.04,
+      119.42,
+      118.96,
+      117.22,
+      118.39,
+      118.0,
+      120.09,
+      119.95,
+      120.8,
+      119.31,
+      116.76,
+      117.79,
+      109.36,
+      111.45,
+      110.81,
+      112.83,
+      112.65,
+      112.69,
+      113.78,
+      112.97,
+      115.63,
+      114.92,
+      117.79,
+      118.14,
+      117.65,
+      118.92,
+      119.49,
+      119.17,
+      119.63,
+      119.45,
+      117.75,
+      114.56,
+      114.17,
+      112.4,
+      110.6,
+      111.59,
+      110.63,
+      110.28,
+      110.52,
+      110.38,
+      110.91,
+      111.69,
+      114.1,
+      114.78,
+      114.88,
+      114.92,
+      116.34,
+      113.11,
+      113.71,
+      114.03,
+      114.42,
+      113.29,
+      112.15,
+      112.97,
+      114.56,
+      116.02,
+      116.73
+     ]
+    },
+    {
+     "name": "Bridgestone",
+     "color": "var(--c4)",
+     "v": [
+      100.0,
+      98.87,
+      98.87,
+      98.87,
+      99.32,
+      99.92,
+      99.86,
+      97.33,
+      97.81,
+      97.81,
+      97.92,
+      98.31,
+      98.59,
+      99.55,
+      98.17,
+      98.28,
+      99.8,
+      99.75,
+      97.97,
+      98.4,
+      97.5,
+      97.33,
+      98.06,
+      98.2,
+      99.92,
+      102.0,
+      103.29,
+      105.23,
+      105.66,
+      105.91,
+      105.91,
+      105.63,
+      107.4,
+      100.87,
+      102.76,
+      104.19,
+      101.86,
+      101.86,
+      103.15,
+      104.87,
+      105.43,
+      106.81,
+      104.05,
+      100.62,
+      98.06,
+      97.97,
+      97.78,
+      95.13,
+      96.03,
+      96.85,
+      96.12,
+      94.26,
+      92.94,
+      92.49,
+      94.34,
+      92.04,
+      92.04,
+      91.36,
+      92.52,
+      94.03,
+      93.5,
+      93.58,
+      92.07,
+      91.92,
+      94.74,
+      93.39,
+      93.05,
+      94.23,
+      97.55,
+      96.71,
+      96.79,
+      95.16,
+      95.81,
+      96.15,
+      95.98,
+      94.82,
+      96.23,
+      96.48,
+      95.13,
+      93.22,
+      92.43,
+      92.88,
+      93.47,
+      93.47,
+      91.87,
+      90.91,
+      90.91,
+      90.91,
+      90.91,
+      93.02,
+      92.4,
+      92.8,
+      92.12,
+      93.08,
+      96.23,
+      95.3,
+      93.7,
+      95.08,
+      93.39,
+      93.61,
+      93.22,
+      94.57,
+      94.34,
+      95.44,
+      96.88,
+      96.2,
+      95.75,
+      97.27,
+      95.98,
+      95.1,
+      96.51,
+      96.68,
+      96.15,
+      94.54,
+      95.55,
+      98.85,
+      97.86,
+      98.59,
+      97.5,
+      96.65,
+      95.5,
+      94.65,
+      96.37,
+      97.41,
+      96.34,
+      95.95,
+      95.72,
+      98.62,
+      101.46,
+      102.36,
+      101.74,
+      100.51,
+      100.42,
+      100.7,
+      102.62,
+      103.52,
+      104.25,
+      104.92,
+      104.92,
+      106.3,
+      106.05,
+      105.43,
+      104.56,
+      108.55,
+      109.12,
+      115.93,
+      113.96,
+      111.56,
+      110.13,
+      109.23,
+      110.3,
+      112.24,
+      118.15,
+      121.55,
+      121.55,
+      118.99,
+      116.18,
+      116.29,
+      115.31,
+      114.63,
+      112.86,
+      115.05,
+      115.84,
+      116.4,
+      116.32,
+      116.12,
+      116.38,
+      115.73,
+      116.63,
+      117.22,
+      115.31,
+      114.43,
+      111.45,
+      106.84,
+      105.77,
+      106.3,
+      106.27,
+      105.21,
+      105.23,
+      104.53,
+      106.61,
+      104.95,
+      104.95,
+      104.95,
+      104.95,
+      106.95,
+      108.02,
+      107.82,
+      107.2,
+      108.92,
+      108.1,
+      106.36,
+      107.74,
+      107.48,
+      107.79,
+      109.23,
+      110.1,
+      110.1,
+      111.2,
+      111.87,
+      112.61,
+      113.59,
+      113.76,
+      113.2,
+      112.69,
+      112.38,
+      112.13,
+      113.59,
+      112.89,
+      110.21,
+      110.86,
+      112.18,
+      113.48,
+      113.48,
+      112.83,
+      119.75,
+      115.5,
+      120.09,
+      119.36,
+      116.88,
+      121.53,
+      123.86,
+      124.23,
+      124.37,
+      122.76,
+      122.59,
+      119.25,
+      119.25,
+      121.3,
+      123.38,
+      121.5,
+      121.19,
+      121.47,
+      122.51,
+      123.19,
+      122.88,
+      123.8,
+      122.62,
+      122.4,
+      123.61,
+      121.13,
+      123.35,
+      123.49,
+      122.06,
+      120.54,
+      121.41,
+      122.14,
+      123.89,
+      122.45
+     ]
+    },
+    {
+     "name": "Continental",
+     "color": "var(--c2)",
+     "v": [
+      100.0,
+      100.89,
+      100.89,
+      101.84,
+      100.53,
+      101.01,
+      101.13,
+      102.43,
+      103.06,
+      102.61,
+      100.48,
+      100.86,
+      100.33,
+      98.13,
+      96.35,
+      95.64,
+      98.13,
+      99.47,
+      99.61,
+      99.76,
+      98.81,
+      99.61,
+      98.93,
+      100.77,
+      100.95,
+      106.74,
+      105.02,
+      105.08,
+      106.29,
+      106.38,
+      105.4,
+      108.46,
+      109.62,
+      108.55,
+      109.38,
+      108.49,
+      109.0,
+      107.13,
+      110.93,
+      110.96,
+      110.24,
+      108.55,
+      104.81,
+      99.85,
+      99.41,
+      97.48,
+      94.3,
+      90.32,
+      95.16,
+      95.1,
+      91.72,
+      92.28,
+      92.07,
+      93.11,
+      91.75,
+      85.24,
+      85.81,
+      88.69,
+      88.3,
+      89.82,
+      89.34,
+      88.98,
+      88.21,
+      88.48,
+      93.14,
+      93.14,
+      93.14,
+      91.63,
+      97.77,
+      96.29,
+      96.73,
+      94.48,
+      96.41,
+      94.92,
+      95.37,
+      100.48,
+      98.99,
+      97.83,
+      96.17,
+      98.46,
+      97.45,
+      96.2,
+      95.46,
+      94.27,
+      95.28,
+      95.28,
+      90.86,
+      92.55,
+      100.83,
+      103.5,
+      104.93,
+      102.73,
+      102.2,
+      102.23,
+      102.76,
+      100.8,
+      101.1,
+      97.54,
+      98.52,
+      97.95,
+      99.79,
+      102.46,
+      106.56,
+      106.12,
+      105.94,
+      104.99,
+      108.17,
+      105.14,
+      102.61,
+      101.96,
+      101.87,
+      101.45,
+      101.75,
+      103.56,
+      107.33,
+      109.17,
+      109.53,
+      107.96,
+      106.47,
+      109.06,
+      107.75,
+      109.29,
+      109.65,
+      107.66,
+      105.11,
+      107.13,
+      107.39,
+      111.07,
+      110.36,
+      108.19,
+      104.69,
+      106.74,
+      108.17,
+      108.17,
+      106.53,
+      107.6,
+      107.63,
+      107.3,
+      105.91,
+      106.65,
+      105.58,
+      102.79,
+      104.04,
+      105.26,
+      107.1,
+      105.02,
+      106.98,
+      106.68,
+      107.42,
+      105.76,
+      101.81,
+      101.07,
+      101.4,
+      101.01,
+      102.2,
+      101.6,
+      104.6,
+      103.0,
+      102.73,
+      100.8,
+      99.67,
+      100.8,
+      102.11,
+      103.12,
+      103.62,
+      104.33,
+      102.55,
+      103.92,
+      105.88,
+      105.2,
+      102.58,
+      104.25,
+      106.24,
+      105.67,
+      103.44,
+      104.96,
+      104.69,
+      103.33,
+      101.78,
+      103.71,
+      105.02,
+      100.3,
+      102.49,
+      103.86,
+      103.65,
+      102.7,
+      102.43,
+      102.08,
+      101.4,
+      99.64,
+      100.06,
+      101.1,
+      102.43,
+      105.31,
+      104.36,
+      101.1,
+      102.64,
+      101.84,
+      104.04,
+      104.07,
+      104.25,
+      103.89,
+      102.2,
+      101.93,
+      100.56,
+      99.58,
+      98.78,
+      100.06,
+      99.64,
+      99.29,
+      101.13,
+      98.84,
+      100.5,
+      99.38,
+      104.54,
+      105.08,
+      104.42,
+      107.63,
+      109.12,
+      110.39,
+      110.3,
+      109.53,
+      107.75,
+      105.4,
+      107.54,
+      105.64,
+      103.24,
+      105.43,
+      102.11,
+      101.28,
+      104.96,
+      104.6,
+      105.76,
+      106.24,
+      109.23,
+      109.53,
+      109.62,
+      110.81,
+      112.74,
+      110.48,
+      111.52,
+      113.0,
+      113.18,
+      112.11,
+      111.22,
+      112.38,
+      113.6,
+      115.14,
+      116.86
+     ]
+    },
+    {
+     "name": "Pirelli",
+     "color": "var(--mute)",
+     "v": [
+      100.0,
+      100.45,
+      100.45,
+      100.86,
+      101.72,
+      105.56,
+      104.43,
+      105.21,
+      105.66,
+      106.31,
+      108.75,
+      110.19,
+      110.02,
+      108.82,
+      106.69,
+      107.72,
+      110.63,
+      111.32,
+      108.78,
+      108.47,
+      106.17,
+      109.85,
+      108.85,
+      108.3,
+      107.27,
+      110.5,
+      110.15,
+      108.95,
+      108.92,
+      109.78,
+      108.27,
+      110.63,
+      109.54,
+      107.44,
+      108.47,
+      107.62,
+      108.16,
+      106.93,
+      109.74,
+      109.71,
+      110.98,
+      109.33,
+      106.42,
+      102.71,
+      102.95,
+      100.14,
+      100.89,
+      97.46,
+      99.79,
+      101.06,
+      98.08,
+      98.56,
+      97.98,
+      98.97,
+      98.52,
+      95.13,
+      95.23,
+      97.87,
+      98.83,
+      100.82,
+      100.17,
+      100.99,
+      101.2,
+      101.27,
+      103.16,
+      102.61,
+      102.61,
+      102.06,
+      106.6,
+      105.4,
+      105.49,
+      104.03,
+      103.43,
+      101.46,
+      103.43,
+      106.09,
+      105.49,
+      103.34,
+      101.8,
+      102.06,
+      101.37,
+      103.0,
+      101.37,
+      99.31,
+      100.34,
+      100.34,
+      99.74,
+      100.86,
+      105.83,
+      105.75,
+      107.2,
+      106.69,
+      104.46,
+      104.97,
+      106.0,
+      105.83,
+      103.52,
+      102.14,
+      103.0,
+      104.03,
+      103.6,
+      105.92,
+      107.55,
+      107.63,
+      108.23,
+      105.49,
+      107.12,
+      105.23,
+      103.77,
+      102.92,
+      104.2,
+      104.8,
+      104.72,
+      105.75,
+      108.15,
+      111.49,
+      110.29,
+      110.29,
+      109.95,
+      110.21,
+      108.58,
+      110.63,
+      111.92,
+      112.18,
+      112.26,
+      113.46,
+      114.24,
+      118.01,
+      119.55,
+      118.87,
+      114.92,
+      114.58,
+      118.01,
+      117.75,
+      116.81,
+      117.15,
+      117.5,
+      119.47,
+      112.61,
+      113.29,
+      112.44,
+      111.15,
+      110.89,
+      110.03,
+      111.41,
+      111.58,
+      111.66,
+      113.21,
+      114.41,
+      113.72,
+      112.09,
+      112.78,
+      112.35,
+      111.23,
+      110.21,
+      111.58,
+      114.07,
+      114.84,
+      113.98,
+      111.92,
+      112.69,
+      112.52,
+      113.81,
+      115.27,
+      115.61,
+      116.72,
+      113.81,
+      113.89,
+      114.15,
+      112.18,
+      111.15,
+      112.61,
+      113.12,
+      111.58,
+      109.09,
+      107.8,
+      109.01,
+      108.06,
+      108.15,
+      108.32,
+      109.69,
+      109.69,
+      111.06,
+      112.78,
+      111.32,
+      111.75,
+      111.15,
+      111.66,
+      113.12,
+      114.92,
+      113.04,
+      112.69,
+      113.72,
+      115.35,
+      114.41,
+      113.12,
+      112.86,
+      113.72,
+      114.58,
+      114.75,
+      115.35,
+      115.61,
+      113.81,
+      113.04,
+      113.38,
+      113.89,
+      112.69,
+      113.55,
+      113.98,
+      113.64,
+      112.86,
+      112.35,
+      114.84,
+      113.72,
+      115.95,
+      114.92,
+      116.64,
+      116.72,
+      114.92,
+      115.61,
+      117.5,
+      117.5,
+      115.87,
+      111.49,
+      111.41,
+      110.12,
+      107.46,
+      109.09,
+      108.15,
+      107.46,
+      108.06,
+      107.98,
+      108.15,
+      107.98,
+      108.15,
+      107.8,
+      107.46,
+      107.03,
+      108.58,
+      107.12,
+      106.52,
+      109.18,
+      108.58,
+      107.38,
+      107.12,
+      107.12,
+      108.75,
+      109.52,
+      110.89
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Month end",
+     "Goodyear",
+     "Michelin",
+     "Bridgestone",
+     "Continental",
+     "Pirelli"
+    ],
+    [
+     "2025-12-31",
+     "100",
+     "100",
+     "99",
+     "101",
+     "100"
+    ],
+    [
+     "2026-01-30",
+     "107",
+     "111",
+     "98",
+     "99",
+     "109"
+    ],
+    [
+     "2026-02-27",
+     "94",
+     "122",
+     "107",
+     "109",
+     "109"
+    ],
+    [
+     "2026-03-31",
+     "75",
+     "103",
+     "92",
+     "88",
+     "101"
+    ],
+    [
+     "2026-04-30",
+     "80",
+     "109",
+     "92",
+     "95",
+     "100"
+    ],
+    [
+     "2026-05-29",
+     "69",
+     "112",
+     "97",
+     "106",
+     "108"
+    ],
+    [
+     "2026-06-30",
+     "75",
+     "120",
+     "96",
+     "107",
+     "113"
+    ],
+    [
+     "2026-07-31",
+     "79",
+     "124",
+     "112",
+     "107",
+     "113"
+    ],
+    [
+     "2026-08-31",
+     "71",
+     "124",
+     "117",
+     "106",
+     "114"
+    ],
+    [
+     "2026-09-30",
+     "56",
+     "120",
+     "109",
+     "100",
+     "115"
+    ],
+    [
+     "2026-10-30",
+     "49",
+     "113",
+     "112",
+     "99",
+     "112"
+    ],
+    [
+     "2026-11-30",
+     "39",
+     "110",
+     "121",
+     "105",
+     "108"
+    ],
+    [
+     "2026-12-23",
+     "33",
+     "117",
+     "122",
+     "117",
+     "111"
+    ]
+   ],
+   "png": "images/gt-peers.png"
+  },
+  "wall": {
+   "type": "bars",
+   "title": "$1.2B of debt comes due in 2028",
+   "sub": "$ in millions",
+   "fmt": "usdM",
+   "values": true,
+   "hi": 950,
+   "x": [
+    "Mar-27",
+    "Jan-28",
+    "Mar-28",
+    "Aug-28",
+    "Jul-29"
+   ],
+   "legend": [
+    [
+     "Due in 2028, $1,224M",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Other years",
+     "var(--b2)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Due",
+     "color": "var(--c1)",
+     "v": [
+      118,
+      619,
+      150,
+      455,
+      850
+     ]
+    }
+   ],
+   "colors": [
+    "var(--b2)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--b2)"
+   ],
+   "notes": [
+    "7.625% notes",
+    "Drawn on the European revolver",
+    "7% senior notes",
+    "2.75% senior notes, €400M",
+    null
+   ],
+   "rule": {
+    "v": 812,
+    "label": "Cash $812M"
+   },
+   "table": [
+    [
+     "Due",
+     "$M",
+     "Debt"
+    ],
+    [
+     "Mar-27",
+     "118",
+     "7.625% notes"
+    ],
+    [
+     "Jan-28",
+     "619",
+     "Drawn on the European revolver"
+    ],
+    [
+     "Mar-28",
+     "150",
+     "7% senior notes"
+    ],
+    [
+     "Aug-28",
+     "455",
+     "2.75% senior notes, €400M"
+    ],
+    [
+     "Jul-29",
+     "850",
+     ""
+    ]
+   ],
+   "png": "images/gt-wall.png"
+  },
+  "refi": {
+   "type": "scatter",
+   "title": "Stressed borrowers refinanced below their old yield, with collateral",
+   "sub": "New coupon against the old bond's yield before the deal",
+   "xr": [
+    5,
+    21
+   ],
+   "yr": [
+    5,
+    14
+   ],
+   "xl": "Old bond yield before the deal",
+   "same": "Coupon = old yield",
+   "legend": [
+    [
+     "Secured",
+     "var(--c1)"
+    ],
+    [
+     "Unsecured",
+     "radial-gradient(var(--card) 45%,var(--c1) 50%)"
+    ],
+    [
+     "Goodyear (my assumption)",
+     "var(--c2)",
+     "sq"
+    ]
+   ],
+   "items": [
+    {
+     "x": 6.5,
+     "y": 8,
+     "open": true,
+     "name": "Unsecured refinancing"
+    },
+    {
+     "x": 7,
+     "y": 8,
+     "open": true,
+     "name": "Unsecured refinancing"
+    },
+    {
+     "x": 7.4,
+     "y": 7.75,
+     "open": true,
+     "name": "Unsecured refinancing"
+    },
+    {
+     "x": 8.4,
+     "y": 8,
+     "open": true,
+     "name": "Unsecured refinancing"
+    },
+    {
+     "x": 8.3,
+     "y": 8.5,
+     "open": false,
+     "name": "Secured refinancing"
+    },
+    {
+     "x": 10,
+     "y": 10.25,
+     "open": false,
+     "name": "Secured refinancing"
+    },
+    {
+     "x": 9.5,
+     "y": 8,
+     "open": false,
+     "name": "Secured refinancing"
+    },
+    {
+     "x": 7.4,
+     "y": 6.375,
+     "open": false,
+     "name": "Secured refinancing"
+    },
+    {
+     "x": 18.8,
+     "y": 9.125,
+     "open": false,
+     "name": "Tronox, secured",
+     "label": "Tronox",
+     "below": true
+    },
+    {
+     "x": 18.9,
+     "y": 12.625,
+     "open": false,
+     "name": "Hertz, secured",
+     "label": "Hertz",
+     "below": false
+    },
+    {
+     "x": 17,
+     "y": 10,
+     "me": true,
+     "name": "Goodyear, my assumption",
+     "label": "GT"
+    }
+   ],
+   "table": [
+    [
+     "Deal",
+     "Old yield",
+     "New coupon"
+    ],
+    [
+     "Unsecured",
+     "6.5%",
+     "8%"
+    ],
+    [
+     "Unsecured",
+     "7.0%",
+     "8%"
+    ],
+    [
+     "Unsecured",
+     "7.4%",
+     "7.75%"
+    ],
+    [
+     "Unsecured",
+     "8.4%",
+     "8%"
+    ],
+    [
+     "Secured",
+     "8.3%",
+     "8.5%"
+    ],
+    [
+     "Secured",
+     "10.0%",
+     "10.25%"
+    ],
+    [
+     "Secured",
+     "9.5%",
+     "8%"
+    ],
+    [
+     "Secured",
+     "7.4%",
+     "6.375%"
+    ],
+    [
+     "Tronox",
+     "18.8%",
+     "9.125%"
+    ],
+    [
+     "Hertz",
+     "18.9%",
+     "12.625%"
+    ],
+    [
+     "Goodyear (mine)",
+     "17.0%",
+     "10.0%"
+    ]
+   ],
+   "note": "10 refinancings since 2023, plus Goodyear.",
+   "png": "images/gt-refi.png"
+  },
+  "cds": {
+   "type": "hbars",
+   "title": "The credit market already sees the risk",
+   "sub": "Credit default swap spread, basis points",
+   "fmt": "bps",
+   "items": [
+    {
+     "name": "Goodyear",
+     "v": 1075,
+     "color": "var(--c1)",
+     "kind": "CDS"
+    },
+    {
+     "name": "Continental",
+     "v": 86,
+     "color": "var(--b2)",
+     "kind": "CDS"
+    },
+    {
+     "name": "Michelin",
+     "v": 37,
+     "color": "var(--b2)",
+     "kind": "CDS"
+    }
+   ],
+   "table": [
+    [
+     "Company",
+     "CDS, bps"
+    ],
+    [
+     "Goodyear",
+     "1,075"
+    ],
+    [
+     "Continental",
+     "86"
+    ],
+    [
+     "Michelin",
+     "37"
+    ]
+   ],
+   "png": "images/gt-cds.png"
+  },
+  "costs": {
+   "type": "bars",
+   "title": "Conversion costs have outrun savings",
+   "sub": "$ in millions, first nine months of 2026",
+   "fmt": "usdM",
+   "values": true,
+   "hi": 500,
+   "x": [
+    "Company",
+    "EMEA"
+   ],
+   "legend": [
+    [
+     "Savings",
+     "var(--b2)",
+     "sq"
+    ],
+    [
+     "Higher conversion costs",
+     "var(--c1)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Savings",
+     "color": "var(--b2)",
+     "v": [
+      292,
+      92
+     ]
+    },
+    {
+     "name": "Higher conversion costs",
+     "color": "var(--c1)",
+     "v": [
+      458,
+      148
+     ]
+    }
+   ],
+   "notes": [
+    "Costs $166M above savings",
+    "Costs $56M above savings"
+   ],
+   "table": [
+    [
+     "9M 2026, $M",
+     "Savings",
+     "Conversion costs"
+    ],
+    [
+     "Company",
+     "292",
+     "458"
+    ],
+    [
+     "EMEA",
+     "92",
+     "148"
+    ]
+   ],
+   "png": "images/gt-costs.png"
+  },
+  "wages": {
+   "type": "bars",
+   "title": "Wage inflation has usually peaked after rates",
+   "sub": "Months from the peak in rates to the peak in wage inflation",
+   "fmt": "mo",
+   "values": true,
+   "lo": -18,
+   "hi": 28,
+   "x": [
+    "1972",
+    "1977",
+    "1983",
+    "1988",
+    "1994",
+    "1999",
+    "2004",
+    "2015*",
+    "2022"
+   ],
+   "series": [
+    {
+     "name": "Wage peak",
+     "color": "var(--c1)",
+     "v": [
+      8,
+      12,
+      -7,
+      19,
+      23,
+      -12,
+      22,
+      12,
+      6
+     ]
+    }
+   ],
+   "colors": [
+    "var(--c1)",
+    "var(--c1)",
+    "var(--mute)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--mute)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--c1)"
+   ],
+   "labels": [
+    "+8",
+    "+12",
+    "−7",
+    "+19",
+    "+23",
+    "−12",
+    "+22",
+    "+12",
+    "+6"
+   ],
+   "notes": [
+    "Wages peaked 8 months after rates",
+    "Wages peaked 12 months after rates",
+    "Wages peaked 7 months before rates",
+    "Wages peaked 19 months after rates",
+    "Wages peaked 23 months after rates",
+    "Wages peaked 12 months before rates",
+    "Wages peaked 22 months after rates",
+    "Wages peaked 12 months after rates",
+    "Wages peaked 6 months after rates"
+   ],
+   "rule": {
+    "v": 12
+   },
+   "legend": [
+    [
+     "Median, 12 months after",
+     "var(--c2)",
+     "ln"
+    ]
+   ],
+   "table": [
+    [
+     "Hiking cycle",
+     "Months"
+    ],
+    [
+     "1972",
+     "+8"
+    ],
+    [
+     "1977",
+     "+12"
+    ],
+    [
+     "1983",
+     "−7"
+    ],
+    [
+     "1988",
+     "+19"
+    ],
+    [
+     "1994",
+     "+23"
+    ],
+    [
+     "1999",
+     "−12"
+    ],
+    [
+     "2004",
+     "+22"
+    ],
+    [
+     "2015*",
+     "+12"
+    ],
+    [
+     "2022",
+     "+6"
+    ]
+   ],
+   "note": "*2015 cycle's wage peak is April 2020 (COVID).",
+   "png": "images/gt-wages.png"
+  },
+  "tires": {
+   "type": "hbars",
+   "title": "Goodyear-owned brands charge more for the same size",
+   "sub": "List price per tire, size 225/65R17",
+   "fmt": "usd",
+   "legend": [
+    [
+     "Goodyear-owned",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Chinese-owned",
+     "var(--c2)",
+     "sq"
+    ]
+   ],
+   "items": [
+    {
+     "name": "Goodyear Assurance Finesse",
+     "short": "Assurance Finesse",
+     "v": 185.9,
+     "color": "var(--c1)",
+     "kind": "List price",
+     "note": "73% above the Chinese-owned average"
+    },
+    {
+     "name": "Kelly Touring A/S",
+     "short": "Kelly Touring A/S",
+     "v": 176.01,
+     "color": "var(--c1)",
+     "kind": "List price",
+     "note": "64% above the Chinese-owned average"
+    },
+    {
+     "name": "Goodyear Assurance All-Season",
+     "short": "Assurance All-Season",
+     "v": 174.99,
+     "color": "var(--c1)",
+     "kind": "List price",
+     "note": "63% above the Chinese-owned average"
+    },
+    {
+     "name": "Cooper ProControl",
+     "short": "Cooper ProControl",
+     "v": 174.99,
+     "color": "var(--c1)",
+     "kind": "List price",
+     "note": "63% above the Chinese-owned average"
+    },
+    {
+     "name": "Cooper Endeavor Plus",
+     "short": "Cooper Endeavor Plus",
+     "v": 159.99,
+     "color": "var(--c1)",
+     "kind": "List price",
+     "note": "49% above the Chinese-owned average"
+    },
+    {
+     "name": "Kelly Touring Plus",
+     "short": "Kelly Touring Plus",
+     "v": 131.96,
+     "color": "var(--c1)",
+     "kind": "List price",
+     "note": "23% above the Chinese-owned average"
+    },
+    {
+     "name": "Westlake",
+     "short": "Westlake",
+     "v": 112.96,
+     "color": "var(--c2)",
+     "kind": "List price",
+     "note": "Chinese-owned"
+    },
+    {
+     "name": "Sailun",
+     "short": "Sailun",
+     "v": 110.96,
+     "color": "var(--c2)",
+     "kind": "List price",
+     "note": "Chinese-owned"
+    },
+    {
+     "name": "Prinx",
+     "short": "Prinx",
+     "v": 98.96,
+     "color": "var(--c2)",
+     "kind": "List price",
+     "note": "Chinese-owned"
+    }
+   ],
+   "table": [
+    [
+     "Tire",
+     "List price"
+    ],
+    [
+     "Goodyear Assurance Finesse",
+     "$185.90"
+    ],
+    [
+     "Kelly Touring A/S",
+     "$176.01"
+    ],
+    [
+     "Goodyear Assurance All-Season",
+     "$174.99"
+    ],
+    [
+     "Cooper ProControl",
+     "$174.99"
+    ],
+    [
+     "Cooper Endeavor Plus",
+     "$159.99"
+    ],
+    [
+     "Kelly Touring Plus",
+     "$131.96"
+    ],
+    [
+     "Westlake",
+     "$112.96"
+    ],
+    [
+     "Sailun",
+     "$110.96"
+    ],
+    [
+     "Prinx",
+     "$98.96"
+    ]
+   ],
+   "png": "images/gt-tires.png"
+  },
+  "volume": {
+   "type": "bars",
+   "title": "Tire volume has fallen every quarter since 1Q-24",
+   "sub": "Effect on sales against the same quarter a year earlier, $ in millions",
+   "fmt": "usdM",
+   "lo": -450,
+   "hi": 220,
+   "x": [
+    "1Q24",
+    "2Q24",
+    "3Q24",
+    "4Q24",
+    "1Q25",
+    "2Q25",
+    "3Q25",
+    "4Q25",
+    "1Q26",
+    "2Q26",
+    "3Q26"
+   ],
+   "legend": [
+    [
+     "Tire volume",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Price and product mix",
+     "var(--b2)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Tire volume",
+     "color": "var(--c1)",
+     "v": [
+      -187,
+      -216,
+      -333,
+      -164,
+      -156,
+      -157,
+      -227,
+      -129,
+      -408,
+      -177,
+      -75
+     ]
+    },
+    {
+     "name": "Price and product mix",
+     "color": "var(--b2)",
+     "v": [
+      -162,
+      -134,
+      -3,
+      -50,
+      53,
+      93,
+      61,
+      163,
+      37,
+      70,
+      153
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Quarter",
+     "Volume, $M",
+     "Price and mix, $M"
+    ],
+    [
+     "1Q24",
+     "−187",
+     "−162"
+    ],
+    [
+     "2Q24",
+     "−216",
+     "−134"
+    ],
+    [
+     "3Q24",
+     "−333",
+     "−3"
+    ],
+    [
+     "4Q24",
+     "−164",
+     "−50"
+    ],
+    [
+     "1Q25",
+     "−156",
+     "53"
+    ],
+    [
+     "2Q25",
+     "−157",
+     "93"
+    ],
+    [
+     "3Q25",
+     "−227",
+     "61"
+    ],
+    [
+     "4Q25",
+     "−129",
+     "163"
+    ],
+    [
+     "1Q26",
+     "−408",
+     "37"
+    ],
+    [
+     "2Q26",
+     "−177",
+     "70"
+    ],
+    [
+     "3Q26",
+     "−75",
+     "153"
+    ]
+   ],
+   "png": "images/gt-volume.png"
+  },
+  "bridge": {
+   "type": "bars",
+   "title": "Three theses take FY28 EPS below zero",
+   "fmt": "usd",
+   "values": true,
+   "lo": -0.08,
+   "hi": 0.54,
+   "x": [
+    "Before theses",
+    "Refinancing",
+    "Wages",
+    "Pricing",
+    "Other",
+    "My FY28",
+    "Street"
+   ],
+   "short": [
+    "Before",
+    "Refi",
+    "Wages",
+    "Pricing",
+    "Other",
+    "Mine",
+    "Street"
+   ],
+   "series": [
+    {
+     "name": "FY28 EPS",
+     "color": "var(--c1)",
+     "v": [
+      0.4,
+      -0.16,
+      -0.14,
+      -0.11,
+      -0.01,
+      -0.02,
+      0.48
+     ]
+    }
+   ],
+   "from": [
+    0,
+    0.4,
+    0.24,
+    0.1,
+    -0.01,
+    0,
+    0
+   ],
+   "level": [
+    0.4,
+    0.24,
+    0.1,
+    -0.01,
+    -0.02,
+    null
+   ],
+   "colors": [
+    "var(--b2)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--b4)",
+    "var(--c2)"
+   ],
+   "notes": [
+    "My FY28 EPS without the three theses",
+    "Thesis 1",
+    "Thesis 2",
+    "Thesis 3",
+    null,
+    null,
+    "FactSet consensus"
+   ],
+   "table": [
+    [
+     "FY28 EPS",
+     "$"
+    ],
+    [
+     "Before theses",
+     "$0.40"
+    ],
+    [
+     "Refinancing",
+     "−$0.16"
+    ],
+    [
+     "Wages",
+     "−$0.14"
+    ],
+    [
+     "Pricing",
+     "−$0.11"
+    ],
+    [
+     "Other",
+     "−$0.01"
+    ],
+    [
+     "My FY28",
+     "−$0.02"
+    ],
+    [
+     "Street",
+     "$0.48"
+    ]
+   ],
+   "png": "images/gt-bridge.png"
+  },
+  "target": {
+   "type": "heat",
+   "title": "Price target by FY28 EBITDA and multiple",
+   "sub": "Price $3.12: red = below it, blue = at or above. Target $1.78 (3.75x, $1,678M).",
+   "cols": [
+    3.25,
+    3.5,
+    3.75,
+    4,
+    4.25
+   ],
+   "rows": [
+    1511,
+    1594,
+    1678,
+    1762,
+    1846
+   ],
+   "cells": [
+    [
+     0,
+     0,
+     0,
+     0.9,
+     2.21
+    ],
+    [
+     0,
+     0,
+     0.69,
+     2.07,
+     3.44
+    ],
+    [
+     0,
+     0.32,
+     1.78,
+     3.23,
+     4.68
+    ],
+    [
+     0,
+     1.34,
+     2.86,
+     4.39,
+     5.91
+    ],
+    [
+     0.76,
+     2.36,
+     3.95,
+     5.55,
+     7.15
+    ]
+   ],
+   "row": 2,
+   "col": 2,
+   "price": 3.12,
+   "year": "FY28",
+   "cents": true,
+   "note": "Rows are my FY28 EBITDA, from 10% lower to 10% higher.",
+   "png": "images/gt-target.png"
+  },
+  "units": {
+   "type": "bars",
+   "title": "Tire units keep falling from the year before",
+   "sub": "Tire units, millions",
+   "fmt": "one",
+   "x": [
+    "1Q24",
+    "2Q24",
+    "3Q24",
+    "4Q24",
+    "1Q25",
+    "2Q25",
+    "3Q25",
+    "4Q25",
+    "1Q26",
+    "2Q26",
+    "3Q26"
+   ],
+   "series": [
+    {
+     "name": "Tires sold, millions",
+     "color": "var(--c1)",
+     "v": [
+      40.4,
+      40.1,
+      42.5,
+      43.6,
+      38.5,
+      37.9,
+      40,
+      42.3,
+      34,
+      36.5,
+      38.6
+     ]
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    null,
+    null,
+    "Down 4.7% on the year before",
+    "Down 5.5% on the year before",
+    "Down 5.9% on the year before",
+    "Down 3.0% on the year before",
+    "Down 11.7% on the year before",
+    "Down 3.7% on the year before",
+    "Down 3.5% on the year before"
+   ],
+   "table": [
+    [
+     "Quarter",
+     "Units, millions",
+     "Change"
+    ],
+    [
+     "1Q24",
+     "40.4",
+     ""
+    ],
+    [
+     "2Q24",
+     "40.1",
+     ""
+    ],
+    [
+     "3Q24",
+     "42.5",
+     ""
+    ],
+    [
+     "4Q24",
+     "43.6",
+     ""
+    ],
+    [
+     "1Q25",
+     "38.5",
+     "−4.7%"
+    ],
+    [
+     "2Q25",
+     "37.9",
+     "−5.5%"
+    ],
+    [
+     "3Q25",
+     "40.0",
+     "−5.9%"
+    ],
+    [
+     "4Q25",
+     "42.3",
+     "−3.0%"
+    ],
+    [
+     "1Q26",
+     "34.0",
+     "−11.7%"
+    ],
+    [
+     "2Q26",
+     "36.5",
+     "−3.7%"
+    ],
+    [
+     "3Q26",
+     "38.6",
+     "−3.5%"
+    ]
+   ],
+   "png": "images/gt-units.png"
+  },
+  "interest": {
+   "type": "bars",
+   "title": "I expect interest to rise in 2028. Street has it falling.",
+   "sub": "Interest expense, $ in millions. Lighter bars are estimates.",
+   "fmt": "usdM",
+   "hi": 600,
+   "x": [
+    "FY23",
+    "FY24",
+    "FY25",
+    "FY26E",
+    "FY27E",
+    "FY28E"
+   ],
+   "legend": [
+    [
+     "Actual and my estimate",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Street",
+     "var(--c2)",
+     "ln"
+    ]
+   ],
+   "series": [
+    {
+     "name": "My estimate",
+     "color": "var(--c1)",
+     "v": [
+      532,
+      522,
+      445,
+      425,
+      456.0,
+      497.0
+     ],
+     "est": 3
+    },
+    {
+     "name": "Street",
+     "color": "var(--c2)",
+     "v": [
+      null,
+      null,
+      null,
+      null,
+      451,
+      433
+     ],
+     "kind": "tick"
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    "15% above Street"
+   ],
+   "table": [
+    [
+     "",
+     "Actual or mine, $M",
+     "Street, $M"
+    ],
+    [
+     "FY23",
+     "532",
+     ""
+    ],
+    [
+     "FY24",
+     "522",
+     ""
+    ],
+    [
+     "FY25",
+     "445",
+     ""
+    ],
+    [
+     "FY26E",
+     "425",
+     ""
+    ],
+    [
+     "FY27E",
+     "456",
+     "451"
+    ],
+    [
+     "FY28E",
+     "497",
+     "433"
+    ]
+   ],
+   "png": "images/gt-interest.png"
+  },
+  "americas": {
+   "type": "bars",
+   "title": "Street has Americas profit more than doubling in 2028",
+   "sub": "Americas segment operating income, $ in millions. Lighter bars are Street estimates.",
+   "fmt": "usdM",
+   "values": true,
+   "hi": 1000,
+   "x": [
+    "FY23",
+    "FY24",
+    "FY25",
+    "9M26",
+    "FY27E",
+    "FY28E"
+   ],
+   "series": [
+    {
+     "name": "Street",
+     "color": "var(--c1)",
+     "v": [
+      749,
+      933,
+      735,
+      123,
+      234,
+      521
+     ],
+     "est": 4
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    null,
+    "First nine months only",
+    null,
+    "A $287M jump in one year"
+   ],
+   "table": [
+    [
+     "",
+     "$M"
+    ],
+    [
+     "FY23",
+     "749"
+    ],
+    [
+     "FY24",
+     "933"
+    ],
+    [
+     "FY25",
+     "735"
+    ],
+    [
+     "9M26",
+     "123"
+    ],
+    [
+     "FY27E (Street)",
+     "234"
+    ],
+    [
+     "FY28E (Street)",
+     "521"
+    ]
+   ],
+   "png": "images/gt-americas.png"
+  },
+  "emea": {
+   "type": "bars",
+   "title": "EMEA lost $4M in the first nine months of 2026",
+   "sub": "EMEA segment operating income, $ in millions",
+   "fmt": "usdM",
+   "lo": -40,
+   "hi": 130,
+   "values": true,
+   "x": [
+    "1Q24",
+    "2Q24",
+    "3Q24",
+    "4Q24",
+    "1Q25",
+    "2Q25",
+    "3Q25",
+    "4Q25",
+    "1Q26",
+    "2Q26",
+    "3Q26"
+   ],
+   "series": [
+    {
+     "name": "EMEA",
+     "color": "var(--c1)",
+     "v": [
+      1,
+      30,
+      23,
+      38,
+      -5,
+      -25,
+      30,
+      114,
+      1,
+      -17,
+      12
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Quarter",
+     "$M"
+    ],
+    [
+     "1Q24",
+     "1"
+    ],
+    [
+     "2Q24",
+     "30"
+    ],
+    [
+     "3Q24",
+     "23"
+    ],
+    [
+     "4Q24",
+     "38"
+    ],
+    [
+     "1Q25",
+     "−5"
+    ],
+    [
+     "2Q25",
+     "−25"
+    ],
+    [
+     "3Q25",
+     "30"
+    ],
+    [
+     "4Q25",
+     "114"
+    ],
+    [
+     "1Q26",
+     "1"
+    ],
+    [
+     "2Q26",
+     "−17"
+    ],
+    [
+     "3Q26",
+     "12"
+    ]
+   ],
+   "png": "images/gt-emea.png"
+  },
+  "revenue": {
+   "type": "bars",
+   "title": "My sales fall below Street in 2028",
+   "sub": "$ in millions. Lighter bars are estimates.",
+   "fmt": "usdM",
+   "x": [
+    "1Q25",
+    "2Q25",
+    "3Q25",
+    "4Q25",
+    "1Q26",
+    "2Q26",
+    "3Q26",
+    "4Q26E",
+    "1Q27E",
+    "2Q27E",
+    "3Q27E",
+    "4Q27E",
+    "1Q28E",
+    "2Q28E",
+    "3Q28E",
+    "4Q28E"
+   ],
+   "legend": [
+    [
+     "Actual and my estimate",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Street",
+     "var(--c2)",
+     "ln"
+    ]
+   ],
+   "series": [
+    {
+     "name": "My estimate",
+     "color": "var(--c1)",
+     "v": [
+      4253,
+      4465,
+      4645,
+      4917,
+      3881,
+      4250,
+      4540,
+      4896.0,
+      3940.0,
+      4322.0,
+      4610.0,
+      4984.0,
+      4009.0,
+      4401.0,
+      4690.0,
+      5079.0
+     ],
+     "est": 7
+    },
+    {
+     "name": "Street",
+     "color": "var(--c2)",
+     "v": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      4801,
+      3943,
+      4300,
+      4527,
+      4796,
+      4170,
+      4565,
+      4876,
+      5149
+     ],
+     "kind": "tick"
+    }
+   ],
+   "table": [
+    [
+     "Quarter",
+     "Actual or mine, $M",
+     "Street, $M"
+    ],
+    [
+     "1Q25",
+     "4,253",
+     ""
+    ],
+    [
+     "2Q25",
+     "4,465",
+     ""
+    ],
+    [
+     "3Q25",
+     "4,645",
+     ""
+    ],
+    [
+     "4Q25",
+     "4,917",
+     ""
+    ],
+    [
+     "1Q26",
+     "3,881",
+     ""
+    ],
+    [
+     "2Q26",
+     "4,250",
+     ""
+    ],
+    [
+     "3Q26",
+     "4,540",
+     ""
+    ],
+    [
+     "4Q26E",
+     "4,896",
+     "4,801"
+    ],
+    [
+     "1Q27E",
+     "3,940",
+     "3,943"
+    ],
+    [
+     "2Q27E",
+     "4,322",
+     "4,300"
+    ],
+    [
+     "3Q27E",
+     "4,610",
+     "4,527"
+    ],
+    [
+     "4Q27E",
+     "4,984",
+     "4,796"
+    ],
+    [
+     "1Q28E",
+     "4,009",
+     "4,170"
+    ],
+    [
+     "2Q28E",
+     "4,401",
+     "4,565"
+    ],
+    [
+     "3Q28E",
+     "4,690",
+     "4,876"
+    ],
+    [
+     "4Q28E",
+     "5,079",
+     "5,149"
+    ]
+   ],
+   "png": "images/gt-revenue.png"
+  },
+  "eps": {
+   "type": "bars",
+   "title": "Street expects a profit in 2028. I don't.",
+   "sub": "Adjusted EPS. Lighter bars are estimates.",
+   "fmt": "usd",
+   "values": true,
+   "lo": -1.75,
+   "hi": 0.8,
+   "x": [
+    "FY25",
+    "FY26E",
+    "FY27E",
+    "FY28E"
+   ],
+   "legend": [
+    [
+     "Actual and my estimate",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Street",
+     "var(--c2)",
+     "ln"
+    ]
+   ],
+   "series": [
+    {
+     "name": "My estimate",
+     "color": "var(--c1)",
+     "v": [
+      0.47,
+      -1.25,
+      -0.4,
+      -0.02
+     ],
+     "est": 1
+    },
+    {
+     "name": "Street",
+     "color": "var(--c2)",
+     "v": [
+      null,
+      -1.39,
+      -0.24,
+      0.48
+     ],
+     "kind": "tick"
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Actual or mine",
+     "Street"
+    ],
+    [
+     "FY25",
+     "$0.47",
+     ""
+    ],
+    [
+     "FY26E",
+     "−$1.25",
+     "−$1.39"
+    ],
+    [
+     "FY27E",
+     "−$0.40",
+     "−$0.24"
+    ],
+    [
+     "FY28E",
+     "−$0.02",
+     "$0.48"
+    ]
+   ],
+   "png": "images/gt-eps.png"
+  },
+  "cover": {
+   "type": "bars",
+   "title": "Interest coverage ends 2028 below Street",
+   "sub": "EBITDA divided by interest expense. Lighter bars are estimates.",
+   "fmt": "x1",
+   "values": true,
+   "hi": 5,
+   "x": [
+    "FY25",
+    "FY26E",
+    "FY27E",
+    "FY28E"
+   ],
+   "legend": [
+    [
+     "Actual and my estimate",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Street",
+     "var(--c2)",
+     "ln"
+    ]
+   ],
+   "series": [
+    {
+     "name": "My estimate",
+     "color": "var(--c1)",
+     "v": [
+      4.1,
+      3.1,
+      3.3,
+      3.4
+     ],
+     "est": 1
+    },
+    {
+     "name": "Street",
+     "color": "var(--c2)",
+     "v": [
+      null,
+      null,
+      3.2,
+      3.9
+     ],
+     "kind": "tick"
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Actual or mine",
+     "Street"
+    ],
+    [
+     "FY25",
+     "4.1x",
+     ""
+    ],
+    [
+     "FY26E",
+     "3.1x",
+     ""
+    ],
+    [
+     "FY27E",
+     "3.3x",
+     "3.2x"
+    ],
+    [
+     "FY28E",
+     "3.4x",
+     "3.9x"
+    ]
+   ],
+   "png": "images/gt-cover.png"
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2026-02-09",
+   "afterClose": true,
+   "title": "Q4 2025 results",
+   "note": "Sales were $4.9B on 42.3M tires, and management warned of a hard first quarter. The stock had its worst day of the year."
+  },
+  {
+   "date": "2026-05-06",
+   "afterClose": true,
+   "title": "Q1 2026 results",
+   "note": "Segment operating income halved to $95M, and that included a $46M tariff benefit. Tire units fell 12%."
+  },
+  {
+   "date": "2026-06-01",
+   "title": "$1.05B of 2032 notes priced",
+   "note": "Unsecured, at 8.875%, to repay the 2027 notes. These are the 2032 notes that now yield about 17%."
+  },
+  {
+   "date": "2026-07-21",
+   "title": "Fayetteville closure announced",
+   "note": "About 1,750 jobs, with $90M of savings expected in 2027 and $270M a year from 2028. Cash costs are $190M to $210M."
+  },
+  {
+   "date": "2026-08-05",
+   "afterClose": true,
+   "title": "Q2 2026 results",
+   "note": "Segment operating income fell to $36M from $159M, and the adjusted loss was $0.61 a share."
+  },
+  {
+   "date": "2026-08-24",
+   "title": "USW contract ratified",
+   "note": "The union approved it on Sunday, August 23. It kept cost-of-living adjustments and runs to April 2029."
+  },
+  {
+   "date": "2026-09-14",
+   "title": "USW asks for a Section 201 case on tires",
+   "note": "The union asked the U.S. Trade Representative to request an investigation of tire imports. This is the second risk in the write-up."
+  },
+  {
+   "date": "2026-11-04",
+   "afterClose": true,
+   "title": "Q3 2026 results",
+   "note": "Sales fell 2.3% to $4.54B and the adjusted loss was $0.11 a share, both short of consensus. Q4 raw materials were guided to a $170M headwind."
+  },
+  {
+   "date": "2026-11-24",
+   "title": "JPMorgan downgrade",
+   "note": "Cut to Neutral from Overweight, with the target down to $4 from $9 and its FY28 earnings estimate cut 37%."
+  },
+  {
+   "date": "2027-02-09",
+   "title": "Q4 2026 results and FY27 framework",
+   "note": "I model $4.90B of sales and a $0.14 adjusted loss, against $4.80B of sales on the Street. I will be watching what management says about the 2028 maturities, and how much of the Fayetteville savings it expects to keep. The company has not confirmed the date.",
+   "estimated": true
+  },
+  {
+   "date": "2027-03-15",
+   "title": "7.625% notes mature",
+   "note": "The last $118M due in 2027. The $1.2B wall in 2028 is next."
+  },
+  {
+   "date": "2027-05-31",
+   "when": "First half of 2027",
+   "title": "Full transformation plan",
+   "note": "Management has promised a plan with sources and uses of cash. Asset sales or new equity would change the refinancing picture, so this is the main event that could go against me.",
+   "estimated": true
+  },
+  {
+   "date": "2027-07-31",
+   "when": "Mid-2027",
+   "title": "Revolver and 7% notes refinanced",
+   "note": "My assumption. I use 10% on the notes and 1.5 points more on the European revolver. The new coupon, and whether it is secured, is the first direct test of thesis 1.",
+   "estimated": true
+  },
+  {
+   "date": "2027-12-31",
+   "when": "Year-end 2027",
+   "title": "Fayetteville closes",
+   "note": "Management expects the closure to be substantially complete. The full $270M of savings is due from 2028, when I expect about 15% of it to go to wages.",
+   "estimated": true
+  },
+  {
+   "date": "2028-01-14",
+   "title": "European revolver matures",
+   "note": "$619M drawn. I also assume the euro notes are refinanced by January 2028."
+  },
+  {
+   "date": "2028-03-15",
+   "title": "7% notes mature",
+   "note": "$150M."
+  },
+  {
+   "date": "2028-08-15",
+   "title": "2.75% euro notes mature",
+   "note": "€400M, about $455M. This is the cheapest debt in the wall, so it adds the most interest when it is replaced."
+  }
+ ],
+ "commentary": [
+  {
+   "side": "for",
+   "from": "agency",
+   "point": 1,
+   "who": "Fitch Ratings",
+   "where": "Downgrade to B+ from BB-, stable outlook",
+   "date": "2026-11-02",
+   "text": "Falling volume has outrun the cost cuts. Fitch sees debt above 5.5 times EBITDA at the end of 2026 and still at or above 4 times through 2028, with free cash flow negative through 2027."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 1,
+   "who": "CFO Scott Deakin",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-11-05",
+   "text": "The business will use $300M to $400M of cash in 2026, about $200M of it on restructuring. Cash on hand was about $812M. The 2028 maturities did not come up on the call."
+  },
+  {
+   "side": "for",
+   "from": "investor",
+   "point": 1,
+   "who": "Daniel James, Seeking Alpha",
+   "where": "Article, rated Hold",
+   "date": "2026-09-08",
+   "text": "Interest absorbs most of the operating profit and the company is still burning cash, so the case for the stock rests on a recovery in 2028. The shares were near $6.25."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 2,
+   "who": "CFO Scott Deakin",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-11-05",
+   "text": "Goodyear Forward added $90M in Q3, but inflation took $69M, unabsorbed fixed costs $61M and other operating costs $40M. He expects about $70M more general inflation in Q4."
+  },
+  {
+   "side": "for",
+   "from": "sellside",
+   "point": 2,
+   "who": "Jose Asumendi, JPMorgan",
+   "where": "Downgrade to Neutral, target cut to $4 from $9",
+   "date": "2026-11-24",
+   "text": "He wants to see the new restructuring plan before counting on better earnings and cash flow. He cut his FY27 earnings estimate by 6% and FY28 by 37%."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 3,
+   "who": "CEO Mark Stewart",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-11-05",
+   "text": "Competition is intense, demand is uneven and shoppers are trading down to cheaper tires. The company’s plans do not assume volume recovers."
+  },
+  {
+   "side": "for",
+   "from": "sellside",
+   "point": 3,
+   "who": "Morgan Stanley",
+   "where": "Underweight, target cut to $4.40, reported by Simply Wall St",
+   "date": "2026-11-20",
+   "text": "Volume is weak in both EMEA and the Americas, and pressure on price and mix should weigh on the stock."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 1,
+   "who": "CFO Scott Deakin",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-11-05",
+   "text": "Total liquidity is about $4.5B once undrawn credit lines are counted, and net debt fell by nearly $700M in a year to $6.6B. He expects cash use to turn positive after Q4 2026."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 2,
+   "who": "CEO Mark Stewart",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-11-05",
+   "text": "Fayetteville is on track to close by the end of 2027 and to add $270M to operating income by 2028. Goodyear Forward has already delivered more than $1.6B."
+  },
+  {
+   "side": "against",
+   "from": "investor",
+   "point": 2,
+   "who": "Dhierin Bechai, The Aerospace Forum",
+   "where": "Seeking Alpha, upgraded to Strong Buy from Sell",
+   "date": "2026-11-10",
+   "text": "Plant closures should add $285M to $290M a year by 2028, with positive free cash flow and lower debt by then. His target is $7.87, which already takes half off the upside for demand and cost risk."
+  },
+  {
+   "side": "against",
+   "from": "sellside",
+   "point": 2,
+   "who": "TD Cowen",
+   "where": "Buy, target cut to $6, reported by Simply Wall St",
+   "date": "2026-11-20",
+   "text": "There is still upside from the turnaround if management delivers on its cost and portfolio goals."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 3,
+   "who": "CFO Scott Deakin",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-11-05",
+   "text": "Price and mix added $105M to Q3 operating income and should add about $60M in Q4, helped by recent price increases."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 3,
+   "who": "CEO Mark Stewart",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-11-05",
+   "text": "Goodyear’s U.S. consumer replacement tires grew by low single digits while the industry fell about 1%. New EU duties on Chinese tires should also ease some of the pressure from imports."
+  }
+ ]
+}

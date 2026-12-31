@@ -1,0 +1,33 @@
+{
+ "name": "Perry's Portfolio",
+ "sample": false,
+ "headline": "The stocks I've pitched, and how they did",
+ "intro": "Open any one for the write-up, the chart since I pitched it, and what people on both sides are saying.",
+ "about": "I am an undergraduate student at Indiana University and love exploring the markets and the opportunities that are within it. I hope you enjoy my work!",
+ "pitches": [
+  "GT",
+  "DOCN",
+  "HSY",
+  "CAVA",
+  "VLO",
+  "RH",
+  "POWL"
+ ],
+ "social": [
+  [
+   "LinkedIn",
+   "https://www.linkedin.com/in/perry-jack"
+  ]
+ ],
+ "contact": [
+  [
+   "perryjw@iu.edu",
+   "mailto:perryjw@iu.edu"
+  ]
+ ],
+ "disclaimer": "For information only. Nothing on this site is investment advice, and the author may hold positions in the securities discussed.",
+ "exit": {
+  "trail": 5,
+  "set": "2026-12-31"
+ }
+}

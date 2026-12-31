@@ -1,0 +1,2592 @@
+{
+ "ticker": "RH",
+ "company": "Restoration Hardware",
+ "side": "long",
+ "pitched": "2026-09-09",
+ "target": 189,
+ "authors": "Jack Perry",
+ "rating": "Consumer Discretionary / Retail",
+ "bench": "SPY",
+ "closed": "2026-10-05",
+ "pickedExit": true,
+ "stats": [
+  [
+   "Price",
+   "$139.37"
+  ],
+  [
+   "52-week range",
+   "$112.85 - $251.00"
+  ],
+  [
+   "Market cap ($M)",
+   "$2,640"
+  ],
+  [
+   "Shares out. (M)",
+   "19.79"
+  ],
+  [
+   "TTM P/E",
+   "27.5x"
+  ],
+  [
+   "Forward P/E, consensus",
+   "24.5x"
+  ],
+  [
+   "Implied upside",
+   "36%"
+  ]
+ ],
+ "estimates": [
+  [
+   "",
+   "FY25",
+   "FY26E, Street",
+   "FY26E, mine"
+  ],
+  [
+   "Net income ($M)",
+   "125",
+   "",
+   ""
+  ],
+  [
+   "EPS",
+   "",
+   "$4.73",
+   "$7.73"
+  ],
+  [
+   "Revenue growth",
+   "",
+   "5.6%",
+   "13.9%"
+  ]
+ ],
+ "statsNote": "As of the September 9, 2026 close.",
+ "lede": "RH is poised for an EPS beat driven by geographic movements within retirees, consumer spending continuing to increase, and growing interest expense reductions to drive a high EPS growth in 2026.",
+ "points": [
+  "Relocation from Baby Boomer Retirement",
+  "Consumer Spending and Economic Growth",
+  "Interest Expense Reduction"
+ ],
+ "writeup": [
+  {
+   "rows": [
+    {
+     "h": "Business Overview"
+    },
+    {
+     "p": "RH (NASDAQ: RH), formerly known as Restoration Hardware, is a luxury home furnishings and lifestyle brand and a leader in the luxury interiors industry. RH’s business model includes both unique immersive gallery stores where customers can view RH products in realistic room settings and Sourcebooks, which offer a comprehensive digital platform. This has allowed the brand to build on its core U.S. presence and expand into international markets."
+    },
+    {
+     "p": "RH has traditionally operated through two primary style brands since its company realignment in 2012: RH Interiors and RH Modern. Following the recent introduction of RH Estates, the new design concept added 165 items to the RH product line, with a focus on traditional luxury design. This has allowed the brand to continue to offer a refreshed product portfolio to its growing base of U.S. and European luxury consumers."
+    }
+   ],
+   "side": [
+    "eps"
+   ]
+  },
+  {
+   "wide": "peers"
+  },
+  {
+   "rows": [
+    {
+     "h": "Catalyst 1: Relocation from Baby Boomer Retirement"
+    },
+    {
+     "p": "This increase in revenue stems from the Baby Boomer generation (ages 62-80) nearing retirement, which explains the labor force participation rate falling to 61.5%. This translates to an estimated 5.9 million Baby Boomers projected to retire by 2032. Out of this cohort, roughly 38% of retirees move once retired, translating to 2.24 million Baby Boomers set to move over the next five years. This movement can be explained by retirees’ preference to shift to a more ideal geographic location and/or home size post-employment. Additionally, the trend toward downsizing would offset the current higher mortgage rates with cheaper home purchases.",
+     "lead": "I project RH to deliver ~$478 million in luxury furniture sales to the retiring Baby Boomer generation, driven by retirement-related moving trends. I am 20% above Street on the retirement spending metric, translating to $0.24 EPS above Street expectations."
+    },
+    {
+     "p": "With an average house size for Baby Boomers of 1,725 sq ft., an average of $137.50 spent per sq ft. on luxury furniture, and an estimated 15% furniture replacement rate, an average of $35,578 will be spent per Baby Boomer moving. Given that I project 60% of baby boomers will replace furniture compared to the street view of 50%, this leads to a $47.8 billion increase in luxury furniture spending over the next 5 years. Using this number and multiplying it by the 5% market share RH has in the luxury interiors industry directly translates to $478M in revenue growth, or $14.3M in profit, for the next year. This is expected to drive an EPS growth of $0.72."
+    }
+   ],
+   "side": [
+    "wealth",
+    "moving"
+   ]
+  },
+  {
+   "wide": "movers"
+  },
+  {
+   "rows": [
+    {
+     "h": "Catalyst 2: Consumer Spending and Economic Growth"
+    },
+    {
+     "p": "RH can take advantage of a recent strong U.S. economy, in which the wealth effect on consumer spending has become more pronounced. This is showcased by consumer furniture spending growing $12B to reach $294B in 2025, which directly correlates with real consumer spending growing 2.7% that year. This growth in furniture spending in 2025 reflects the overall furniture spending trend, as this growth exceeds the growth of 2024 and 2023 added together.",
+     "lead": "I project RH to deliver $180M in luxury furniture products to an expanding consumer market, driving core business revenue growth of 5.2%. I am 35% above Street on the customer traffic metric, translating to $0.07 EPS above Street expectations."
+    },
+    {
+     "p": "The current consensus is that real consumer spending growth will be too slow at 1.5% in 2026, directly hurting RH revenue streams. This stems from a nationwide decline in real income; however, with growing income disparity among Americans, the highlighted K-shaped economy is advantageous for RH, given its target market of wealthy individuals. Given that the average RH customer spends roughly $2,000 when shopping at RH, using their yearly revenue and store count, I estimate there are roughly 38 customer purchases per location daily. Based on a recent proprietary survey conducted over 2 weeks in August 2026, the average number of customers shopping at RH Indianapolis was 40. Though a seemingly small difference, scaling this to a national level drives FY27 revenue up roughly $180M, translating to a $5.4M profit and an EPS growth of $0.27."
+    }
+   ],
+   "side": [
+    "spending",
+    "traffic"
+   ]
+  },
+  {
+   "rows": [
+    {
+     "h": "Catalyst 3: Interest Expense Reduction"
+    },
+    {
+     "p": "The elevated interest expense stems from RH's recent international expansion, as shown by the 49.6% increase in capital expenditures over the past three years. With the initiative ending this past year, the company has grown its FCF by over $400M from FY25 to FY26. This increase in FCF has allowed RH to begin paying down its near-$3.2 B debt issued over the past five years, as it focuses on reducing the interest cost on its two primary term loans, which are set to expire in 2028.",
+     "lead": "RH’s interest expense has been elevated over the past five years, and I expect it to decrease by $10.9M over the next year. I am 32% above Street on the interest expense reduction metric, translating to $0.09 EPS above Street expectations."
+    },
+    {
+     "p": "Within the past year, RH has already reduced its long-term debt by $543M and is positioned to continue reducing it soon. With seven stores opening in Europe due to expansion and an average cost of $42M per store, taking 3.75 years to build, FCF will increase by $78.4M over the next year. Using the long-term debt-to-FCF ratio of 2.15:1 this past year, maintaining that ratio will allow RH to reduce its long-term debt by $169M. At RH's current cost of debt of 6.4%, this would reduce interest expense by $10.9M, translating to an $8.6M profit and EPS growth of $0.43."
+    }
+   ],
+   "side": [
+    "debt",
+    "interest"
+   ]
+  },
+  {
+   "h": "Investment Risks"
+  },
+  {
+   "cols": [
+    [
+     {
+      "p": "Right now, we are seeing elevated Treasury yields driven by inflation concerns, increased IG debt issuance by AI-related companies, and a lack of confidence that newly appointed Fed Chair Kevin Warsh will raise rates. Due to the rising 10-year yield, which directly affects current mortgage rates, the 30-year mortgage rate sits at roughly 6.75%. Many homeowners either purchased or refinanced homes during 2020-2021 when rates reached a low of 2.65%. This has created a feeling of being “locked in” to their rates and unable to move and more importantly feeling less inclined to lavish on luxury furniture in their current homes.",
+      "lead": "A potential long-term rise in US mortgage rates could slow homeownership trends."
+     }
+    ],
+    [
+     {
+      "p": "RH has had the unique value proposition of offering its customers large-scale, multi-room galleries, allowing them to visualize RH furniture in their homes better. This format has allowed RH to encourage customers to buy their furniture in “packages” for furnished room showings. With the current wave of AI helping with home planning and providing customers with this visualization, these “bulk” purchases may soon diminish as customers have a better opportunity to source their furniture from a variety of stores online.",
+      "lead": "The current gallery format in RH stores may soon be outdated as consumer preferences evolve."
+     }
+    ]
+   ]
+  },
+  {
+   "wide": "yield"
+  },
+  {
+   "rows": [
+    {
+     "h": "Valuation"
+    },
+    {
+     "p": "My 2026 EPS is driven by a revenue projection of 13.9%, a significant beat over the 5.6% consensus, along with an additional operating profit growth of 6.5%. This multiple comes from the current streets forward P/E consensus.",
+     "lead": "I arrived at a price target of $189, implying a 36% upside, by applying a 24.5x P/E multiple to my projected EPS of $7.73."
+    }
+   ],
+   "side": [
+    "target",
+    "growth"
+   ]
+  },
+  {
+   "table": [
+    [
+     "Company",
+     "Ticker",
+     "Price",
+     "Mkt cap ($M)",
+     "EV ($M)",
+     "Margin trend",
+     "Diluted shares (M)",
+     "Sales ($M)",
+     "EBIT ($M)",
+     "EBITDA ($M)",
+     "EV/EBITDA",
+     "P/E"
+    ],
+    [
+     "Haverty Furniture",
+     "HVT",
+     "$27.43",
+     "427.9",
+     "324.8",
+     "−1.2%",
+     "16.6",
+     "759.0",
+     "21.2",
+     "45.0",
+     "7.22x",
+     "20.49x"
+    ],
+    [
+     "Williams-Sonoma",
+     "WSM",
+     "$227.52",
+     "26,680.0",
+     "26,573.0",
+     "−3.3%",
+     "119.9",
+     "7,882.2",
+     "1,418.6",
+     "1,649.3",
+     "16.11x",
+     "23.28x"
+    ],
+    [
+     "Arhaus",
+     "ARHS",
+     "$8.41",
+     "1,190.0",
+     "928.8",
+     "−1.9%",
+     "141.7",
+     "1,382.1",
+     "85.7",
+     "178.1",
+     "5.22x",
+     "17.23x"
+    ],
+    [
+     "Ethan Allen",
+     "ETD",
+     "$21.71",
+     "547.1",
+     "583.0",
+     "−22.7%",
+     "25.6",
+     "579.5",
+     "46.1",
+     "76.2",
+     "7.65x",
+     "13.93x"
+    ],
+    [
+     "MillerKnoll",
+     "MLKN",
+     "$21.65",
+     "1,530.0",
+     "2,738.0",
+     "348.0%",
+     "69.1",
+     "3,799.3",
+     "216.3",
+     "362.3",
+     "7.56x",
+     "16.79x"
+    ],
+    [
+     "RH",
+     "RH",
+     "$139.37",
+     "2,640.0",
+     "5,803.0",
+     "72.0%",
+     "18.9",
+     "3,425.9",
+     "399.8",
+     "551.8",
+     "10.52x",
+     "26.88x"
+    ],
+    [
+     "High",
+     "",
+     "$227.52",
+     "26,680.0",
+     "26,573.0",
+     "348.0%",
+     "141.7",
+     "7,882.2",
+     "1,418.6",
+     "1,649.3",
+     "16.11x",
+     "26.88x"
+    ],
+    [
+     "Low",
+     "",
+     "$8.41",
+     "427.9",
+     "324.8",
+     "−22.7%",
+     "16.6",
+     "579.5",
+     "21.2",
+     "45.0",
+     "5.22x",
+     "13.93x"
+    ],
+    [
+     "Mean",
+     "",
+     "$74.35",
+     "5,502.5",
+     "6,158.4",
+     "65.1%",
+     "65.3",
+     "2,971.3",
+     "364.6",
+     "477.1",
+     "9.05x",
+     "19.77x"
+    ],
+    [
+     "Median",
+     "",
+     "$24.57",
+     "1,360.0",
+     "1,833.4",
+     "−1.6%",
+     "47.3",
+     "2,404.0",
+     "151.0",
+     "270.2",
+     "7.61x",
+     "18.86x"
+    ]
+   ],
+   "cls": "comps",
+   "self": 6,
+   "title": "Comparable companies",
+   "cap": "As of September 9, 2026. High, low, mean and median include RH."
+  }
+ ],
+ "figs": {
+  "wealth": {
+   "type": "pie",
+   "title": "Baby Boomers hold half of U.S. household wealth",
+   "sub": "Share of household net worth by generation",
+   "of": "of household net worth",
+   "legend": [
+    [
+     "Baby Boomers",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Generation X",
+     "var(--c2)",
+     "sq"
+    ],
+    [
+     "The Silent Generation",
+     "var(--c3)",
+     "sq"
+    ],
+    [
+     "Millennials and Gen Z",
+     "var(--c4)",
+     "sq"
+    ]
+   ],
+   "items": [
+    {
+     "name": "Baby Boomers",
+     "v": 51,
+     "color": "var(--c1)",
+     "text": "var(--card)"
+    },
+    {
+     "name": "Generation X",
+     "v": 26,
+     "color": "var(--c2)",
+     "text": "var(--card)"
+    },
+    {
+     "name": "The Silent Generation",
+     "v": 12,
+     "color": "var(--c3)",
+     "text": "var(--card)"
+    },
+    {
+     "name": "Millennials and Gen Z",
+     "v": 11,
+     "color": "var(--c4)",
+     "text": "var(--card)"
+    }
+   ],
+   "table": [
+    [
+     "Generation",
+     "Share"
+    ],
+    [
+     "Baby Boomers",
+     "51.1%"
+    ],
+    [
+     "Generation X",
+     "26.1%"
+    ],
+    [
+     "The Silent Generation",
+     "12.1%"
+    ],
+    [
+     "Millennials and Gen Z",
+     "10.7%"
+    ]
+   ],
+   "png": "images/rh-wealth.png"
+  },
+  "moving": {
+   "type": "bars",
+   "title": "Fewer people moved as mortgage rates rose",
+   "sub": "Mortgage rate, and share of people who moved in the year",
+   "fmt": "pct1",
+   "values": true,
+   "hi": 15,
+   "x": [
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "legend": [
+    [
+     "Mortgage rate",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Moved in the year",
+     "var(--b2)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Mortgage rate",
+     "color": "var(--c1)",
+     "v": [
+      5.5,
+      7.0,
+      6.9
+     ]
+    },
+    {
+     "name": "Moved in the year",
+     "color": "var(--b2)",
+     "v": [
+      12.6,
+      12.1,
+      11.8
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Year",
+     "Mortgage rate",
+     "Moved"
+    ],
+    [
+     "2022",
+     "5.5%",
+     "12.6%"
+    ],
+    [
+     "2023",
+     "7.0%",
+     "12.1%"
+    ],
+    [
+     "2024",
+     "6.9%",
+     "11.8%"
+    ]
+   ],
+   "png": "images/rh-moving.png"
+  },
+  "movers": {
+   "type": "hbars",
+   "title": "2.24M retiring Boomers should move by 2032",
+   "sub": "Millions of people",
+   "fmt": "mm",
+   "items": [
+    {
+     "name": "Expected to retire",
+     "short": "Retire",
+     "v": 5.9,
+     "color": "var(--b2)",
+     "kind": "People"
+    },
+    {
+     "name": "Of those, move home",
+     "short": "Move",
+     "v": 2.24,
+     "color": "var(--b3)",
+     "kind": "People",
+     "note": "38% of retirees"
+    },
+    {
+     "name": "Of those, replace furniture",
+     "short": "Replace furniture",
+     "v": 1.34,
+     "color": "var(--c1)",
+     "kind": "People",
+     "note": "60%, against 50% on the Street"
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Millions"
+    ],
+    [
+     "Expected to retire",
+     "5.9"
+    ],
+    [
+     "Move home",
+     "2.24"
+    ],
+    [
+     "Replace furniture",
+     "1.34"
+    ]
+   ],
+   "png": "images/rh-movers.png"
+  },
+  "spending": {
+   "type": "bars",
+   "title": "Furniture spending grew $12B in 2025",
+   "sub": "U.S. consumer spending on furniture, $ in billions. The lighter bar is an estimate.",
+   "fmt": "usdB",
+   "values": true,
+   "hi": 350,
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026E"
+   ],
+   "series": [
+    {
+     "name": "Estimate",
+     "color": "var(--c1)",
+     "v": [
+      274.6,
+      276.8,
+      281.9,
+      293.9,
+      309.3
+     ],
+     "est": 4
+    }
+   ],
+   "table": [
+    [
+     "Year",
+     "$B"
+    ],
+    [
+     "2022",
+     "274.6"
+    ],
+    [
+     "2023",
+     "276.8"
+    ],
+    [
+     "2024",
+     "281.9"
+    ],
+    [
+     "2025",
+     "293.9"
+    ],
+    [
+     "2026E",
+     "309.3"
+    ]
+   ],
+   "png": "images/rh-spending.png"
+  },
+  "traffic": {
+   "type": "bars",
+   "title": "I expect 40 purchases a day at each location",
+   "sub": "Average daily customer purchases per RH location. The lighter bar is my estimate.",
+   "fmt": "one",
+   "values": true,
+   "hi": 50,
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026E"
+   ],
+   "series": [
+    {
+     "name": "My estimate",
+     "color": "var(--c1)",
+     "v": [
+      44.3,
+      36.7,
+      37.2,
+      38.2,
+      40.2
+     ],
+     "est": 4
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    null,
+    "About 38 a day",
+    "My Indianapolis count averaged 40"
+   ],
+   "table": [
+    [
+     "Year",
+     "Purchases a day"
+    ],
+    [
+     "2022",
+     "44.3"
+    ],
+    [
+     "2023",
+     "36.7"
+    ],
+    [
+     "2024",
+     "37.2"
+    ],
+    [
+     "2025",
+     "38.2"
+    ],
+    [
+     "2026E",
+     "40.2"
+    ]
+   ],
+   "png": "images/rh-traffic.png"
+  },
+  "debt": {
+   "type": "bars",
+   "title": "RH paid down $543M of long-term debt in 2026",
+   "sub": "$ in millions, by fiscal year",
+   "fmt": "usdM",
+   "lo": -280,
+   "hi": 640,
+   "x": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "legend": [
+    [
+     "Long-term debt paid down",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Free cash flow",
+     "var(--b2)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Debt paid down",
+     "color": "var(--c1)",
+     "v": [
+      377.8,
+      453.7,
+      41.9,
+      122.8,
+      543.0
+     ]
+    },
+    {
+     "name": "Free cash flow",
+     "color": "var(--b2)",
+     "v": [
+      476.7,
+      230.0,
+      -67.1,
+      -213.7,
+      252.4
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Fiscal year",
+     "Debt paid down, $M",
+     "Free cash flow, $M"
+    ],
+    [
+     "2022",
+     "378",
+     "477"
+    ],
+    [
+     "2023",
+     "454",
+     "230"
+    ],
+    [
+     "2024",
+     "42",
+     "−67"
+    ],
+    [
+     "2025",
+     "123",
+     "−214"
+    ],
+    [
+     "2026",
+     "543",
+     "252"
+    ]
+   ],
+   "png": "images/rh-debt.png"
+  },
+  "interest": {
+   "type": "bars",
+   "title": "I take $10.9M off interest expense next year",
+   "sub": "Net interest expense, $ in millions. The lighter bar is my estimate.",
+   "fmt": "usdM",
+   "values": true,
+   "hi": 275,
+   "x": [
+    "FY23",
+    "FY24",
+    "FY25",
+    "FY26E"
+   ],
+   "series": [
+    {
+     "name": "My estimate",
+     "color": "var(--c1)",
+     "v": [
+      198.3,
+      230.6,
+      225.4,
+      214.5
+     ],
+     "est": 3
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    null,
+    "$169M less debt at 6.4%"
+   ],
+   "table": [
+    [
+     "Fiscal year",
+     "$M"
+    ],
+    [
+     "FY23",
+     "198.3"
+    ],
+    [
+     "FY24",
+     "230.6"
+    ],
+    [
+     "FY25",
+     "225.4"
+    ],
+    [
+     "FY26E",
+     "214.5"
+    ]
+   ],
+   "png": "images/rh-interest.png"
+  },
+  "eps": {
+   "type": "bars",
+   "title": "Boomers moving are half of the EPS growth",
+   "fmt": "usd",
+   "values": true,
+   "x": [
+    "Baseline EPS",
+    "Baby Boomer spending",
+    "Consumer spending",
+    "Interest reduction",
+    "My 2026 EPS"
+   ],
+   "short": [
+    "Baseline",
+    "Boomers",
+    "Consumer",
+    "Interest",
+    "Mine"
+   ],
+   "series": [
+    {
+     "name": "EPS",
+     "color": "var(--c1)",
+     "v": [
+      6.31,
+      0.72,
+      0.27,
+      0.43,
+      7.729999999999999
+     ]
+    }
+   ],
+   "from": [
+    0,
+    6.31,
+    7.03,
+    7.3,
+    0
+   ],
+   "level": [
+    6.31,
+    7.03,
+    7.3,
+    7.73,
+    null
+   ],
+   "colors": [
+    "var(--b2)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--b4)"
+   ],
+   "notes": [
+    "Before the three catalysts",
+    "Catalyst 1",
+    "Catalyst 2",
+    "Catalyst 3",
+    null
+   ],
+   "table": [
+    [
+     "",
+     "EPS"
+    ],
+    [
+     "Baseline EPS",
+     "$6.31"
+    ],
+    [
+     "Baby Boomer spending",
+     "$0.72"
+    ],
+    [
+     "Consumer spending",
+     "$0.27"
+    ],
+    [
+     "Interest reduction",
+     "$0.43"
+    ],
+    [
+     "My 2026 EPS",
+     "$7.73"
+    ]
+   ],
+   "hi": 9,
+   "png": "images/rh-eps.png"
+  },
+  "peers": {
+   "type": "lines",
+   "title": "RH trailed its peers before the pitch",
+   "sub": "Share price in 2026 up to the pitch, start = 100",
+   "legend": [
+    [
+     "RH",
+     "var(--c1)",
+     "ln"
+    ],
+    [
+     "Williams-Sonoma",
+     "var(--c2)",
+     "ln"
+    ],
+    [
+     "Haverty's",
+     "var(--c4)",
+     "ln"
+    ]
+   ],
+   "dates": true,
+   "ends": true,
+   "x": [
+    "2025-12-31",
+    "2026-01-02",
+    "2026-01-05",
+    "2026-01-06",
+    "2026-01-07",
+    "2026-01-08",
+    "2026-01-09",
+    "2026-01-12",
+    "2026-01-13",
+    "2026-01-14",
+    "2026-01-15",
+    "2026-01-16",
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-13",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-20",
+    "2026-03-23",
+    "2026-03-24",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-27",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-04-01",
+    "2026-04-02",
+    "2026-04-06",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-10",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-16",
+    "2026-04-17",
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-01",
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12",
+    "2026-06-15",
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-06",
+    "2026-07-07",
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-10",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-20",
+    "2026-07-21",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24",
+    "2026-07-27",
+    "2026-07-28",
+    "2026-07-29",
+    "2026-07-30",
+    "2026-07-31",
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-07",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-21",
+    "2026-08-24",
+    "2026-08-25",
+    "2026-08-26",
+    "2026-08-27",
+    "2026-08-28",
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-08",
+    "2026-09-09"
+   ],
+   "series": [
+    {
+     "name": "RH",
+     "color": "var(--c1)",
+     "v": [
+      100.0,
+      107.96,
+      110.08,
+      117.33,
+      115.27,
+      119.98,
+      122.24,
+      121.79,
+      124.33,
+      121.26,
+      124.8,
+      130.0,
+      122.49,
+      128.01,
+      128.95,
+      127.49,
+      122.29,
+      117.11,
+      114.18,
+      113.95,
+      110.99,
+      109.25,
+      111.29,
+      115.38,
+      109.09,
+      117.87,
+      115.52,
+      117.44,
+      111.6,
+      108.99,
+      114.46,
+      116.51,
+      118.57,
+      114.22,
+      115.95,
+      105.71,
+      106.28,
+      102.71,
+      104.16,
+      92.5,
+      87.82,
+      86.99,
+      84.28,
+      84.63,
+      79.35,
+      78.91,
+      80.07,
+      78.22,
+      73.32,
+      71.66,
+      73.7,
+      76.05,
+      75.1,
+      75.08,
+      71.25,
+      72.66,
+      71.88,
+      76.44,
+      73.7,
+      73.04,
+      73.69,
+      78.05,
+      62.99,
+      63.33,
+      66.23,
+      63.82,
+      66.98,
+      69.1,
+      70.1,
+      70.45,
+      72.97,
+      72.3,
+      72.28,
+      78.73,
+      79.65,
+      77.37,
+      76.25,
+      77.08,
+      76.76,
+      75.94,
+      74.21,
+      73.66,
+      73.66,
+      72.55,
+      68.29,
+      68.93,
+      73.53,
+      74.6,
+      74.74,
+      72.12,
+      73.28,
+      71.94,
+      71.38,
+      68.75,
+      67.38,
+      68.18,
+      74.33,
+      77.63,
+      76.15,
+      77.29,
+      80.15,
+      83.25,
+      82.89,
+      83.35,
+      87.15,
+      85.1,
+      85.54,
+      81.85,
+      81.94,
+      83.78,
+      83.0,
+      88.93,
+      85.43,
+      82.68,
+      82.0,
+      75.73,
+      82.66,
+      81.89,
+      79.12,
+      87.38,
+      89.27,
+      88.77,
+      91.1,
+      91.95,
+      91.57,
+      94.38,
+      94.33,
+      91.38,
+      90.76,
+      93.96,
+      92.3,
+      90.33,
+      97.43,
+      106.2,
+      105.62,
+      104.87,
+      102.68,
+      100.76,
+      97.73,
+      92.7,
+      97.41,
+      100.23,
+      99.18,
+      98.32,
+      92.78,
+      92.39,
+      96.98,
+      105.05,
+      109.01,
+      104.92,
+      109.49,
+      102.47,
+      102.07,
+      100.61,
+      100.23,
+      101.46,
+      98.19,
+      95.48,
+      94.88,
+      87.31,
+      85.52,
+      80.01,
+      78.87,
+      82.93,
+      80.83,
+      83.44,
+      83.25,
+      80.65,
+      82.43,
+      81.84,
+      82.61,
+      79.51,
+      77.8
+     ]
+    },
+    {
+     "name": "Williams-Sonoma",
+     "color": "var(--c2)",
+     "v": [
+      100.0,
+      105.19,
+      107.37,
+      110.31,
+      107.42,
+      110.76,
+      111.45,
+      115.49,
+      116.51,
+      115.71,
+      117.59,
+      118.43,
+      115.29,
+      120.69,
+      117.59,
+      114.51,
+      114.6,
+      116.61,
+      115.19,
+      115.16,
+      114.59,
+      119.84,
+      120.96,
+      120.85,
+      118.98,
+      123.56,
+      121.83,
+      121.38,
+      119.36,
+      115.79,
+      120.15,
+      118.61,
+      119.81,
+      118.05,
+      120.31,
+      113.04,
+      117.01,
+      117.15,
+      118.36,
+      115.15,
+      112.74,
+      111.75,
+      109.94,
+      108.4,
+      104.44,
+      105.44,
+      105.49,
+      104.02,
+      100.4,
+      100.78,
+      102.11,
+      102.0,
+      103.09,
+      102.23,
+      99.9,
+      102.87,
+      101.4,
+      101.87,
+      101.1,
+      98.15,
+      99.02,
+      102.09,
+      101.0,
+      100.88,
+      102.26,
+      100.75,
+      105.01,
+      107.12,
+      105.9,
+      108.36,
+      108.54,
+      108.0,
+      107.23,
+      111.25,
+      113.12,
+      113.27,
+      110.47,
+      107.73,
+      106.7,
+      107.54,
+      104.93,
+      101.45,
+      101.47,
+      100.78,
+      98.38,
+      100.94,
+      104.41,
+      102.7,
+      101.97,
+      98.61,
+      98.21,
+      96.34,
+      97.23,
+      94.43,
+      94.72,
+      96.18,
+      100.93,
+      107.48,
+      107.79,
+      111.08,
+      113.77,
+      115.12,
+      113.99,
+      113.19,
+      114.14,
+      115.97,
+      116.52,
+      114.78,
+      113.38,
+      119.36,
+      115.87,
+      122.48,
+      125.17,
+      125.03,
+      127.21,
+      123.83,
+      127.06,
+      126.58,
+      126.63,
+      131.96,
+      134.42,
+      133.93,
+      134.48,
+      130.52,
+      127.75,
+      127.4,
+      125.33,
+      124.58,
+      122.25,
+      123.06,
+      124.17,
+      121.31,
+      123.38,
+      124.78,
+      127.88,
+      127.9,
+      125.06,
+      123.82,
+      124.5,
+      122.4,
+      126.96,
+      131.24,
+      132.33,
+      130.92,
+      130.65,
+      128.04,
+      134.27,
+      139.36,
+      139.0,
+      138.24,
+      140.98,
+      140.44,
+      140.32,
+      137.27,
+      135.75,
+      135.27,
+      134.62,
+      135.16,
+      135.68,
+      131.98,
+      133.03,
+      133.14,
+      131.44,
+      132.95,
+      133.49,
+      131.64,
+      127.81,
+      124.37,
+      124.15,
+      124.73,
+      127.34,
+      127.57,
+      127.4
+     ]
+    },
+    {
+     "name": "Haverty's",
+     "color": "var(--c4)",
+     "v": [
+      100.0,
+      100.94,
+      104.24,
+      105.48,
+      104.92,
+      109.72,
+      110.79,
+      112.24,
+      113.83,
+      113.23,
+      113.1,
+      112.67,
+      109.93,
+      115.88,
+      114.77,
+      112.5,
+      112.07,
+      110.45,
+      107.96,
+      108.99,
+      108.39,
+      110.92,
+      112.93,
+      115.88,
+      114.85,
+      116.91,
+      113.78,
+      115.67,
+      112.71,
+      111.69,
+      111.04,
+      112.33,
+      110.74,
+      111.04,
+      112.07,
+      108.3,
+      108.39,
+      104.07,
+      102.35,
+      101.93,
+      99.19,
+      98.29,
+      99.79,
+      99.57,
+      98.03,
+      95.33,
+      93.79,
+      93.54,
+      92.29,
+      91.91,
+      92.64,
+      93.88,
+      91.27,
+      90.41,
+      89.04,
+      90.15,
+      88.57,
+      90.92,
+      91.44,
+      91.18,
+      90.07,
+      90.67,
+      91.57,
+      89.17,
+      90.03,
+      89.77,
+      95.08,
+      96.32,
+      95.89,
+      95.33,
+      96.36,
+      96.53,
+      96.79,
+      99.66,
+      100.09,
+      99.36,
+      97.9,
+      97.52,
+      97.22,
+      97.05,
+      95.59,
+      93.32,
+      94.78,
+      93.07,
+      88.14,
+      86.69,
+      92.98,
+      93.11,
+      95.03,
+      91.01,
+      88.61,
+      87.89,
+      89.55,
+      89.08,
+      90.71,
+      90.84,
+      93.32,
+      95.25,
+      95.68,
+      98.46,
+      101.46,
+      101.97,
+      99.27,
+      97.52,
+      97.77,
+      96.45,
+      97.65,
+      96.87,
+      96.36,
+      99.87,
+      100.13,
+      102.7,
+      101.58,
+      101.41,
+      100.94,
+      101.8,
+      104.2,
+      103.42,
+      105.86,
+      108.86,
+      107.62,
+      110.49,
+      109.08,
+      109.29,
+      108.9,
+      106.89,
+      107.23,
+      107.53,
+      105.27,
+      107.41,
+      107.45,
+      107.11,
+      107.83,
+      109.85,
+      112.29,
+      109.72,
+      108.95,
+      109.37,
+      108.56,
+      105.78,
+      106.64,
+      107.96,
+      111.94,
+      111.09,
+      107.15,
+      105.48,
+      110.53,
+      121.06,
+      123.54,
+      123.67,
+      124.53,
+      123.93,
+      121.66,
+      121.15,
+      123.63,
+      123.24,
+      121.75,
+      121.32,
+      121.02,
+      117.55,
+      117.21,
+      118.07,
+      116.61,
+      116.7,
+      117.21,
+      117.12,
+      116.74,
+      116.4,
+      119.43,
+      118.24,
+      122.26,
+      119.91,
+      117.42
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Month end",
+     "RH",
+     "Williams-Sonoma",
+     "Haverty's"
+    ],
+    [
+     "2025-12-31",
+     "100",
+     "100",
+     "100"
+    ],
+    [
+     "2026-01-30",
+     "111",
+     "115",
+     "108"
+    ],
+    [
+     "2026-02-27",
+     "92",
+     "115",
+     "102"
+    ],
+    [
+     "2026-03-31",
+     "78",
+     "102",
+     "91"
+    ],
+    [
+     "2026-04-30",
+     "74",
+     "101",
+     "95"
+    ],
+    [
+     "2026-05-29",
+     "83",
+     "114",
+     "99"
+    ],
+    [
+     "2026-06-30",
+     "92",
+     "131",
+     "109"
+    ],
+    [
+     "2026-07-31",
+     "92",
+     "128",
+     "105"
+    ],
+    [
+     "2026-08-31",
+     "83",
+     "128",
+     "117"
+    ],
+    [
+     "2026-09-09",
+     "78",
+     "127",
+     "117"
+    ]
+   ],
+   "png": "images/rh-peers.png"
+  },
+  "yield": {
+   "type": "lines",
+   "title": "The 10-year yield has stayed high since the pitch",
+   "sub": "10-year U.S. Treasury yield, daily",
+   "fmt": "pct2",
+   "dates": true,
+   "ends": true,
+   "x": [
+    "2025-12-31",
+    "2026-01-02",
+    "2026-01-05",
+    "2026-01-06",
+    "2026-01-07",
+    "2026-01-08",
+    "2026-01-09",
+    "2026-01-12",
+    "2026-01-13",
+    "2026-01-14",
+    "2026-01-15",
+    "2026-01-16",
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-13",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-20",
+    "2026-03-23",
+    "2026-03-24",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-27",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-04-01",
+    "2026-04-02",
+    "2026-04-06",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-10",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-16",
+    "2026-04-17",
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-01",
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12",
+    "2026-06-15",
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-06",
+    "2026-07-07",
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-10",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-20",
+    "2026-07-21",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24",
+    "2026-07-27",
+    "2026-07-28",
+    "2026-07-29",
+    "2026-07-30",
+    "2026-07-31",
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-07",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-21",
+    "2026-08-24",
+    "2026-08-25",
+    "2026-08-26",
+    "2026-08-27",
+    "2026-08-28",
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-18",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-24",
+    "2026-09-25",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "series": [
+    {
+     "name": "10-year",
+     "color": "var(--c1)",
+     "v": [
+      4.16,
+      4.19,
+      4.16,
+      4.18,
+      4.14,
+      4.18,
+      4.17,
+      4.19,
+      4.17,
+      4.14,
+      4.16,
+      4.23,
+      4.3,
+      4.25,
+      4.25,
+      4.24,
+      4.21,
+      4.22,
+      4.25,
+      4.23,
+      4.24,
+      4.28,
+      4.27,
+      4.28,
+      4.21,
+      4.21,
+      4.2,
+      4.15,
+      4.17,
+      4.1,
+      4.06,
+      4.05,
+      4.08,
+      4.07,
+      4.09,
+      4.03,
+      4.03,
+      4.05,
+      4.02,
+      3.96,
+      4.05,
+      4.06,
+      4.08,
+      4.15,
+      4.13,
+      4.14,
+      4.14,
+      4.21,
+      4.27,
+      4.28,
+      4.22,
+      4.2,
+      4.26,
+      4.28,
+      4.39,
+      4.33,
+      4.39,
+      4.33,
+      4.42,
+      4.44,
+      4.34,
+      4.31,
+      4.32,
+      4.31,
+      4.34,
+      4.34,
+      4.29,
+      4.29,
+      4.32,
+      4.3,
+      4.26,
+      4.28,
+      4.31,
+      4.25,
+      4.25,
+      4.29,
+      4.29,
+      4.32,
+      4.31,
+      4.34,
+      4.35,
+      4.42,
+      4.39,
+      4.38,
+      4.45,
+      4.42,
+      4.36,
+      4.39,
+      4.36,
+      4.41,
+      4.46,
+      4.48,
+      4.46,
+      4.59,
+      4.62,
+      4.67,
+      4.57,
+      4.59,
+      4.56,
+      4.49,
+      4.48,
+      4.45,
+      4.45,
+      4.47,
+      4.45,
+      4.49,
+      4.48,
+      4.54,
+      4.55,
+      4.53,
+      4.54,
+      4.46,
+      4.49,
+      4.47,
+      4.43,
+      4.46,
+      4.45,
+      4.51,
+      4.49,
+      4.4,
+      4.39,
+      4.37,
+      4.37,
+      4.42,
+      4.47,
+      4.49,
+      4.48,
+      4.53,
+      4.57,
+      4.54,
+      4.57,
+      4.61,
+      4.59,
+      4.55,
+      4.57,
+      4.54,
+      4.6,
+      4.63,
+      4.66,
+      4.7,
+      4.68,
+      4.64,
+      4.6,
+      4.62,
+      4.66,
+      4.74,
+      4.69,
+      4.63,
+      4.62,
+      4.67,
+      4.66,
+      4.7,
+      4.68,
+      4.68,
+      4.64,
+      4.7,
+      4.72,
+      4.71,
+      4.65,
+      4.7,
+      4.74,
+      4.7,
+      4.64,
+      4.66,
+      4.67,
+      4.72,
+      4.76,
+      4.8,
+      4.8,
+      4.76,
+      4.78,
+      4.81,
+      4.84,
+      4.94,
+      4.97,
+      4.96,
+      5.0,
+      5.01,
+      4.95,
+      5.0,
+      4.96,
+      4.97,
+      5.11,
+      5.16,
+      5.18,
+      5.24,
+      5.26,
+      5.29,
+      5.24,
+      5.28,
+      5.31,
+      5.27,
+      5.28,
+      5.23,
+      5.24,
+      5.24,
+      5.22,
+      5.19,
+      5.09,
+      5.1,
+      5.14,
+      5.12,
+      5.15,
+      4.95,
+      4.99,
+      4.99,
+      4.99,
+      5.05,
+      4.99,
+      4.93,
+      4.89,
+      4.95,
+      4.89,
+      4.84,
+      4.86,
+      4.86,
+      4.98,
+      5.0,
+      5.1,
+      5.15,
+      5.12,
+      5.1,
+      5.07,
+      5.05,
+      4.91,
+      4.92,
+      4.9,
+      4.85,
+      4.94,
+      4.92,
+      5.05,
+      5.08,
+      5.08,
+      5.02,
+      5.0,
+      5.0,
+      4.94,
+      4.93,
+      4.88,
+      4.86,
+      4.84,
+      4.89,
+      4.97,
+      4.98,
+      5.01,
+      5.01,
+      5.03,
+      5.03,
+      5.04,
+      5.06,
+      5.06
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "i": 172,
+     "label": "Pitched",
+     "above": true
+    }
+   ],
+   "table": [
+    [
+     "Month end",
+     "10-year"
+    ],
+    [
+     "2025-12-31",
+     "4.16"
+    ],
+    [
+     "2026-01-30",
+     "4.24"
+    ],
+    [
+     "2026-02-27",
+     "3.96"
+    ],
+    [
+     "2026-03-31",
+     "4.31"
+    ],
+    [
+     "2026-04-30",
+     "4.39"
+    ],
+    [
+     "2026-05-29",
+     "4.45"
+    ],
+    [
+     "2026-06-30",
+     "4.42"
+    ],
+    [
+     "2026-07-31",
+     "4.74"
+    ],
+    [
+     "2026-08-31",
+     "4.76"
+    ],
+    [
+     "2026-09-30",
+     "5.29"
+    ],
+    [
+     "2026-10-30",
+     "4.93"
+    ],
+    [
+     "2026-11-30",
+     "4.92"
+    ],
+    [
+     "2026-12-30",
+     "5.06"
+    ]
+   ],
+   "note": "Through December 30, 2026. Mortgage rates follow this yield.",
+   "png": "images/rh-yield.png"
+  },
+  "growth": {
+   "type": "bars",
+   "title": "Sales growth has come in well below my 13.9%",
+   "sub": "RH's fiscal 2026 revenue growth",
+   "fmt": "pct1",
+   "values": true,
+   "hi": 16,
+   "x": [
+    "Mine",
+    "Street in September",
+    "RH guidance, September",
+    "RH guidance, December"
+   ],
+   "short": [
+    "Mine",
+    "Street",
+    "Guide, Sep",
+    "Guide, Dec"
+   ],
+   "colors": [
+    "var(--c1)",
+    "var(--c2)",
+    "var(--b2)",
+    "var(--b2)"
+   ],
+   "legend": [
+    [
+     "My estimate",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Street",
+     "var(--c2)",
+     "sq"
+    ],
+    [
+     "Middle of RH's guidance",
+     "var(--b2)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Growth",
+     "color": "var(--c1)",
+     "v": [
+      13.9,
+      5.6,
+      6.3,
+      3.0
+     ]
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    "5.5% to 7%",
+    "2.7% to 3.2%"
+   ],
+   "table": [
+    [
+     "",
+     "Growth"
+    ],
+    [
+     "Mine",
+     "13.9%"
+    ],
+    [
+     "Street in September",
+     "5.6%"
+    ],
+    [
+     "RH guidance, September",
+     "5.5% to 7%"
+    ],
+    [
+     "RH guidance, December",
+     "2.7% to 3.2%"
+    ]
+   ],
+   "png": "images/rh-growth.png"
+  },
+  "target": {
+   "type": "heat",
+   "eps": true,
+   "title": "Price target by 2026 EPS and multiple",
+   "sub": "Price $139.37: red = below it, blue = at or above. Target $189 (24.5x, $7.73).",
+   "cols": [
+    20.5,
+    22.5,
+    24.5,
+    26.5,
+    28.5
+   ],
+   "rows": [
+    6.96,
+    7.34,
+    7.73,
+    8.12,
+    8.5
+   ],
+   "cells": [
+    [
+     142.68,
+     156.6,
+     170.52,
+     184.44,
+     198.36
+    ],
+    [
+     150.47,
+     165.15,
+     179.83,
+     194.51,
+     209.19
+    ],
+    [
+     158.47,
+     173.93,
+     189.39,
+     204.84,
+     220.31
+    ],
+    [
+     166.46,
+     182.7,
+     198.94,
+     215.18,
+     231.42
+    ],
+    [
+     174.25,
+     191.25,
+     208.25,
+     225.25,
+     242.25
+    ]
+   ],
+   "row": 2,
+   "col": 2,
+   "price": 139.37,
+   "year": "2026",
+   "cents": true,
+   "note": "Rows are my 2026 EPS, from 10% lower to 10% higher.",
+   "png": "images/rh-target.png"
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2026-03-31",
+   "title": "Q4 2025 results",
+   "note": "Adjusted EPS of $1.53 missed a consensus of $2.21. RH guided 2026 revenue growth to 4% to 8%.",
+   "afterClose": true
+  },
+  {
+   "date": "2026-06-11",
+   "title": "Q1 2026 results",
+   "note": "Revenue was $800M. RH said it wants to be free of debt by 2029, helped by $200M to $250M of asset sales a year for two years.",
+   "afterClose": true
+  },
+  {
+   "date": "2026-09-10",
+   "title": "Q2 2026 results",
+   "note": "Out the day after the pitch. Adjusted EPS was $2.70, well above consensus. RH guided the year to 5.5% to 7% revenue growth.",
+   "afterClose": true
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Q3 2026 results",
+   "note": "An adjusted loss of $0.16 a share against a consensus profit of about $0.69. Growth for the year was cut to 2.7% to 3.2%, with sales down 14.7% in November.",
+   "afterClose": true
+  },
+  {
+   "date": "2027-03-30",
+   "title": "Q4 2026 results",
+   "note": "RH guided Q4 revenue growth to 7% to 9%. I will be watching free cash flow and any loan against its real estate. The company has not confirmed the date.",
+   "estimated": true
+  },
+  {
+   "date": "2027-06-10",
+   "title": "Q1 2027 results",
+   "note": "The first read on how much of the planned $40M to $60M of cost savings is showing up.",
+   "estimated": true
+  },
+  {
+   "date": "2027-12-31",
+   "title": "Cash generation in 2027",
+   "note": "RH plans to cut capital spending to $100M to $120M from about $260M. This is the main test of my third catalyst.",
+   "when": "During 2027",
+   "estimated": true
+  },
+  {
+   "date": "2028-10-20",
+   "title": "Term loans mature",
+   "note": "About $2.4B across the two loans. Refinancing them earlier, or paying them down with asset sales, would be the clearest sign the debt is under control.",
+   "when": "2028",
+   "estimated": true
+  }
+ ],
+ "commentary": [
+  {
+   "side": "for",
+   "from": "research",
+   "point": 1,
+   "who": "Jessica Lautz, National Association of Realtors",
+   "where": "Home buyer and seller report",
+   "date": "2026-04-15",
+   "text": "Boomers are 42% of home buyers and 55% of sellers. They move to be near family, to downsize or because they are retiring."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 2,
+   "who": "CEO Gary Friedman",
+   "where": "Q2 2026 earnings call",
+   "date": "2026-09-10",
+   "text": "RH Estates should be half of what RH sells within five years, at prices about 45% above the current range. London had the strongest customer response he has seen."
+  },
+  {
+   "side": "for",
+   "from": "sellside",
+   "point": 2,
+   "who": "Steven Forbes, Guggenheim",
+   "where": "Buy, target $200",
+   "date": "2026-09-11",
+   "text": "RH is near the end of a heavy investment cycle, which should bring market share and better margins. He raised his estimates after the news on Estates."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 3,
+   "who": "CEO Gary Friedman",
+   "where": "Q1 2026 earnings call",
+   "date": "2026-06-11",
+   "text": "RH aims to be free of debt by 2029. It plans $200M to $250M of asset sales a year for two years as spending falls."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 3,
+   "who": "CEO Gary Friedman",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-12-10",
+   "text": "He calls 2027 the year of cash generation. Capital spending should fall to $100M to $120M from about $260M, and RH may borrow against its real estate to pay down the term loans."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 1,
+   "who": "CEO Gary Friedman",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-12-10",
+   "text": "Mortgage rates went from the mid-6% range in August to the mid-7% range in October. He expects about 3.9M homes to change hands this year, against a normal 5M to 5.5M."
+  },
+  {
+   "side": "against",
+   "from": "sellside",
+   "point": 1,
+   "who": "TD Cowen",
+   "where": "Buy, target cut to $100 from $190",
+   "date": "2026-12-11",
+   "text": "A weakening high-end housing market makes sales hard to predict, and it is pushing RH into promotions, even on the new Estates line."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 2,
+   "who": "CEO Gary Friedman",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-12-10",
+   "text": "Sales went from down 1.2% in August to down 14.7% in November. About 80% of RH's business is furniture, so it feels the cycle more than rivals."
+  },
+  {
+   "side": "against",
+   "from": "sellside",
+   "point": 2,
+   "who": "Cristina Fernandez, Telsey",
+   "where": "Market Perform, target cut to $90 from $125",
+   "date": "2026-12-11",
+   "text": "The guidance cut was larger than she expected. Some of it may be RH's own doing, including higher prices on some products."
+  },
+  {
+   "side": "against",
+   "from": "research",
+   "point": 3,
+   "who": "Pluang",
+   "where": "Market news",
+   "date": "2026-12-12",
+   "text": "RH has $2.38B of term loans due in 2028 and $104M of cash, so a lasting recovery in the stock may need housing to recover first."
+  },
+  {
+   "side": "against",
+   "from": "sellside",
+   "point": 3,
+   "who": "JPMorgan and Morgan Stanley",
+   "where": "Both downgraded to neutral ratings, both targets cut to $80",
+   "date": "2026-12-11",
+   "text": "Both firms stepped back the day after the Q3 report. Their targets had been $190 and $210."
+  }
+ ]
+}

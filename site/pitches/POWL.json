@@ -1,0 +1,2593 @@
+{
+ "ticker": "POWL",
+ "company": "Powell Industries",
+ "side": "long",
+ "pitched": "2026-03-10",
+ "target": 232.33,
+ "authors": "Jack Perry",
+ "rating": "Industrials / Electrical Components",
+ "bench": "SPY",
+ "closed": "2026-07-02",
+ "exitWhy": "above the target",
+ "pickedExit": true,
+ "targetNote": "$697 before the 3-for-1 split",
+ "priceNote": "The pitch price was $529.54 before the split",
+ "stats": [
+  [
+   "Price",
+   "$529.54"
+  ],
+  [
+   "52-week range",
+   "$243.84 - $592.35"
+  ],
+  [
+   "Market cap ($M)",
+   "$6,402"
+  ],
+  [
+   "Shares out. (M)",
+   "12.09"
+  ],
+  [
+   "NTM P/E, consensus",
+   "34.4x"
+  ],
+  [
+   "NTM P/E, mine",
+   "37x"
+  ],
+  [
+   "Implied upside",
+   "32%"
+  ]
+ ],
+ "estimates": [
+  [
+   "",
+   "FY25",
+   "FY26E, Street",
+   "FY26E, mine"
+  ],
+  [
+   "Revenue ($M)",
+   "1,104",
+   "",
+   ""
+  ],
+  [
+   "EPS",
+   "$14.85",
+   "$15.08",
+   "$18.83"
+  ],
+  [
+   "Organic growth",
+   "",
+   "",
+   "40.7%"
+  ]
+ ],
+ "statsNote": "As of the March 10, 2026 close, before the 3-for-1 stock split of April 2026. The write-up below uses the same prices. The share price chart is adjusted for the split.",
+ "lede": "Powell Industries is poised for a valuation re-rating driven by a product-led demand growth, sector recovery through replacements, and consistent demand in investments within the company to drive a high EPS growth in 2026.",
+ "points": [
+  "Artificial Intelligence Data Center Production",
+  "Switchgear Replacement Cycle Upcoming",
+  "Operating Leverage Expansion"
+ ],
+ "writeup": [
+  {
+   "rows": [
+    {
+     "h": "Business Overview"
+    },
+    {
+     "p": "Powell Industries (NASDAQ: POWL) is a global leader in electrical infrastructure, anchored in the approximately $90 billion switchgear market. Powell focuses on providing highly complex electrical systems to millions of users to allow for efficient power distribution. The company focuses on growing with the ever-increasing demand for power in the United States."
+    },
+    {
+     "p": "Following the shift in the company’s focus from oil and gas to electrical products, Powell has added a vertical approach by focusing on providing switchgear, which isolates electrical power systems by controlling the flow of electricity in buildings. Powell’s low and medium-switchgear products lead the company's growth, with these products leaning on the commercial usage surging in popularity since 2020."
+    }
+   ],
+   "side": [
+    "industry"
+   ]
+  },
+  {
+   "wide": "peers"
+  },
+  {
+   "rows": [
+    {
+     "h": "Catalyst 1: Artificial Intelligence Data Center Production"
+    },
+    {
+     "p": "This increase in revenue through electrical power systems comes with the demand for data centers increasing 12.67% (679) in 2026 of planned data center construction. This surge can be explained by the demand for AI data centers exponentially increasing as the technology becomes more sophisticated and commonly used around the world.",
+     "lead": "POWL is projected to deliver ~$183 million in switchgear to US data centers in production in 2026 (+66.3% YoY), driving EPS to grow $3.82."
+    },
+    {
+     "p": "With the average data center providing POWL with $6.75 million in revenue ($1.7M profit and 25.2% profit margin), POWL could make north of $4.58 billion in revenue through data center production. Given a 4% market share of the switchgear market through its specialization of switchgear on project-specific necessities rather than catalog switchgear, this would result in a revenue of ~$183 million ($45.8M profit) in 2026 in providing switchgear and electrical power systems to these new data centers. With the electric utility sector of Powell holding 25% of their revenue in 2025, and their revenue being $1,104,300,000, this would lead to POWL revenue from the electric utility sector to be ~$276 million . Data center projections alone and the business it brings to POWL would provide the revenue for this sector to increase 66.3% and will continue to increase as the demand for AI and the data centers it brings grows."
+    }
+   ],
+   "side": [
+    "funnel",
+    "growth"
+   ]
+  },
+  {
+   "rows": [
+    {
+     "h": "Catalyst 2: Switchgear Replacement Cycle Upcoming"
+    },
+    {
+     "p": "The switchgear industry is relatively new, and with the industrialization and modernization of recent years, it has become increasingly popular to use, primarily in brick-and-mortar stores. Switchgear, on average, tends to be replaced every 30-40 years, and with the last major installations occurring in the 1980s, the current switchgear is due to be replaced.",
+     "lead": "POWL is projected to replace $362 million of switchgear products in the United States over the next five years, representing a 44% increase in revenue in the sector compared to the past five years and an EPS growth of $1.52 yearly."
+    },
+    {
+     "p": "The current switchgear market is valued at roughly $18.1 billion, and, estimating a 40% replacement rate through the brick and mortar production during the 1970s and 80s, over the next five years, $7.2 billion in switchgear will need to be replaced going into 2030. Given Powell’s expertise in niche switchgear operations, a 5% market share in these replacements can be suggested, leading to revenue from switchgear replacements to generate roughly $362 million in revenue ($18.2M profit yearly) for POWL. With the last five years of POWL’s revenue in the electric utility sector being ~$823 million, the growth through switchgear replacement alone would drive this sector revenue to grow 44% over the next five years."
+    }
+   ],
+   "side": [
+    "replace"
+   ]
+  },
+  {
+   "rows": [
+    {
+     "h": "Catalyst 3: Operating Leverage Expansion"
+    },
+    {
+     "p": "POWL has had a strong history of beating earnings expectations, showcasing that the AI growth in the last few years has fueled consistent profits for POWL. With the company’s revenue being primarily in oil and petroleum gas, a sector that has provided consistent income for the company, the shift towards focus in the electric utility sector will push POWL to continue this trend. This, along with strong executive leadership that has resulted in little turnover, such as CEO Brett Cope having a tenure of over 10 years and minimal executive changes, has caused the EPS of the stock to skyrocket as well.",
+     "lead": "POWL has strong consumer sentiment about the company, with an expected share price and EPS to continue to grow into 2026."
+    }
+   ],
+   "side": [
+    "margin"
+   ]
+  },
+  {
+   "pair": [
+    "revenue",
+    "eps"
+   ]
+  },
+  {
+   "pair": [
+    "orders",
+    "backlog"
+   ]
+  },
+  {
+   "h": "Investment Risks"
+  },
+  {
+   "cols": [
+    [
+     {
+      "p": "While artificial intelligence has been skyrocketing the last few years, the worries about being in an “AI bubble” have grown with time, which could affect switchgear production for POWL in data centers. Additionally, environmental concerns have sharpened the growing negative sentiment towards AI. Roughly 17.4 billion gallons of water were used by US data centers, and an additional 211 billion gallons of water were used indirectly to cool the electricity used to power data centers. As these statistics continue to grow and the opposition against data centers increases, production of data centers that would bring revenue to POWL could slow or diminish entirely.",
+      "lead": "Confidence in the future of artificial intelligence is uncertain."
+     }
+    ],
+    [
+     {
+      "p": "POWL has reported profits up 33% in a recent quarter, but the operating cash flow fell 58% YoY. Funding future projects with a lower operating cash flow could cause capital stress on POWL in the future, with expected deal flow to increase. Failure to be able to fund future projects paves the way for larger companies in the market, such as Schneider Electric and Siemens AG, to profit from these projects instead.",
+      "lead": "Stagnant movement may lead to strong growth in the near future."
+     }
+    ]
+   ]
+  },
+  {
+   "rows": [
+    {
+     "h": "Valuation"
+    },
+    {
+     "p": "This target is based on applying an expected profit of $64 million to the 2025 profits. This led to a new EPS of $18.83 for FY2026. This estimate is derived from a consensus in AI data center production, along with rescaling current switchgear products and continuous strong consumer sentiment.",
+     "lead": "POWL is trading at $529.54 as of market close on March 10, 2026. Over the next 12 months, there’s an anticipated 32% upside, which supports a price target of $697."
+    }
+   ],
+   "side": [
+    "target"
+   ]
+  },
+  {
+   "table": [
+    [
+     "Company",
+     "Ticker",
+     "Price",
+     "Mkt cap ($M)",
+     "EV ($M)",
+     "Diluted shares (M)",
+     "EBIT ($M)",
+     "EBITDA ($M)",
+     "EV/EBIT",
+     "EV/EBITDA"
+    ],
+    [
+     "R&S Group Holdings",
+     "RSGN",
+     "$23.15",
+     "1,023.4",
+     "1,139.3",
+     "37.4",
+     "90.2",
+     "98.1",
+     "12.63x",
+     "11.61x"
+    ],
+    [
+     "Eaton",
+     "ETN",
+     "$361.06",
+     "151,949.3",
+     "161,655.4",
+     "390.1",
+     "5,353.0",
+     "6,348.0",
+     "30.13x",
+     "25.47x"
+    ],
+    [
+     "ABB",
+     "ABBN",
+     "$86.75",
+     "165,833.5",
+     "167,726.5",
+     "1,827.0",
+     "5,653.6",
+     "6,482.0",
+     "29.67x",
+     "25.88x"
+    ],
+    [
+     "Schneider Electric",
+     "SU",
+     "$58.77",
+     "177,490.7",
+     "191,185.6",
+     "566.0",
+     "7,193.2",
+     "8,927.0",
+     "56.58x",
+     "21.42x"
+    ],
+    [
+     "Siemens",
+     "SIE",
+     "$133.92",
+     "235,128.5",
+     "290,323.1",
+     "786.8",
+     "10,561.2",
+     "14,479.7",
+     "74.49x",
+     "20.05x"
+    ],
+    [
+     "Powell Industries",
+     "POWL",
+     "$529.54",
+     "6,402.1",
+     "5,901.1",
+     "12.1",
+     "226.5",
+     "234.1",
+     "26.05x",
+     "25.21x"
+    ],
+    [
+     "High",
+     "",
+     "$529.54",
+     "235,128.5",
+     "290,323.1",
+     "1,827.0",
+     "10,561.2",
+     "14,479.7",
+     "74.49x",
+     "25.88x"
+    ],
+    [
+     "Low",
+     "",
+     "$23.15",
+     "1,023.4",
+     "1,139.3",
+     "12.1",
+     "90.2",
+     "98.1",
+     "12.63x",
+     "11.61x"
+    ],
+    [
+     "Mean",
+     "",
+     "$198.86",
+     "122,971.2",
+     "136,321.8",
+     "603.2",
+     "4,846.3",
+     "6,094.8",
+     "38.26x",
+     "21.61x"
+    ],
+    [
+     "Median",
+     "",
+     "$110.33",
+     "158,891.4",
+     "164,691.0",
+     "478.1",
+     "5,503.3",
+     "6,415.0",
+     "29.90x",
+     "23.32x"
+    ]
+   ],
+   "cls": "comps",
+   "self": 6,
+   "title": "Comparable companies",
+   "cap": "As of March 10, 2026, before the split. High, low, mean and median include Powell."
+  }
+ ],
+ "figs": {
+  "industry": {
+   "type": "hbars",
+   "title": "Oil and gas is still the largest customer",
+   "sub": "Share of fiscal 2025 revenue",
+   "fmt": "pct",
+   "items": [
+    {
+     "name": "Oil and gas",
+     "short": "Oil and gas",
+     "v": 38,
+     "color": "var(--c1)",
+     "kind": "Share of revenue"
+    },
+    {
+     "name": "Electric utility",
+     "short": "Electric utility",
+     "v": 24,
+     "color": "var(--c1)",
+     "kind": "Share of revenue"
+    },
+    {
+     "name": "Commercial and other industrial",
+     "short": "Commercial",
+     "v": 15,
+     "color": "var(--c1)",
+     "kind": "Share of revenue"
+    },
+    {
+     "name": "Petrochemical",
+     "short": "Petrochemical",
+     "v": 14,
+     "color": "var(--c1)",
+     "kind": "Share of revenue"
+    },
+    {
+     "name": "Light rail traction power",
+     "short": "Light rail",
+     "v": 4,
+     "color": "var(--c1)",
+     "kind": "Share of revenue"
+    },
+    {
+     "name": "Other",
+     "short": "Other",
+     "v": 5,
+     "color": "var(--c1)",
+     "kind": "Share of revenue"
+    }
+   ],
+   "table": [
+    [
+     "Industry",
+     "Share"
+    ],
+    [
+     "Oil and gas",
+     "38%"
+    ],
+    [
+     "Electric utility",
+     "24%"
+    ],
+    [
+     "Commercial and other industrial",
+     "15%"
+    ],
+    [
+     "Petrochemical",
+     "14%"
+    ],
+    [
+     "Light rail traction power",
+     "4%"
+    ],
+    [
+     "Other",
+     "5%"
+    ]
+   ],
+   "png": "images/powl-industry.png"
+  },
+  "revenue": {
+   "type": "bars",
+   "title": "Revenue more than doubled in four years",
+   "sub": "$ in millions",
+   "fmt": "usdM",
+   "values": true,
+   "hi": 1300,
+   "x": [
+    "FY21",
+    "FY22",
+    "FY23",
+    "FY24",
+    "FY25"
+   ],
+   "series": [
+    {
+     "name": "Revenue",
+     "color": "var(--c1)",
+     "v": [
+      470.6,
+      532.6,
+      699.3,
+      1012.4,
+      1104.3
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Fiscal year",
+     "Revenue, $M"
+    ],
+    [
+     "FY21",
+     "470.6"
+    ],
+    [
+     "FY22",
+     "532.6"
+    ],
+    [
+     "FY23",
+     "699.3"
+    ],
+    [
+     "FY24",
+     "1,012.4"
+    ],
+    [
+     "FY25",
+     "1,104.3"
+    ]
+   ],
+   "png": "images/powl-revenue.png"
+  },
+  "margin": {
+   "type": "bars",
+   "title": "Operating margin went from 1% to 20%",
+   "sub": "EBIT as a share of revenue",
+   "fmt": "pct1",
+   "values": true,
+   "hi": 23,
+   "x": [
+    "FY22",
+    "FY23",
+    "FY24",
+    "FY25"
+   ],
+   "series": [
+    {
+     "name": "EBIT margin",
+     "color": "var(--c1)",
+     "v": [
+      1.4,
+      8.9,
+      17.7,
+      19.7
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Fiscal year",
+     "EBIT margin"
+    ],
+    [
+     "FY22",
+     "1.4%"
+    ],
+    [
+     "FY23",
+     "8.9%"
+    ],
+    [
+     "FY24",
+     "17.7%"
+    ],
+    [
+     "FY25",
+     "19.7%"
+    ]
+   ],
+   "png": "images/powl-margin.png"
+  },
+  "funnel": {
+   "type": "bars",
+   "title": "4% of planned data center spend is $183M",
+   "sub": "$ in millions",
+   "fmt": "usdM",
+   "values": true,
+   "hi": 560,
+   "x": [
+    "Utility revenue, 2025",
+    "Data centers, 2026",
+    "Both"
+   ],
+   "short": [
+    "Utility",
+    "Data centers",
+    "Both"
+   ],
+   "colors": [
+    "var(--b2)",
+    "var(--c1)",
+    "var(--b4)"
+   ],
+   "series": [
+    {
+     "name": "Revenue",
+     "color": "var(--c1)",
+     "v": [
+      276,
+      183,
+      459
+     ]
+    }
+   ],
+   "from": [
+    0,
+    276,
+    0
+   ],
+   "level": [
+    276,
+    459,
+    null
+   ],
+   "notes": [
+    "25% of $1,104M",
+    "679 centers at $6.75M each, 4% share",
+    "66.3% above 2025 utility revenue"
+   ],
+   "table": [
+    [
+     "",
+     "$M"
+    ],
+    [
+     "Electric utility revenue, 2025",
+     "276"
+    ],
+    [
+     "New data center revenue, 2026",
+     "183"
+    ],
+    [
+     "Both",
+     "459"
+    ]
+   ],
+   "png": "images/powl-funnel.png"
+  },
+  "replace": {
+   "type": "hbars",
+   "title": "From the switchgear market to Powell's share",
+   "sub": "$ in millions, over five years",
+   "fmt": "usdM",
+   "items": [
+    {
+     "name": "Switchgear market",
+     "short": "Market",
+     "v": 18100,
+     "color": "var(--b2)",
+     "kind": "Size"
+    },
+    {
+     "name": "Due for replacement by 2030",
+     "short": "Due by 2030",
+     "v": 7200,
+     "color": "var(--b3)",
+     "kind": "Size",
+     "note": "40% replacement rate"
+    },
+    {
+     "name": "Powell replacements",
+     "short": "Powell",
+     "v": 362,
+     "color": "var(--c1)",
+     "kind": "Revenue",
+     "note": "5% share, $18.2M of profit a year"
+    }
+   ],
+   "table": [
+    [
+     "",
+     "$M"
+    ],
+    [
+     "Switchgear market",
+     "18,100"
+    ],
+    [
+     "Due for replacement by 2030",
+     "7,200"
+    ],
+    [
+     "Powell replacements",
+     "362"
+    ]
+   ],
+   "png": "images/powl-replace.png"
+  },
+  "growth": {
+   "type": "bars",
+   "title": "Data centers are the largest driver of growth",
+   "fmt": "pct",
+   "values": true,
+   "x": [
+    "Baseline volume",
+    "Data center production",
+    "Switchgear replacements",
+    "Total, 2026E"
+   ],
+   "short": [
+    "Baseline",
+    "Data centers",
+    "Replacement",
+    "Total"
+   ],
+   "series": [
+    {
+     "name": "Growth",
+     "color": "var(--c1)",
+     "v": [
+      20,
+      56,
+      44,
+      120
+     ]
+    }
+   ],
+   "from": [
+    0,
+    20,
+    76,
+    0
+   ],
+   "level": [
+    20,
+    76,
+    120,
+    null
+   ],
+   "colors": [
+    "var(--b2)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--b4)"
+   ],
+   "notes": [
+    "Growth without the two catalysts",
+    "Catalyst 1",
+    "Catalyst 2",
+    null
+   ],
+   "table": [
+    [
+     "Driver",
+     "Growth"
+    ],
+    [
+     "Baseline volume",
+     "20%"
+    ],
+    [
+     "Data center production",
+     "56%"
+    ],
+    [
+     "Switchgear replacements",
+     "44%"
+    ],
+    [
+     "Total, 2026E",
+     "120%"
+    ]
+   ],
+   "sub": "Revenue growth by driver",
+   "hi": 135,
+   "png": "images/powl-growth.png"
+  },
+  "eps": {
+   "type": "bars",
+   "title": "FY26 EPS came in close to my number",
+   "sub": "Diluted EPS, before the 3-for-1 split",
+   "fmt": "usd",
+   "values": true,
+   "hi": 22,
+   "x": [
+    "FY23",
+    "FY24",
+    "FY25",
+    "FY26, Street",
+    "FY26, mine",
+    "FY26, actual"
+   ],
+   "short": [
+    "FY23",
+    "FY24",
+    "FY25",
+    "Street",
+    "Mine",
+    "Actual"
+   ],
+   "colors": [
+    "var(--c1)",
+    "var(--c1)",
+    "var(--c1)",
+    "var(--c2)",
+    "var(--e1)",
+    "var(--c3)"
+   ],
+   "legend": [
+    [
+     "Actual",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Street for FY26",
+     "var(--c2)",
+     "sq"
+    ],
+    [
+     "My FY26",
+     "var(--e1)",
+     "sq"
+    ],
+    [
+     "FY26 as reported",
+     "var(--c3)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "EPS",
+     "color": "var(--c1)",
+     "v": [
+      4.5,
+      12.29,
+      14.86,
+      15.08,
+      18.83,
+      18.12
+     ]
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    null,
+    "Consensus when I pitched it",
+    "My estimate in March 2026",
+    "Reported in November as $6.04 after the split"
+   ],
+   "table": [
+    [
+     "",
+     "EPS"
+    ],
+    [
+     "FY23",
+     "$4.50"
+    ],
+    [
+     "FY24",
+     "$12.29"
+    ],
+    [
+     "FY25",
+     "$14.86"
+    ],
+    [
+     "FY26, Street",
+     "$15.08"
+    ],
+    [
+     "FY26, mine",
+     "$18.83"
+    ],
+    [
+     "FY26, actual",
+     "$18.12"
+    ]
+   ],
+   "png": "images/powl-eps.png"
+  },
+  "peers": {
+   "type": "lines",
+   "title": "Powell left the larger electrical names behind",
+   "sub": "Share price over the year before the pitch, start = 100. Each in its own currency.",
+   "legend": [
+    [
+     "Powell",
+     "var(--c1)",
+     "ln"
+    ],
+    [
+     "Eaton",
+     "var(--c3)",
+     "ln"
+    ],
+    [
+     "Siemens",
+     "var(--c4)",
+     "ln"
+    ],
+    [
+     "Schneider",
+     "var(--c2)",
+     "ln"
+    ]
+   ],
+   "dates": true,
+   "ends": true,
+   "x": [
+    "2025-03-10",
+    "2025-03-11",
+    "2025-03-12",
+    "2025-03-13",
+    "2025-03-14",
+    "2025-03-17",
+    "2025-03-18",
+    "2025-03-19",
+    "2025-03-20",
+    "2025-03-21",
+    "2025-03-24",
+    "2025-03-25",
+    "2025-03-26",
+    "2025-03-27",
+    "2025-03-28",
+    "2025-03-31",
+    "2025-04-01",
+    "2025-04-02",
+    "2025-04-03",
+    "2025-04-04",
+    "2025-04-07",
+    "2025-04-08",
+    "2025-04-09",
+    "2025-04-10",
+    "2025-04-11",
+    "2025-04-14",
+    "2025-04-15",
+    "2025-04-16",
+    "2025-04-17",
+    "2025-04-21",
+    "2025-04-22",
+    "2025-04-23",
+    "2025-04-24",
+    "2025-04-25",
+    "2025-04-28",
+    "2025-04-29",
+    "2025-04-30",
+    "2025-05-01",
+    "2025-05-02",
+    "2025-05-05",
+    "2025-05-06",
+    "2025-05-07",
+    "2025-05-08",
+    "2025-05-09",
+    "2025-05-12",
+    "2025-05-13",
+    "2025-05-14",
+    "2025-05-15",
+    "2025-05-16",
+    "2025-05-19",
+    "2025-05-20",
+    "2025-05-21",
+    "2025-05-22",
+    "2025-05-23",
+    "2025-05-27",
+    "2025-05-28",
+    "2025-05-29",
+    "2025-05-30",
+    "2025-06-02",
+    "2025-06-03",
+    "2025-06-04",
+    "2025-06-05",
+    "2025-06-06",
+    "2025-06-09",
+    "2025-06-10",
+    "2025-06-11",
+    "2025-06-12",
+    "2025-06-13",
+    "2025-06-16",
+    "2025-06-17",
+    "2025-06-18",
+    "2025-06-20",
+    "2025-06-23",
+    "2025-06-24",
+    "2025-06-25",
+    "2025-06-26",
+    "2025-06-27",
+    "2025-06-30",
+    "2025-07-01",
+    "2025-07-02",
+    "2025-07-03",
+    "2025-07-07",
+    "2025-07-08",
+    "2025-07-09",
+    "2025-07-10",
+    "2025-07-11",
+    "2025-07-14",
+    "2025-07-15",
+    "2025-07-16",
+    "2025-07-17",
+    "2025-07-18",
+    "2025-07-21",
+    "2025-07-22",
+    "2025-07-23",
+    "2025-07-24",
+    "2025-07-25",
+    "2025-07-28",
+    "2025-07-29",
+    "2025-07-30",
+    "2025-07-31",
+    "2025-08-01",
+    "2025-08-04",
+    "2025-08-05",
+    "2025-08-06",
+    "2025-08-07",
+    "2025-08-08",
+    "2025-08-11",
+    "2025-08-12",
+    "2025-08-13",
+    "2025-08-14",
+    "2025-08-15",
+    "2025-08-18",
+    "2025-08-19",
+    "2025-08-20",
+    "2025-08-21",
+    "2025-08-22",
+    "2025-08-25",
+    "2025-08-26",
+    "2025-08-27",
+    "2025-08-28",
+    "2025-08-29",
+    "2025-09-02",
+    "2025-09-03",
+    "2025-09-04",
+    "2025-09-05",
+    "2025-09-08",
+    "2025-09-09",
+    "2025-09-10",
+    "2025-09-11",
+    "2025-09-12",
+    "2025-09-15",
+    "2025-09-16",
+    "2025-09-17",
+    "2025-09-18",
+    "2025-09-19",
+    "2025-09-22",
+    "2025-09-23",
+    "2025-09-24",
+    "2025-09-25",
+    "2025-09-26",
+    "2025-09-29",
+    "2025-09-30",
+    "2025-10-01",
+    "2025-10-02",
+    "2025-10-03",
+    "2025-10-06",
+    "2025-10-07",
+    "2025-10-08",
+    "2025-10-09",
+    "2025-10-10",
+    "2025-10-13",
+    "2025-10-14",
+    "2025-10-15",
+    "2025-10-16",
+    "2025-10-17",
+    "2025-10-20",
+    "2025-10-21",
+    "2025-10-22",
+    "2025-10-23",
+    "2025-10-24",
+    "2025-10-27",
+    "2025-10-28",
+    "2025-10-29",
+    "2025-10-30",
+    "2025-10-31",
+    "2025-11-03",
+    "2025-11-04",
+    "2025-11-05",
+    "2025-11-06",
+    "2025-11-07",
+    "2025-11-10",
+    "2025-11-11",
+    "2025-11-12",
+    "2025-11-13",
+    "2025-11-14",
+    "2025-11-17",
+    "2025-11-18",
+    "2025-11-19",
+    "2025-11-20",
+    "2025-11-21",
+    "2025-11-24",
+    "2025-11-25",
+    "2025-11-26",
+    "2025-11-28",
+    "2025-12-01",
+    "2025-12-02",
+    "2025-12-03",
+    "2025-12-04",
+    "2025-12-05",
+    "2025-12-08",
+    "2025-12-09",
+    "2025-12-10",
+    "2025-12-11",
+    "2025-12-12",
+    "2025-12-15",
+    "2025-12-16",
+    "2025-12-17",
+    "2025-12-18",
+    "2025-12-19",
+    "2025-12-22",
+    "2025-12-23",
+    "2025-12-24",
+    "2025-12-26",
+    "2025-12-29",
+    "2025-12-30",
+    "2025-12-31",
+    "2026-01-02",
+    "2026-01-05",
+    "2026-01-06",
+    "2026-01-07",
+    "2026-01-08",
+    "2026-01-09",
+    "2026-01-12",
+    "2026-01-13",
+    "2026-01-14",
+    "2026-01-15",
+    "2026-01-16",
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-09",
+    "2026-03-10"
+   ],
+   "series": [
+    {
+     "name": "Powell",
+     "color": "var(--c1)",
+     "v": [
+      100.0,
+      103.36,
+      105.71,
+      105.37,
+      109.6,
+      113.58,
+      114.74,
+      114.74,
+      114.64,
+      116.46,
+      124.07,
+      123.97,
+      117.16,
+      114.38,
+      111.72,
+      107.68,
+      111.19,
+      114.6,
+      107.38,
+      103.96,
+      106.71,
+      103.53,
+      115.8,
+      109.33,
+      109.5,
+      108.7,
+      109.56,
+      105.54,
+      105.73,
+      100.76,
+      104.84,
+      110.41,
+      116.54,
+      117.96,
+      117.14,
+      117.49,
+      115.76,
+      120.82,
+      122.15,
+      121.35,
+      120.22,
+      110.54,
+      112.5,
+      110.49,
+      118.77,
+      123.19,
+      116.8,
+      112.36,
+      115.8,
+      115.4,
+      114.62,
+      110.32,
+      109.54,
+      110.43,
+      114.56,
+      109.77,
+      107.72,
+      107.21,
+      109.14,
+      109.75,
+      112.16,
+      115.44,
+      120.73,
+      120.25,
+      117.43,
+      121.89,
+      122.21,
+      118.76,
+      123.36,
+      114.36,
+      113.1,
+      110.89,
+      114.11,
+      119.14,
+      120.27,
+      126.04,
+      134.59,
+      133.04,
+      132.77,
+      138.14,
+      137.59,
+      136.47,
+      136.81,
+      133.97,
+      134.57,
+      134.4,
+      133.11,
+      133.45,
+      137.55,
+      149.52,
+      144.28,
+      139.65,
+      139.71,
+      148.53,
+      151.81,
+      157.01,
+      153.23,
+      147.49,
+      145.8,
+      149.88,
+      143.92,
+      145.5,
+      149.35,
+      144.04,
+      147.54,
+      154.14,
+      167.42,
+      170.79,
+      164.18,
+      161.52,
+      160.97,
+      164.18,
+      160.63,
+      155.83,
+      158.62,
+      166.22,
+      163.32,
+      172.73,
+      173.45,
+      171.48,
+      168.25,
+      166.74,
+      162.56,
+      171.14,
+      169.56,
+      172.2,
+      175.04,
+      175.1,
+      184.85,
+      181.85,
+      190.93,
+      188.53,
+      184.16,
+      192.36,
+      187.94,
+      191.48,
+      184.73,
+      185.62,
+      179.37,
+      183.94,
+      191.56,
+      192.68,
+      200.53,
+      194.41,
+      192.21,
+      197.04,
+      198.03,
+      199.37,
+      195.68,
+      190.31,
+      199.75,
+      200.51,
+      208.46,
+      213.86,
+      209.07,
+      220.75,
+      220.2,
+      210.43,
+      215.97,
+      230.72,
+      236.51,
+      242.92,
+      258.15,
+      238.76,
+      242.37,
+      246.98,
+      240.3,
+      250.18,
+      237.06,
+      230.97,
+      236.34,
+      229.6,
+      225.18,
+      207.47,
+      208.4,
+      200.91,
+      203.34,
+      180.35,
+      186.08,
+      178.3,
+      189.7,
+      197.57,
+      203.41,
+      204.32,
+      202.03,
+      203.87,
+      204.49,
+      212.99,
+      216.27,
+      216.75,
+      218.13,
+      227.48,
+      229.3,
+      213.09,
+      207.3,
+      210.28,
+      200.59,
+      207.83,
+      210.45,
+      212.74,
+      214.07,
+      212.52,
+      215.48,
+      212.33,
+      207.02,
+      201.52,
+      222.85,
+      228.45,
+      227.57,
+      224.96,
+      227.46,
+      231.04,
+      244.36,
+      252.3,
+      253.67,
+      256.36,
+      265.48,
+      270.74,
+      266.68,
+      269.85,
+      264.21,
+      267.68,
+      279.59,
+      280.31,
+      288.85,
+      280.41,
+      278.38,
+      286.52,
+      333.34,
+      340.6,
+      369.32,
+      355.21,
+      360.5,
+      374.45,
+      374.8,
+      369.85,
+      355.04,
+      343.24,
+      339.07,
+      345.67,
+      343.98,
+      353.48,
+      347.05,
+      335.6,
+      330.99,
+      336.62,
+      323.1,
+      324.22,
+      317.98,
+      305.75,
+      328.77,
+      334.74
+     ]
+    },
+    {
+     "name": "Eaton",
+     "color": "var(--c3)",
+     "v": [
+      100.0,
+      101.69,
+      105.2,
+      102.19,
+      105.76,
+      107.07,
+      104.69,
+      106.11,
+      106.46,
+      106.42,
+      109.09,
+      108.07,
+      102.85,
+      101.19,
+      98.76,
+      97.92,
+      99.67,
+      102.24,
+      93.96,
+      88.8,
+      90.94,
+      90.59,
+      102.15,
+      97.52,
+      99.97,
+      100.08,
+      99.82,
+      96.96,
+      96.65,
+      93.47,
+      96.15,
+      99.3,
+      103.39,
+      104.04,
+      103.65,
+      104.71,
+      106.04,
+      108.66,
+      107.96,
+      107.55,
+      107.38,
+      108.86,
+      110.6,
+      111.62,
+      116.02,
+      119.14,
+      118.54,
+      117.73,
+      118.54,
+      118.62,
+      118.24,
+      116.11,
+      115.66,
+      115.65,
+      118.21,
+      117.31,
+      117.0,
+      115.34,
+      114.86,
+      117.37,
+      117.82,
+      117.6,
+      119.39,
+      117.36,
+      116.8,
+      117.33,
+      118.99,
+      116.59,
+      121.76,
+      119.06,
+      120.62,
+      119.31,
+      119.93,
+      123.65,
+      123.32,
+      125.41,
+      127.24,
+      128.59,
+      127.89,
+      129.03,
+      130.48,
+      129.13,
+      128.59,
+      129.6,
+      128.83,
+      129.9,
+      129.78,
+      130.44,
+      130.72,
+      137.14,
+      136.39,
+      134.6,
+      134.24,
+      136.97,
+      138.65,
+      141.27,
+      141.48,
+      140.49,
+      140.52,
+      138.58,
+      137.35,
+      138.6,
+      128.4,
+      129.02,
+      129.74,
+      130.7,
+      129.72,
+      130.87,
+      128.77,
+      127.91,
+      126.45,
+      127.34,
+      125.72,
+      124.71,
+      124.41,
+      125.22,
+      124.55,
+      126.8,
+      126.58,
+      128.0,
+      125.77,
+      123.82,
+      123.55,
+      125.43,
+      125.73,
+      125.89,
+      125.44,
+      130.49,
+      129.71,
+      131.8,
+      135.28,
+      133.71,
+      130.89,
+      133.74,
+      134.9,
+      136.27,
+      132.75,
+      134.08,
+      131.39,
+      131.69,
+      132.25,
+      134.81,
+      134.66,
+      135.72,
+      134.53,
+      136.89,
+      133.62,
+      135.69,
+      135.87,
+      132.95,
+      135.21,
+      134.85,
+      137.5,
+      135.29,
+      134.47,
+      136.05,
+      134.53,
+      129.89,
+      134.15,
+      135.55,
+      136.79,
+      135.45,
+      139.67,
+      138.0,
+      137.44,
+      139.25,
+      136.06,
+      138.84,
+      135.95,
+      134.64,
+      136.73,
+      132.53,
+      133.06,
+      127.54,
+      126.94,
+      123.46,
+      121.86,
+      124.51,
+      118.22,
+      119.49,
+      119.03,
+      121.27,
+      123.08,
+      124.6,
+      122.37,
+      119.99,
+      120.88,
+      122.09,
+      121.63,
+      123.7,
+      123.11,
+      127.32,
+      126.21,
+      119.59,
+      120.03,
+      118.85,
+      113.76,
+      113.81,
+      114.48,
+      115.41,
+      116.28,
+      116.59,
+      116.05,
+      115.79,
+      115.58,
+      114.73,
+      117.9,
+      116.08,
+      119.94,
+      116.23,
+      115.48,
+      116.89,
+      118.55,
+      119.73,
+      119.28,
+      120.12,
+      123.82,
+      121.61,
+      121.74,
+      120.33,
+      119.31,
+      119.69,
+      122.9,
+      125.11,
+      127.65,
+      126.59,
+      129.48,
+      130.59,
+      131.48,
+      127.76,
+      134.66,
+      135.82,
+      135.97,
+      142.68,
+      140.6,
+      140.21,
+      141.02,
+      137.02,
+      135.92,
+      134.5,
+      130.42,
+      134.92,
+      134.55,
+      134.93,
+      135.41,
+      135.95,
+      128.08,
+      127.68,
+      127.8,
+      125.27,
+      127.47,
+      130.06
+     ]
+    },
+    {
+     "name": "Siemens",
+     "color": "var(--c4)",
+     "v": [
+      100.0,
+      97.72,
+      99.32,
+      99.17,
+      101.47,
+      102.58,
+      103.77,
+      103.63,
+      102.65,
+      100.2,
+      98.66,
+      100.22,
+      98.29,
+      97.0,
+      94.57,
+      92.78,
+      94.02,
+      94.02,
+      86.46,
+      81.27,
+      77.32,
+      80.01,
+      77.57,
+      81.85,
+      79.11,
+      81.3,
+      81.13,
+      81.5,
+      81.88,
+      81.88,
+      82.89,
+      86.03,
+      87.85,
+      90.54,
+      89.78,
+      88.55,
+      88.42,
+      88.42,
+      91.86,
+      92.49,
+      91.48,
+      91.57,
+      93.35,
+      93.72,
+      97.09,
+      98.58,
+      98.1,
+      97.13,
+      96.3,
+      97.11,
+      97.31,
+      96.76,
+      95.05,
+      92.95,
+      96.76,
+      95.23,
+      93.08,
+      92.73,
+      93.54,
+      93.72,
+      95.47,
+      95.99,
+      95.8,
+      96.02,
+      95.91,
+      96.19,
+      95.16,
+      94.11,
+      94.57,
+      93.7,
+      92.4,
+      91.64,
+      91.42,
+      93.91,
+      93.52,
+      94.07,
+      97.53,
+      95.29,
+      94.42,
+      96.1,
+      96.89,
+      95.6,
+      95.03,
+      98.73,
+      99.3,
+      97.66,
+      96.45,
+      95.58,
+      95.07,
+      98.95,
+      98.16,
+      98.31,
+      96.48,
+      99.69,
+      99.5,
+      99.52,
+      98.8,
+      99.41,
+      100.24,
+      98.47,
+      93.24,
+      94.92,
+      95.8,
+      95.88,
+      99.43,
+      101.75,
+      99.85,
+      101.18,
+      100.81,
+      102.12,
+      102.56,
+      102.25,
+      104.31,
+      102.23,
+      102.3,
+      103.72,
+      103.11,
+      102.85,
+      102.01,
+      103.7,
+      103.59,
+      100.13,
+      100.46,
+      100.72,
+      98.95,
+      100.99,
+      100.04,
+      100.0,
+      100.28,
+      100.07,
+      100.79,
+      98.97,
+      98.62,
+      99.82,
+      100.0,
+      99.41,
+      100.26,
+      99.1,
+      97.99,
+      100.15,
+      99.04,
+      100.35,
+      101.34,
+      105.6,
+      105.6,
+      106.5,
+      106.09,
+      107.38,
+      107.9,
+      106.09,
+      107.75,
+      104.36,
+      105.36,
+      106.94,
+      104.16,
+      106.48,
+      105.91,
+      105.95,
+      104.93,
+      106.65,
+      108.06,
+      107.82,
+      107.6,
+      108.14,
+      107.51,
+      108.23,
+      106.92,
+      107.27,
+      105.78,
+      103.9,
+      107.57,
+      108.32,
+      109.63,
+      99.39,
+      100.85,
+      97.64,
+      95.51,
+      95.71,
+      96.8,
+      95.95,
+      97.64,
+      99.39,
+      99.87,
+      99.96,
+      99.04,
+      99.52,
+      100.15,
+      100.79,
+      102.21,
+      102.61,
+      102.47,
+      101.4,
+      104.58,
+      103.79,
+      104.71,
+      103.98,
+      101.86,
+      103.24,
+      103.33,
+      103.61,
+      104.12,
+      104.12,
+      104.12,
+      103.79,
+      104.71,
+      104.71,
+      105.56,
+      107.09,
+      108.38,
+      112.19,
+      110.25,
+      111.3,
+      113.11,
+      114.6,
+      113.42,
+      114.21,
+      113.94,
+      111.08,
+      110.81,
+      112.96,
+      111.38,
+      111.45,
+      110.95,
+      109.85,
+      112.06,
+      112.22,
+      113.99,
+      114.14,
+      105.95,
+      107.05,
+      109.68,
+      112.06,
+      113.0,
+      112.19,
+      112.52,
+      109.92,
+      103.22,
+      107.18,
+      105.32,
+      107.33,
+      105.36,
+      104.86,
+      106.87,
+      108.87,
+      108.32,
+      104.29,
+      99.15,
+      101.97,
+      98.42,
+      98.42,
+      96.8,
+      101.64
+     ]
+    },
+    {
+     "name": "Schneider",
+     "color": "var(--c2)",
+     "v": [
+      100.0,
+      101.67,
+      103.97,
+      102.74,
+      104.06,
+      105.36,
+      107.17,
+      110.25,
+      108.17,
+      105.77,
+      105.89,
+      106.8,
+      104.24,
+      102.83,
+      99.11,
+      96.19,
+      98.54,
+      98.13,
+      92.65,
+      86.49,
+      85.15,
+      87.79,
+      85.54,
+      89.79,
+      89.91,
+      92.42,
+      95.25,
+      93.95,
+      93.7,
+      93.7,
+      91.1,
+      95.37,
+      97.22,
+      99.43,
+      99.09,
+      92.77,
+      93.2,
+      93.2,
+      98.49,
+      97.01,
+      96.96,
+      96.49,
+      98.33,
+      98.04,
+      100.89,
+      100.41,
+      100.48,
+      100.71,
+      100.02,
+      99.79,
+      101.12,
+      100.25,
+      100.91,
+      99.11,
+      101.76,
+      101.35,
+      101.51,
+      101.03,
+      100.27,
+      101.19,
+      102.72,
+      103.19,
+      103.9,
+      102.83,
+      104.04,
+      101.89,
+      100.87,
+      100.62,
+      101.3,
+      101.28,
+      99.29,
+      97.7,
+      97.15,
+      99.7,
+      98.36,
+      98.61,
+      104.97,
+      103.06,
+      101.48,
+      102.08,
+      102.88,
+      102.21,
+      102.26,
+      103.93,
+      102.9,
+      102.78,
+      102.08,
+      103.08,
+      101.57,
+      109.42,
+      108.24,
+      107.6,
+      105.8,
+      107.78,
+      109.04,
+      107.83,
+      107.76,
+      108.74,
+      109.17,
+      104.18,
+      97.63,
+      100.09,
+      98.04,
+      98.06,
+      100.55,
+      101.32,
+      99.79,
+      101.41,
+      99.5,
+      101.32,
+      100.68,
+      99.73,
+      101.89,
+      98.38,
+      98.13,
+      98.31,
+      97.33,
+      96.21,
+      96.51,
+      97.54,
+      95.87,
+      96.35,
+      99.16,
+      99.16,
+      99.63,
+      103.22,
+      101.99,
+      104.5,
+      104.82,
+      105.89,
+      106.69,
+      104.47,
+      103.58,
+      106.18,
+      105.48,
+      104.97,
+      105.23,
+      106.07,
+      105.45,
+      107.37,
+      106.91,
+      108.44,
+      111.75,
+      114.33,
+      113.97,
+      114.1,
+      112.23,
+      113.56,
+      113.65,
+      111.94,
+      112.69,
+      111.89,
+      112.76,
+      115.18,
+      112.32,
+      113.3,
+      113.99,
+      112.53,
+      113.69,
+      115.77,
+      118.1,
+      116.86,
+      117.48,
+      113.65,
+      112.32,
+      111.52,
+      109.2,
+      110.57,
+      107.33,
+      105.36,
+      106.55,
+      107.3,
+      109.13,
+      107.1,
+      107.55,
+      105.89,
+      103.4,
+      103.7,
+      104.24,
+      101.46,
+      101.69,
+      102.12,
+      103.74,
+      105.43,
+      104.95,
+      105.09,
+      104.75,
+      108.42,
+      107.49,
+      108.44,
+      106.91,
+      106.57,
+      109.15,
+      107.44,
+      110.77,
+      109.2,
+      105.43,
+      106.87,
+      107.64,
+      107.96,
+      107.69,
+      107.37,
+      107.37,
+      107.85,
+      107.69,
+      107.21,
+      108.19,
+      109.97,
+      109.84,
+      111.57,
+      106.98,
+      107.46,
+      108.08,
+      108.83,
+      105.43,
+      106.89,
+      107.33,
+      104.52,
+      103.9,
+      105.18,
+      105.82,
+      106.02,
+      107.23,
+      107.42,
+      110.18,
+      110.59,
+      112.55,
+      113.94,
+      112.92,
+      113.35,
+      115.43,
+      117.23,
+      117.46,
+      121.57,
+      121.13,
+      119.99,
+      116.09,
+      119.21,
+      118.37,
+      119.53,
+      118.55,
+      119.83,
+      120.93,
+      124.55,
+      126.29,
+      122.2,
+      115.72,
+      117.78,
+      115.38,
+      113.81,
+      111.89,
+      116.41
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Month end",
+     "Powell",
+     "Eaton",
+     "Siemens",
+     "Schneider"
+    ],
+    [
+     "2025-03-31",
+     "108",
+     "98",
+     "93",
+     "96"
+    ],
+    [
+     "2025-04-30",
+     "116",
+     "106",
+     "88",
+     "93"
+    ],
+    [
+     "2025-05-30",
+     "107",
+     "115",
+     "93",
+     "101"
+    ],
+    [
+     "2025-06-30",
+     "133",
+     "129",
+     "95",
+     "103"
+    ],
+    [
+     "2025-07-31",
+     "150",
+     "139",
+     "98",
+     "104"
+    ],
+    [
+     "2025-08-29",
+     "168",
+     "126",
+     "104",
+     "96"
+    ],
+    [
+     "2025-09-30",
+     "193",
+     "135",
+     "100",
+     "108"
+    ],
+    [
+     "2025-10-31",
+     "242",
+     "137",
+     "108",
+     "112"
+    ],
+    [
+     "2025-11-28",
+     "204",
+     "125",
+     "100",
+     "105"
+    ],
+    [
+     "2025-12-31",
+     "202",
+     "115",
+     "105",
+     "107"
+    ],
+    [
+     "2026-01-30",
+     "280",
+     "127",
+     "112",
+     "111"
+    ],
+    [
+     "2026-02-27",
+     "331",
+     "135",
+     "108",
+     "126"
+    ],
+    [
+     "2026-03-10",
+     "335",
+     "130",
+     "102",
+     "116"
+    ]
+   ],
+   "png": "images/powl-peers.png"
+  },
+  "backlog": {
+   "type": "bars",
+   "title": "Backlog has almost doubled in a year",
+   "sub": "$ in billions, end of each fiscal quarter",
+   "fmt": "usdB",
+   "values": true,
+   "hi": 3.2,
+   "x": [
+    "4Q25",
+    "1Q26",
+    "2Q26",
+    "3Q26",
+    "4Q26"
+   ],
+   "series": [
+    {
+     "name": "Backlog",
+     "color": "var(--c1)",
+     "v": [
+      1.4,
+      1.6,
+      1.8,
+      2.4,
+      2.7
+     ]
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    "The first quarter end after the pitch",
+    null,
+    null
+   ],
+   "table": [
+    [
+     "Quarter",
+     "Backlog, $B"
+    ],
+    [
+     "4Q25",
+     "1.4"
+    ],
+    [
+     "1Q26",
+     "1.6"
+    ],
+    [
+     "2Q26",
+     "1.8"
+    ],
+    [
+     "3Q26",
+     "2.4"
+    ],
+    [
+     "4Q26",
+     "2.7"
+    ]
+   ],
+   "png": "images/powl-backlog.png"
+  },
+  "orders": {
+   "type": "bars",
+   "title": "New orders jumped after the pitch",
+   "sub": "$ in millions, by fiscal quarter",
+   "fmt": "usdM",
+   "values": true,
+   "hi": 1080,
+   "x": [
+    "4Q25",
+    "1Q26",
+    "2Q26",
+    "3Q26",
+    "4Q26"
+   ],
+   "series": [
+    {
+     "name": "New orders",
+     "color": "var(--c1)",
+     "v": [
+      271,
+      439,
+      490,
+      934,
+      710
+     ]
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    null,
+    "Includes the data center order above $400M",
+    "Includes a $250M LNG order and an $85M data center order"
+   ],
+   "table": [
+    [
+     "Quarter",
+     "New orders, $M"
+    ],
+    [
+     "4Q25",
+     "271"
+    ],
+    [
+     "1Q26",
+     "439"
+    ],
+    [
+     "2Q26",
+     "490"
+    ],
+    [
+     "3Q26",
+     "934"
+    ],
+    [
+     "4Q26",
+     "710"
+    ]
+   ],
+   "png": "images/powl-orders.png"
+  },
+  "target": {
+   "type": "heat",
+   "eps": true,
+   "title": "Price target by FY26 EPS and multiple",
+   "sub": "Before the split. Price $529.54: red = below it, blue = at or above. Target $697 (37x, $18.83).",
+   "cols": [
+    31,
+    34,
+    37,
+    40,
+    43
+   ],
+   "rows": [
+    16.95,
+    17.89,
+    18.83,
+    19.77,
+    20.71
+   ],
+   "cells": [
+    [
+     525.45,
+     576.3,
+     627.15,
+     678.0,
+     728.85
+    ],
+    [
+     554.59,
+     608.26,
+     661.93,
+     715.6,
+     769.27
+    ],
+    [
+     583.73,
+     640.22,
+     696.71,
+     753.2,
+     809.69
+    ],
+    [
+     612.87,
+     672.18,
+     731.49,
+     790.8,
+     850.11
+    ],
+    [
+     642.01,
+     704.14,
+     766.27,
+     828.4,
+     890.53
+    ]
+   ],
+   "row": 2,
+   "col": 2,
+   "price": 529.54,
+   "year": "FY26",
+   "cents": true,
+   "note": "Rows are my FY26 EPS, from 10% lower to 10% higher.",
+   "png": "images/powl-target.png"
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2026-02-03",
+   "title": "Q1 fiscal 2026 results",
+   "note": "EPS was $3.40 against $2.86 a year earlier, before the split. Orders rose 63% to $439M and backlog reached $1.6B.",
+   "afterClose": true
+  },
+  {
+   "date": "2026-04-06",
+   "title": "3-for-1 stock split",
+   "note": "The first day of trading at the new price. My $697 target became $232.33."
+  },
+  {
+   "date": "2026-04-14",
+   "title": "Closes above my target",
+   "note": "The first close above $232.33, five weeks after the pitch. The stock peaked on May 11 at $322.05."
+  },
+  {
+   "date": "2026-05-04",
+   "title": "Q2 fiscal 2026 results",
+   "note": "Orders nearly doubled to $490M. Powell also announced a data center order above $400M, the largest in its history.",
+   "afterClose": true
+  },
+  {
+   "date": "2026-08-03",
+   "title": "Q3 fiscal 2026 results",
+   "note": "Orders were a record $934M. Revenue of $312M and EPS of $1.42 were both just short of consensus.",
+   "afterClose": true
+  },
+  {
+   "date": "2026-11-16",
+   "title": "Q4 fiscal 2026 results",
+   "note": "EPS was $2.23 for the quarter and $6.04 for the year, which is $18.12 before the split. Backlog was $2.7B.",
+   "afterClose": true
+  },
+  {
+   "date": "2026-11-20",
+   "title": "Cantor Fitzgerald cuts its target",
+   "note": "To $178 from $235, still Neutral."
+  },
+  {
+   "date": "2026-12-02",
+   "title": "JPMorgan downgrade",
+   "note": "To Neutral from Overweight, with the target at $210 from $250."
+  },
+  {
+   "date": "2027-02-02",
+   "title": "Q1 fiscal 2027 results",
+   "note": "I will be watching data center orders and whether gross margin holds near 30%. The company has not confirmed the date.",
+   "estimated": true
+  },
+  {
+   "date": "2027-05-04",
+   "title": "Q2 fiscal 2027 results",
+   "note": "A first look at how much of the $1.3B due from backlog this fiscal year has shipped.",
+   "estimated": true
+  },
+  {
+   "date": "2027-06-30",
+   "title": "New leased plant opens",
+   "note": "About 275,000 square feet, expected in fiscal Q3 2027.",
+   "when": "Spring 2027",
+   "estimated": true
+  },
+  {
+   "date": "2027-08-03",
+   "title": "Q3 fiscal 2027 results",
+   "note": "Petrochemical orders are expected to recover mostly in the second half of 2027.",
+   "estimated": true
+  }
+ ],
+ "commentary": [
+  {
+   "side": "for",
+   "from": "management",
+   "point": 1,
+   "who": "CEO Brett Cope",
+   "where": "Q2 fiscal 2026 results",
+   "date": "2026-05-04",
+   "text": "Powell won an order worth more than $400M for on-site power at a data center, the largest order in its history."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 1,
+   "who": "CEO Brett Cope",
+   "where": "Q3 fiscal 2026 earnings call",
+   "date": "2026-08-04",
+   "text": "Data center orders have clearly moved higher than a year ago, and later phases of the large project are possible. Fast delivery gives Powell some room on price."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 2,
+   "who": "CEO Brett Cope",
+   "where": "Q4 fiscal 2026 earnings call",
+   "date": "2026-11-17",
+   "text": "Electric utilities are the market he is pushing hardest for Powell's future. Utility revenue rose 21% in the year and orders rose 13%."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 3,
+   "who": "CFO Mike Metcalf",
+   "where": "Q4 fiscal 2026 earnings call",
+   "date": "2026-11-17",
+   "text": "Backlog is a record $2.7B and about $1.3B of it should ship in fiscal 2027. Gross margin was 34.9% in the quarter, and he expects another strong year."
+  },
+  {
+   "side": "for",
+   "from": "investor",
+   "point": 3,
+   "who": "Nick Ridenour, CompoundingAlpha",
+   "where": "Substack",
+   "date": "2026-12-29",
+   "text": "Backlog is up 96% in a year, Powell has $861M of cash and no debt, and utilities and commercial customers are now about half of revenue."
+  },
+  {
+   "side": "against",
+   "from": "investor",
+   "point": 1,
+   "who": "Nick Ridenour, CompoundingAlpha",
+   "where": "Substack",
+   "date": "2026-12-29",
+   "text": "Data centers are likely to want less custom equipment over time, which lets Eaton, Schneider, ABB and Siemens compete. A few very large orders also make up much of the growth."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 1,
+   "who": "CEO Brett Cope",
+   "where": "Q4 fiscal 2026 earnings call",
+   "date": "2026-11-17",
+   "text": "He calls data center work opportunistic. Some orders were cancelled in the quarter, which he put down to design changes rather than lost funding."
+  },
+  {
+   "side": "against",
+   "from": "investor",
+   "point": 3,
+   "who": "Nick Ridenour, CompoundingAlpha",
+   "where": "Substack",
+   "date": "2026-12-29",
+   "text": "The 34.9% gross margin may be a peak, with about 30% as the base. Much of the work is fixed price, so timing and costs matter."
+  },
+  {
+   "side": "against",
+   "from": "sellside",
+   "point": 3,
+   "who": "JPMorgan",
+   "where": "Downgrade to Neutral, target cut to $210 from $250",
+   "date": "2026-12-02",
+   "text": "The firm no longer rates the stock Overweight, two weeks after the year-end results. Its target is still above the current price."
+  },
+  {
+   "side": "against",
+   "from": "sellside",
+   "point": 3,
+   "who": "Cantor Fitzgerald",
+   "where": "Neutral, target cut to $178 from $235",
+   "date": "2026-11-20",
+   "text": "Cantor stayed Neutral and lowered its target after the results."
+  }
+ ]
+}

@@ -1,0 +1,2797 @@
+{
+ "ticker": "HSY",
+ "company": "Hershey",
+ "side": "short",
+ "pitched": "2026-11-24",
+ "target": 158.06,
+ "authors": "Jack Perry",
+ "rating": "Consumer Staples / Confectionery",
+ "bench": "SPY",
+ "stats": [
+  [
+   "Price",
+   "$176.56"
+  ],
+  [
+   "Market cap ($B)",
+   "$35.5"
+  ],
+  [
+   "Price target",
+   "$158.06"
+  ],
+  [
+   "FY28 forward P/E",
+   "17.6x"
+  ],
+  [
+   "Expected downside",
+   "−10.5%"
+  ]
+ ],
+ "estimates": [
+  [
+   "",
+   "FY27E",
+   "FY28E"
+  ],
+  [
+   "Volume growth, mine",
+   "−0.1%",
+   "−0.02%"
+  ],
+  [
+   "Volume growth, Street",
+   "0.9%",
+   "3.0%"
+  ],
+  [
+   "Price growth, mine",
+   "0.0%",
+   "2.0%"
+  ],
+  [
+   "Price growth, Street",
+   "2.6%",
+   "2.0%"
+  ],
+  [
+   "Gross margin, mine",
+   "42%",
+   "41%"
+  ],
+  [
+   "EPS, mine",
+   "",
+   "$8.97"
+  ]
+ ],
+ "statsNote": "As of the November 24, 2026 close. Volume and price are for North America confectionery.",
+ "lede": "After analyzing the North America Confectionery for HSY, which makes up roughly 80% of its sales, I believe that current changes in the economic landscape for SNAP users, along with the effects that the product shift back to more authentic chocolate products has on both its current premium pricing and margins, lead me to a target share price of $158 and a short on the company. I arrived at this share price by using my FY28 diluted EPS of $8.97 and the FY28 forward P/E of 17.6x, implying roughly an 11% downside.",
+ "points": [
+  "Increasing Candy Restrictions in SNAP Benefits Drawing Down HSY Volumes",
+  "Deteriorating Pricing Premium with Cocoa Shift and Competitive Landscape",
+  "Hershey Brand Repair Causing a Higher Level of Margin Compression"
+ ],
+ "writeup": [
+  {
+   "rows": [
+    {
+     "h": "Overview"
+    },
+    {
+     "p": "I chose to analyze FY28 EPS with certain catalysts, such as SNAP restrictions in certain states and the time HSY requires to shift its production process back to more premium chocolates, with implications beyond FY27. Additionally, there are some risks to my investment thesis. Firstly, if the premium pricing HSY has had over the past three quarters continues and we see a more inelastic product, this could create an unforeseen tailwind for the company. Additionally, my focus was not on their North American Salty Snacks or International segment. While I modeled these segments based on street views and past performance, unexpected tailwinds within these segments could play out. However, given the importance of the North America Confectionery segment to HSY revenue, I am firm in my conviction that over the next 2 fiscal years, performance will deteriorate due to both internal and external factors, and earnings performance will deteriorate with that."
+    }
+   ],
+   "side": [
+    "segments"
+   ]
+  },
+  {
+   "wide": "peers"
+  },
+  {
+   "rows": [
+    {
+     "h": "Thesis 1: Increasing Candy Restrictions in SNAP Benefits Drawing Down HSY Volumes"
+    },
+    {
+     "p": "In 2026, 10 states implemented candy restrictions for SNAP users, citing health concerns for Americans as the primary reason. With the shift in consumers, specifically within the Millennial and Gen-Z market, towards being more health-conscious, the government has taken notice and adjusted SNAP benefits to try to match consumption trends. Not only is this being realized in 2026, but 3 states have planned to implement candy restrictions in 2027, along with 1 in 2028. With the restriction, I believe we will see a decline in sales from SNAP benefits to a degree the street hasn’t priced in."
+    },
+    {
+     "p": "In a Numerator survey reported by FoodDive, roughly 60% of SNAP users within the states the ban is taking place in said that they would spend their own money on candy, which translates to roughly 40% who would not continue to purchase candy if SNAP benefits are eliminated from this. Putting this into perspective of the roughly $96B SNAP benefits and 2% of it being used on candy, with the 28% share of the US being under candy bans, this translates to roughly $215M lost in candy for the market and $70M for HSY given its 1/3 market share."
+    },
+    {
+     "p": "With this established, I checked if this trend was relevant with Walmart receipt data provided by Ibotta and found that candy purchases using SNAP were down 19.5% in states that had the ban imposed rather than a 9.5% decline nationally, showcasing that the benefits are continuing to be a headwind for candy and HSY sales. With these SNAP restrictions occurring in states that use the benefits more on candy than the average (21% vs 17%), I first believe that the SNAP-funded share of candy spend will increase to 5% by FY28 to reflect this. Next, looking at the reduction in SNAP-funded candy purchases, I believe candy purchase frequency will decline by 45% from the current 22.5% by FY28 as more consumers become health-focused and lose the benefits they once had for candy purchases. This translates to a North America Confectionery volume decline of 0.1% and 0.02% for FY27 and FY28, respectively. Though not substantial, these are well below consensus (+0.9% and 3.0%) and deviate negatively from Street’s revenue by $15M and $17M, respectively."
+    }
+   ],
+   "side": [
+    "map",
+    "funnel",
+    "ibotta"
+   ]
+  },
+  {
+   "wide": "volume"
+  },
+  {
+   "rows": [
+    {
+     "h": "Thesis 2: Deteriorating Pricing Premium with Cocoa Shift and Competitive Landscape"
+    },
+    {
+     "p": "Management recently announced that, within its Hershey and Reese’s lines, it would go back to using premium milk and dark chocolate cocoa for its products. Though this may seem like a benefit, when comparing HSY's premium pricing to its competitor Mars, HSY's premium is 12% higher, and it is 8-10% behind Mars in sales growth. This, combined with private label sales within stores continuing to grow, leads me to believe that the pricing premium that many assume will continue with shifting to the more lucrative input will actually have a negative effect has HSY won’t have the capabilities to raise prices that coincide with the “premium” chocolate its offering and will have to backtrack its 12%, 14%, and 13% price increases over the past three quarters to stay competitive."
+    },
+    {
+     "p": "Forecasting a deteriorating price realization that comes with HSY pricing premium, along with current cocoa futures prices and the effect it has on the mostly hedged Hershey company and roughly 35% of COGS that are associated with Cocoa prices, I project a $428M Cocoa savings in 2027 (which matches why HSY decided to switch back to cocoa as its input), but a roughly $90M loss due to the endeavor in the following years. As cocoa savings deteriorate, to stay competitive with both private labels and competitors such as Mars, HSY will have to reinvest up to 80% of its savings by FY28 back into pricing."
+    },
+    {
+     "p": "This primarily affects FY27 price increases, which I forecast to be roughly flat compared to Street’s 2.6% increase. I am in line with consensus on a 2% price increase in FY28, however. This translates to revenue falling roughly $37M and $295M lower than Street for the more important FY27."
+    }
+   ],
+   "side": [
+    "elastic",
+    "pricing"
+   ]
+  },
+  {
+   "pair": [
+    "cocoa",
+    "savings"
+   ]
+  },
+  {
+   "rows": [
+    {
+     "h": "Thesis 3: Hershey Brand Repair Causing a Higher Level of Margin Compression"
+    },
+    {
+     "p": "Building off of the last aspect of HSY putting more real cocoa and natural colors back into its chocolate products, not only does this affect the future pricing power of HSY, but with more natural cocoa in bars and limited pricing power, I believe we will not see a brief margin expansion that the street has priced in, but rather a flatter margin trend due to variable costs now increasing. Looking at additional COGS inputs outside of cocoa, with no variant view, I kept freight & logistics at 15% of COGS. I used 2027 and 2028 headline CPI expectations of 2.4% and 2.3% to drive how it affects freight and non-cocoa-related inflation."
+    },
+    {
+     "p": "HSY CEO Kirk Tanner recently told Bloomberg that the shift back to real chocolate would affect only 3% of the product line, but actually received pushback from Brad Reese, the grandson of H.B. Reese, who founded Reese’s Peanut Butter Cups, which makes me forecast that costs related to the rebranding will be higher than 3% Looking at natural color, I analyzed an interview Sensient, an artificial color manufacturer; and found their CEO saying that going back to natural colors would raise costs compared to artificial by 8x-10x. Taking into account roughly half of that, in my view, being a marketing stunt for their own company, with costs for the rebrand costing at least 4x more, I am taking a more conservative view but still higher than Tanner's commentary that the ingredient change costs will be roughly $100M a year and scale with volume changes."
+    },
+    {
+     "p": "Using this, along with CFO Steven Voskuil's productivity gains of 3% of COGS and no guidance on future tariff refunds, leads me to a gross margin of 42% for FY27 and 41% for FY28."
+    }
+   ],
+   "side": [
+    "cogs",
+    "colors"
+   ]
+  },
+  {
+   "wide": "margin"
+  },
+  {
+   "rows": [
+    {
+     "h": "Timeline of upcoming catalysts"
+    },
+    {
+     "ul": [
+      "Feb 4 2027 – FY26 Q4 Earnings",
+      "Feb 2027 – CAGNY Conference",
+      "Feb 15 – Kansas + Missouri SNAP Restrictions Live",
+      "Mar 1 2027 – Nebraska SNAP Restrictions Live",
+      "Apr 2027 – FY27 Q1 Earnings",
+      "Jul 2027 – FY27 Q2 Earnings",
+      "Oct 2027 – FY27 Q3 Earnings (Halloween)",
+      "Dec 31 2027 – Natural Color Conversion Deadline",
+      "Feb 2028 – FY27 Q4 Earnings + Nevada SNAP Restrictions Live"
+     ]
+    }
+   ],
+   "side": [
+    "target"
+   ]
+  },
+  {
+   "h": "Three Questions I would ask the CEO & CFO"
+  },
+  {
+   "ul": [
+    "As you previously stated that SNAP restrictions were performing slightly better than expected, with the states where we’re seeing the candy restrictions falling under having a higher sales percentage compared to the national average, what have you observed with HSY sales in these states, and how have the SNAP restrictions affected them?",
+    "What percentage of HSY revenue stemming from Hershey Reese’s and Kit-Kat sales is directly affected by the product rebrand, and how are incremental margins for these products affected by their changing variable costs?",
+    "If private label and public competitors start to decrease prices and you no longer have to attempt to stay competitive in the pricing landscape compared to them, what is the actionable response you would take when it comes to pricing your products, and are you staying at the premium you are?"
+   ]
+  },
+  {
+   "h": "Creative Research Idea"
+  },
+  {
+   "p": "One area I want to explore more is channel checks, both at the producer and consumer level, to gain a more concrete and differentiated view of the catalysts mentioned above. From the producer standpoint, I would want to talk more with natural color providers than with artificial color providers to see how that input cost is treated and how it affects margins. On the consumer side, I would want to survey SNAP beneficiaries in the states where the restrictions are taking place and see what purchasing habits they are changing because of the restrictions."
+  }
+ ],
+ "figs": {
+  "map": {
+   "type": "map",
+   "title": "14 states restrict candy, or are due to",
+   "sub": "States that stop SNAP benefits from buying candy, by start year",
+   "legend": [
+    [
+     "2026, ten states",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "2027, three states",
+     "var(--c2)",
+     "sq"
+    ],
+    [
+     "2028, one state",
+     "var(--c4)",
+     "sq"
+    ]
+   ],
+   "sites": [
+    {
+     "state": "Indiana",
+     "color": "var(--c1)",
+     "tip": [
+      "Started January 1, 2026"
+     ]
+    },
+    {
+     "state": "Idaho",
+     "color": "var(--c1)",
+     "tip": [
+      "Started February 15, 2026"
+     ]
+    },
+    {
+     "state": "Oklahoma",
+     "color": "var(--c1)",
+     "tip": [
+      "Started February 15, 2026"
+     ]
+    },
+    {
+     "state": "Louisiana",
+     "color": "var(--c1)",
+     "tip": [
+      "Started February 18, 2026"
+     ]
+    },
+    {
+     "state": "Texas",
+     "color": "var(--c1)",
+     "tip": [
+      "Started April 1, 2026"
+     ]
+    },
+    {
+     "state": "Florida",
+     "color": "var(--c1)",
+     "tip": [
+      "Started April 20, 2026"
+     ]
+    },
+    {
+     "state": "Arkansas",
+     "color": "var(--c1)",
+     "tip": [
+      "Started July 1, 2026"
+     ]
+    },
+    {
+     "state": "Montana",
+     "color": "var(--c1)",
+     "tip": [
+      "Started November 1, 2026"
+     ]
+    },
+    {
+     "state": "North Dakota",
+     "color": "var(--c1)",
+     "tip": [
+      "Started November 1, 2026"
+     ]
+    },
+    {
+     "state": "South Carolina",
+     "color": "var(--c1)",
+     "tip": [
+      "Started November 1, 2026"
+     ]
+    },
+    {
+     "state": "Kansas",
+     "color": "var(--c2)",
+     "tip": [
+      "Due February 15, 2027"
+     ]
+    },
+    {
+     "state": "Missouri",
+     "color": "var(--c2)",
+     "tip": [
+      "Due February 15, 2027"
+     ]
+    },
+    {
+     "state": "Nebraska",
+     "color": "var(--c2)",
+     "tip": [
+      "Due March 1, 2027",
+      "Requested, not yet approved for candy"
+     ]
+    },
+    {
+     "state": "Nevada",
+     "color": "var(--c4)",
+     "tip": [
+      "Due February 1, 2028"
+     ]
+    }
+   ],
+   "table": [
+    [
+     "State",
+     "Start"
+    ],
+    [
+     "Indiana",
+     "January 1, 2026"
+    ],
+    [
+     "Idaho",
+     "February 15, 2026"
+    ],
+    [
+     "Oklahoma",
+     "February 15, 2026"
+    ],
+    [
+     "Louisiana",
+     "February 18, 2026"
+    ],
+    [
+     "Texas",
+     "April 1, 2026"
+    ],
+    [
+     "Florida",
+     "April 20, 2026"
+    ],
+    [
+     "Arkansas",
+     "July 1, 2026"
+    ],
+    [
+     "Montana",
+     "November 1, 2026"
+    ],
+    [
+     "North Dakota",
+     "November 1, 2026"
+    ],
+    [
+     "South Carolina",
+     "November 1, 2026"
+    ],
+    [
+     "Kansas",
+     "February 15, 2027"
+    ],
+    [
+     "Missouri",
+     "February 15, 2027"
+    ],
+    [
+     "Nebraska",
+     "March 1, 2027"
+    ],
+    [
+     "Nevada",
+     "February 1, 2028"
+    ]
+   ],
+   "png": "images/hsy-map.png"
+  },
+  "funnel": {
+   "type": "hbars",
+   "title": "From $96B of benefits to $70M of lost Hershey sales",
+   "sub": "$ in millions a year",
+   "fmt": "usdM",
+   "items": [
+    {
+     "name": "SNAP spent on candy",
+     "short": "SNAP candy",
+     "v": 1920,
+     "color": "var(--b2)",
+     "kind": "Spending",
+     "note": "2% of $96B"
+    },
+    {
+     "name": "In states with a ban",
+     "short": "Ban states",
+     "v": 538,
+     "color": "var(--b2)",
+     "kind": "Spending",
+     "note": "28% of the U.S."
+    },
+    {
+     "name": "Candy sales lost",
+     "short": "Sales lost",
+     "v": 215,
+     "color": "var(--b3)",
+     "kind": "Sales",
+     "note": "40% stop buying"
+    },
+    {
+     "name": "Hershey's share",
+     "short": "Hershey",
+     "v": 70,
+     "color": "var(--c1)",
+     "kind": "Sales",
+     "note": "One third of the market"
+    }
+   ],
+   "table": [
+    [
+     "",
+     "$M"
+    ],
+    [
+     "SNAP spent on candy",
+     "1,920"
+    ],
+    [
+     "In states with a ban",
+     "538"
+    ],
+    [
+     "Candy sales lost",
+     "215"
+    ],
+    [
+     "Hershey's share",
+     "70"
+    ]
+   ],
+   "png": "images/hsy-funnel.png"
+  },
+  "ibotta": {
+   "type": "bars",
+   "title": "Candy bought with SNAP fell twice as fast where it is banned",
+   "sub": "Change in candy purchases using SNAP",
+   "fmt": "pct1",
+   "values": true,
+   "lo": -23,
+   "hi": 0,
+   "x": [
+    "States with a ban",
+    "U.S. as a whole"
+   ],
+   "colors": [
+    "var(--c1)",
+    "var(--b2)"
+   ],
+   "series": [
+    {
+     "name": "Change",
+     "color": "var(--c1)",
+     "v": [
+      -19.5,
+      -9.5
+     ]
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Change"
+    ],
+    [
+     "States with a ban",
+     "−19.5%"
+    ],
+    [
+     "U.S. as a whole",
+     "−9.5%"
+    ]
+   ],
+   "png": "images/hsy-ibotta.png"
+  },
+  "volume": {
+   "type": "bars",
+   "title": "I expect no volume growth. The Street expects 3% by FY28.",
+   "sub": "North America confectionery volume growth",
+   "fmt": "pct2",
+   "values": true,
+   "lo": -0.6,
+   "hi": 3.5,
+   "x": [
+    "FY27E",
+    "FY28E"
+   ],
+   "legend": [
+    [
+     "Mine",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Street",
+     "var(--c2)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Mine",
+     "color": "var(--c1)",
+     "v": [
+      -0.1,
+      -0.02
+     ]
+    },
+    {
+     "name": "Street",
+     "color": "var(--c2)",
+     "v": [
+      0.9,
+      3.0
+     ]
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Mine",
+     "Street"
+    ],
+    [
+     "FY27E",
+     "−0.1%",
+     "0.9%"
+    ],
+    [
+     "FY28E",
+     "−0.02%",
+     "3.0%"
+    ]
+   ],
+   "png": "images/hsy-volume.png"
+  },
+  "pricing": {
+   "type": "bars",
+   "title": "I expect flat prices in FY27 against 2.6% on the Street",
+   "sub": "North America confectionery price growth",
+   "fmt": "pct1",
+   "values": true,
+   "hi": 3.2,
+   "x": [
+    "FY27E",
+    "FY28E"
+   ],
+   "legend": [
+    [
+     "Mine",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Street",
+     "var(--c2)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Mine",
+     "color": "var(--c1)",
+     "v": [
+      0,
+      2.0
+     ]
+    },
+    {
+     "name": "Street",
+     "color": "var(--c2)",
+     "v": [
+      2.6,
+      2.0
+     ]
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Mine",
+     "Street"
+    ],
+    [
+     "FY27E",
+     "0.0%",
+     "2.6%"
+    ],
+    [
+     "FY28E",
+     "2.0%",
+     "2.0%"
+    ]
+   ],
+   "png": "images/hsy-pricing.png"
+  },
+  "elastic": {
+   "type": "bars",
+   "title": "Each round of price increases has cost more volume",
+   "sub": "North America confectionery, change on the year before, as reported",
+   "fmt": "pct",
+   "values": true,
+   "lo": -15,
+   "hi": 18,
+   "x": [
+    "1Q26",
+    "2Q26",
+    "3Q26"
+   ],
+   "legend": [
+    [
+     "Price",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Volume and mix",
+     "var(--b2)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Price",
+     "color": "var(--c1)",
+     "v": [
+      12,
+      14,
+      13
+     ]
+    },
+    {
+     "name": "Volume and mix",
+     "color": "var(--b2)",
+     "v": [
+      -4,
+      -10,
+      -11
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Quarter",
+     "Price",
+     "Volume and mix"
+    ],
+    [
+     "1Q26",
+     "12%",
+     "−4%"
+    ],
+    [
+     "2Q26",
+     "14%",
+     "−10%"
+    ],
+    [
+     "3Q26",
+     "13%",
+     "−11%"
+    ]
+   ],
+   "png": "images/hsy-elastic.png"
+  },
+  "cocoa": {
+   "type": "lines",
+   "title": "Cocoa for 2027 is no longer falling",
+   "sub": "March 2027 cocoa futures, $ per metric ton, daily",
+   "fmt": "usd0",
+   "dates": true,
+   "ends": true,
+   "x": [
+    "2025-09-30",
+    "2025-10-01",
+    "2025-10-02",
+    "2025-10-05",
+    "2025-10-06",
+    "2025-10-07",
+    "2025-10-08",
+    "2025-10-09",
+    "2025-10-12",
+    "2025-10-13",
+    "2025-10-14",
+    "2025-10-15",
+    "2025-10-16",
+    "2025-10-19",
+    "2025-10-20",
+    "2025-10-21",
+    "2025-10-22",
+    "2025-10-23",
+    "2025-10-26",
+    "2025-10-27",
+    "2025-10-28",
+    "2025-10-29",
+    "2025-10-30",
+    "2025-11-03",
+    "2025-11-04",
+    "2025-11-05",
+    "2025-11-06",
+    "2025-11-07",
+    "2025-11-10",
+    "2025-11-11",
+    "2025-11-12",
+    "2025-11-13",
+    "2025-11-14",
+    "2025-11-17",
+    "2025-11-18",
+    "2025-11-19",
+    "2025-11-20",
+    "2025-11-21",
+    "2025-11-24",
+    "2025-11-25",
+    "2025-11-26",
+    "2025-11-28",
+    "2025-12-01",
+    "2025-12-02",
+    "2025-12-03",
+    "2025-12-04",
+    "2025-12-05",
+    "2025-12-08",
+    "2025-12-09",
+    "2025-12-10",
+    "2025-12-11",
+    "2025-12-12",
+    "2025-12-15",
+    "2025-12-16",
+    "2025-12-17",
+    "2025-12-18",
+    "2025-12-19",
+    "2025-12-22",
+    "2025-12-23",
+    "2025-12-24",
+    "2025-12-26",
+    "2025-12-29",
+    "2025-12-30",
+    "2025-12-31",
+    "2026-01-02",
+    "2026-01-05",
+    "2026-01-06",
+    "2026-01-07",
+    "2026-01-08",
+    "2026-01-09",
+    "2026-01-12",
+    "2026-01-13",
+    "2026-01-14",
+    "2026-01-15",
+    "2026-01-16",
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-08",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-15",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-22",
+    "2026-03-23",
+    "2026-03-24",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-29",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-04-01",
+    "2026-04-05",
+    "2026-04-06",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-12",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-16",
+    "2026-04-19",
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-26",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-03",
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-10",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-17",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-25",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-31",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-07",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-14",
+    "2026-06-15",
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-21",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-28",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-07-05",
+    "2026-07-06",
+    "2026-07-07",
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-12",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-19",
+    "2026-07-20",
+    "2026-07-21",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-26",
+    "2026-07-27",
+    "2026-07-28",
+    "2026-07-29",
+    "2026-07-30",
+    "2026-08-02",
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-09",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-16",
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-23",
+    "2026-08-24",
+    "2026-08-25",
+    "2026-08-26",
+    "2026-08-27",
+    "2026-08-30",
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-07",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-13",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-20",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-24",
+    "2026-09-27",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-04",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-11",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-18",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-25",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "series": [
+    {
+     "name": "Cocoa",
+     "color": "var(--c1)",
+     "v": [
+      6457.0,
+      6287.0,
+      6093.0,
+      6157.0,
+      6077.0,
+      5957.0,
+      5937.0,
+      5836.0,
+      5899.0,
+      5926.0,
+      5842.0,
+      6008.0,
+      5972.0,
+      5939.0,
+      5941.0,
+      6281.0,
+      6298.0,
+      6273.0,
+      6054.0,
+      5889.0,
+      5943.0,
+      5924.0,
+      6122.0,
+      6502.0,
+      6571.0,
+      6377.0,
+      6134.0,
+      6012.0,
+      6006.0,
+      5780.0,
+      5718.0,
+      5605.0,
+      5501.0,
+      5482.0,
+      5442.0,
+      5182.0,
+      5317.0,
+      5208.0,
+      5175.0,
+      5118.0,
+      5120.0,
+      5428.0,
+      5500.0,
+      5427.0,
+      5472.0,
+      5449.0,
+      5611.0,
+      5645.0,
+      5799.0,
+      6061.0,
+      6194.0,
+      6215.0,
+      5858.0,
+      5983.0,
+      5944.0,
+      5888.0,
+      5821.0,
+      5839.0,
+      5900.0,
+      5910.0,
+      5904.0,
+      6160.0,
+      6017.0,
+      6037.0,
+      5859.0,
+      6063.0,
+      5971.0,
+      5917.0,
+      6110.0,
+      5483.0,
+      5563.0,
+      5388.0,
+      5279.0,
+      5165.0,
+      5262.0,
+      4890.0,
+      4696.0,
+      4650.0,
+      4400.0,
+      4541.0,
+      4624.0,
+      4352.0,
+      4371.0,
+      4355.0,
+      4405.0,
+      4484.0,
+      4281.0,
+      4456.0,
+      4473.0,
+      4432.0,
+      4152.0,
+      4116.0,
+      4021.0,
+      3961.0,
+      3779.0,
+      3594.0,
+      3289.0,
+      3382.0,
+      3369.0,
+      3300.0,
+      3325.0,
+      3321.0,
+      3171.0,
+      3214.0,
+      3226.0,
+      3292.0,
+      3328.0,
+      3461.0,
+      3519.0,
+      3684.0,
+      3681.0,
+      3580.0,
+      3552.0,
+      3653.0,
+      3597.0,
+      3528.0,
+      3571.0,
+      3529.0,
+      3472.0,
+      3491.0,
+      3410.0,
+      3440.0,
+      3444.0,
+      3432.0,
+      3542.0,
+      3563.0,
+      3482.0,
+      3467.0,
+      3318.0,
+      3475.0,
+      3449.0,
+      3524.0,
+      3577.0,
+      3823.0,
+      3739.0,
+      3655.0,
+      3481.0,
+      3588.0,
+      3512.0,
+      3617.0,
+      3649.0,
+      3623.0,
+      3510.0,
+      3582.0,
+      3618.0,
+      3774.0,
+      3806.0,
+      4096.0,
+      4281.0,
+      4358.0,
+      4631.0,
+      4408.0,
+      4902.0,
+      4798.0,
+      4611.0,
+      4414.0,
+      4226.0,
+      4018.0,
+      4121.0,
+      4106.0,
+      3990.0,
+      4019.0,
+      4396.0,
+      4386.0,
+      4342.0,
+      4178.0,
+      4145.0,
+      4362.0,
+      4319.0,
+      4228.0,
+      4033.0,
+      4088.0,
+      4093.0,
+      4022.0,
+      3966.0,
+      4029.0,
+      4135.0,
+      4409.0,
+      4422.0,
+      4425.0,
+      4811.0,
+      4837.0,
+      5158.0,
+      5424.0,
+      5283.0,
+      5157.0,
+      5266.0,
+      5278.0,
+      5220.0,
+      5874.0,
+      5951.0,
+      6247.0,
+      6658.0,
+      6279.0,
+      6059.0,
+      6027.0,
+      6121.0,
+      5601.0,
+      5766.0,
+      5764.0,
+      5854.0,
+      5572.0,
+      5538.0,
+      5603.0,
+      5339.0,
+      5419.0,
+      5406.0,
+      5335.0,
+      5628.0,
+      6164.0,
+      6137.0,
+      6088.0,
+      5962.0,
+      5985.0,
+      6022.0,
+      5743.0,
+      5802.0,
+      5794.0,
+      5842.0,
+      6144.0,
+      5993.0,
+      6102.0,
+      6138.0,
+      6119.0,
+      6036.0,
+      5935.0,
+      5939.0,
+      6294.0,
+      6782.0,
+      6905.0,
+      6701.0,
+      6382.0,
+      6294.0,
+      6310.0,
+      6024.0,
+      6060.0,
+      6087.0,
+      6085.0,
+      6146.0,
+      6049.0,
+      6103.0,
+      5892.0,
+      5446.0,
+      5473.0,
+      5528.0,
+      5657.0,
+      5723.0,
+      5745.0,
+      5720.0,
+      5521.0,
+      5474.0,
+      5448.0,
+      5780.0,
+      5989.0,
+      5817.0,
+      5695.0,
+      5776.0,
+      5781.0,
+      5801.0,
+      5858.0,
+      5856.0,
+      5927.0,
+      5754.0,
+      5785.0,
+      5921.0,
+      5954.0,
+      5686.0,
+      5691.0,
+      5599.0,
+      5692.0,
+      5575.0,
+      5563.0,
+      5556.0,
+      5533.0,
+      5506.0,
+      5556.0,
+      5290.0,
+      5267.0,
+      5120.0,
+      4871.0,
+      5046.0,
+      5204.0,
+      5260.0,
+      5184.0,
+      5177.0,
+      5002.0,
+      5201.0,
+      5270.0,
+      5299.0,
+      5413.0,
+      5434.0,
+      5499.0,
+      5193.0,
+      5216.0,
+      5443.0,
+      5365.0,
+      5470.0,
+      5534.0,
+      5441.0,
+      5401.0,
+      5215.0,
+      5164.0,
+      5288.0,
+      5174.0,
+      5195.0,
+      5398.0,
+      5575.0,
+      5710.0,
+      5752.0,
+      5730.0,
+      5692.0,
+      5637.0,
+      5526.0,
+      5321.0
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "i": 289,
+     "label": "Pitched",
+     "above": true
+    }
+   ],
+   "table": [
+    [
+     "Month end",
+     "Cocoa"
+    ],
+    [
+     "2025-09-30",
+     "6,457"
+    ],
+    [
+     "2025-10-30",
+     "6,122"
+    ],
+    [
+     "2025-11-28",
+     "5,428"
+    ],
+    [
+     "2025-12-31",
+     "6,037"
+    ],
+    [
+     "2026-01-30",
+     "4,355"
+    ],
+    [
+     "2026-02-27",
+     "3,171"
+    ],
+    [
+     "2026-03-31",
+     "3,563"
+    ],
+    [
+     "2026-04-30",
+     "3,806"
+    ],
+    [
+     "2026-05-31",
+     "4,145"
+    ],
+    [
+     "2026-06-30",
+     "5,278"
+    ],
+    [
+     "2026-07-30",
+     "5,628"
+    ],
+    [
+     "2026-08-31",
+     "6,701"
+    ],
+    [
+     "2026-09-30",
+     "5,448"
+    ],
+    [
+     "2026-10-29",
+     "5,556"
+    ],
+    [
+     "2026-11-30",
+     "5,193"
+    ],
+    [
+     "2026-12-30",
+     "5,321"
+    ]
+   ],
+   "note": "Through December 30, 2026.",
+   "png": "images/hsy-cocoa.png"
+  },
+  "savings": {
+   "type": "bars",
+   "title": "Cocoa saves $428M in 2027, then turns into a cost",
+   "sub": "My estimate of the effect on Hershey, $ in millions",
+   "fmt": "usdM",
+   "values": true,
+   "lo": -150,
+   "hi": 500,
+   "x": [
+    "2027",
+    "Following years"
+   ],
+   "colors": [
+    "var(--c1)",
+    "var(--c2)"
+   ],
+   "series": [
+    {
+     "name": "Cocoa savings",
+     "color": "var(--c1)",
+     "v": [
+      428,
+      -90
+     ]
+    }
+   ],
+   "table": [
+    [
+     "",
+     "$M"
+    ],
+    [
+     "2027",
+     "428"
+    ],
+    [
+     "Following years",
+     "−90"
+    ]
+   ],
+   "png": "images/hsy-savings.png"
+  },
+  "cogs": {
+   "type": "pie",
+   "title": "Cocoa is about a third of Hershey's costs",
+   "sub": "Share of cost of goods sold",
+   "of": "of cost of goods sold",
+   "legend": [
+    [
+     "Cocoa",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Freight and logistics",
+     "var(--c2)",
+     "sq"
+    ],
+    [
+     "Everything else",
+     "var(--c3)",
+     "sq"
+    ]
+   ],
+   "items": [
+    {
+     "name": "Cocoa",
+     "v": 35,
+     "color": "var(--c1)",
+     "text": "var(--card)"
+    },
+    {
+     "name": "Freight and logistics",
+     "v": 15,
+     "color": "var(--c2)",
+     "text": "var(--card)"
+    },
+    {
+     "name": "Everything else",
+     "v": 50,
+     "color": "var(--c3)",
+     "text": "var(--card)"
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Share"
+    ],
+    [
+     "Cocoa",
+     "35%"
+    ],
+    [
+     "Freight and logistics",
+     "15%"
+    ],
+    [
+     "Everything else",
+     "50%"
+    ]
+   ],
+   "png": "images/hsy-cogs.png"
+  },
+  "margin": {
+   "type": "bars",
+   "title": "I expect gross margin to level off, then slip",
+   "sub": "Adjusted gross margin. The lighter bars are my estimates.",
+   "fmt": "pct1",
+   "values": true,
+   "hi": 50,
+   "x": [
+    "1Q25",
+    "2Q25",
+    "3Q25",
+    "1Q26",
+    "2Q26",
+    "3Q26",
+    "FY27E",
+    "FY28E"
+   ],
+   "series": [
+    {
+     "name": "My estimate",
+     "color": "var(--c1)",
+     "v": [
+      41.2,
+      38.1,
+      31.8,
+      40.4,
+      41.6,
+      42.7,
+      42,
+      41
+     ],
+     "est": 6
+    }
+   ],
+   "notes": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    "Includes tariff refunds and hedge timing",
+    null,
+    null
+   ],
+   "table": [
+    [
+     "",
+     "Gross margin"
+    ],
+    [
+     "1Q25",
+     "41.2%"
+    ],
+    [
+     "2Q25",
+     "38.1%"
+    ],
+    [
+     "3Q25",
+     "31.8%"
+    ],
+    [
+     "1Q26",
+     "40.4%"
+    ],
+    [
+     "2Q26",
+     "41.6%"
+    ],
+    [
+     "3Q26",
+     "42.7%"
+    ],
+    [
+     "FY27E",
+     "42.0%"
+    ],
+    [
+     "FY28E",
+     "41.0%"
+    ]
+   ],
+   "png": "images/hsy-margin.png"
+  },
+  "colors": {
+   "type": "bars",
+   "title": "Natural colors cost several times more",
+   "sub": "Cost compared with artificial colors (1x)",
+   "fmt": "x1",
+   "values": true,
+   "hi": 12,
+   "x": [
+    "Artificial",
+    "My assumption",
+    "Sensient, low",
+    "Sensient, high"
+   ],
+   "short": [
+    "Artificial",
+    "Mine",
+    "Low",
+    "High"
+   ],
+   "colors": [
+    "var(--b2)",
+    "var(--c1)",
+    "var(--c2)",
+    "var(--c2)"
+   ],
+   "legend": [
+    [
+     "My assumption",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "Sensient's CEO, low and high",
+     "var(--c2)",
+     "sq"
+    ]
+   ],
+   "series": [
+    {
+     "name": "Cost",
+     "color": "var(--c1)",
+     "v": [
+      1,
+      4,
+      8,
+      10
+     ]
+    }
+   ],
+   "notes": [
+    null,
+    "About half of what Sensient says",
+    null,
+    null
+   ],
+   "table": [
+    [
+     "",
+     "Cost"
+    ],
+    [
+     "Artificial",
+     "1x"
+    ],
+    [
+     "My assumption",
+     "4x"
+    ],
+    [
+     "Sensient, low",
+     "8x"
+    ],
+    [
+     "Sensient, high",
+     "10x"
+    ]
+   ],
+   "png": "images/hsy-colors.png"
+  },
+  "segments": {
+   "type": "pie",
+   "title": "North America confectionery is 80% of sales",
+   "sub": "Share of net sales, first nine months of 2026",
+   "of": "of net sales",
+   "legend": [
+    [
+     "North America confectionery",
+     "var(--c1)",
+     "sq"
+    ],
+    [
+     "North America salty snacks",
+     "var(--c2)",
+     "sq"
+    ],
+    [
+     "International",
+     "var(--c3)",
+     "sq"
+    ]
+   ],
+   "items": [
+    {
+     "name": "North America confectionery",
+     "v": 80,
+     "color": "var(--c1)",
+     "text": "var(--card)"
+    },
+    {
+     "name": "North America salty snacks",
+     "v": 12,
+     "color": "var(--c2)",
+     "text": "var(--card)"
+    },
+    {
+     "name": "International",
+     "v": 8,
+     "color": "var(--c3)",
+     "text": "var(--card)"
+    }
+   ],
+   "table": [
+    [
+     "Segment",
+     "$M",
+     "Share"
+    ],
+    [
+     "North America confectionery",
+     "7,320",
+     "80%"
+    ],
+    [
+     "North America salty snacks",
+     "1,131",
+     "12%"
+    ],
+    [
+     "International",
+     "716",
+     "8%"
+    ]
+   ],
+   "png": "images/hsy-segments.png"
+  },
+  "peers": {
+   "type": "lines",
+   "title": "Hershey and Mondelez in 2026",
+   "sub": "Share price in 2026 up to the pitch, start = 100",
+   "legend": [
+    [
+     "Hershey",
+     "var(--c1)",
+     "ln"
+    ],
+    [
+     "Mondelez",
+     "var(--c2)",
+     "ln"
+    ]
+   ],
+   "dates": true,
+   "ends": true,
+   "x": [
+    "2025-12-31",
+    "2026-01-02",
+    "2026-01-05",
+    "2026-01-06",
+    "2026-01-07",
+    "2026-01-08",
+    "2026-01-09",
+    "2026-01-12",
+    "2026-01-13",
+    "2026-01-14",
+    "2026-01-15",
+    "2026-01-16",
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-13",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-20",
+    "2026-03-23",
+    "2026-03-24",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-27",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-04-01",
+    "2026-04-02",
+    "2026-04-06",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-10",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-16",
+    "2026-04-17",
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-01",
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12",
+    "2026-06-15",
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-06",
+    "2026-07-07",
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-10",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-20",
+    "2026-07-21",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24",
+    "2026-07-27",
+    "2026-07-28",
+    "2026-07-29",
+    "2026-07-30",
+    "2026-07-31",
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-07",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-21",
+    "2026-08-24",
+    "2026-08-25",
+    "2026-08-26",
+    "2026-08-27",
+    "2026-08-28",
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-18",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-24",
+    "2026-09-25",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24"
+   ],
+   "series": [
+    {
+     "name": "Hershey",
+     "color": "var(--c1)",
+     "v": [
+      100.0,
+      100.24,
+      98.91,
+      98.52,
+      98.95,
+      101.52,
+      103.9,
+      106.13,
+      107.31,
+      109.42,
+      110.49,
+      108.67,
+      109.28,
+      107.74,
+      104.76,
+      105.07,
+      104.39,
+      105.3,
+      105.51,
+      104.7,
+      107.02,
+      108.81,
+      110.71,
+      113.08,
+      123.3,
+      127.23,
+      126.68,
+      125.84,
+      126.85,
+      124.33,
+      122.31,
+      120.56,
+      122.01,
+      120.84,
+      121.87,
+      124.23,
+      126.5,
+      126.19,
+      127.21,
+      129.84,
+      129.51,
+      128.67,
+      127.51,
+      124.51,
+      123.63,
+      122.42,
+      120.34,
+      119.71,
+      118.42,
+      119.29,
+      120.95,
+      119.63,
+      116.89,
+      115.72,
+      115.47,
+      118.24,
+      118.25,
+      119.24,
+      115.63,
+      117.45,
+      117.35,
+      114.24,
+      111.49,
+      113.3,
+      114.28,
+      113.74,
+      114.84,
+      115.86,
+      111.17,
+      108.59,
+      108.63,
+      105.45,
+      105.15,
+      105.85,
+      105.2,
+      103.7,
+      103.67,
+      105.56,
+      105.22,
+      102.48,
+      103.26,
+      103.95,
+      102.07,
+      100.2,
+      100.02,
+      101.61,
+      102.43,
+      102.79,
+      102.18,
+      103.98,
+      105.46,
+      107.52,
+      104.58,
+      102.75,
+      105.36,
+      105.95,
+      104.87,
+      104.62,
+      107.03,
+      105.02,
+      108.7,
+      108.28,
+      106.62,
+      102.43,
+      101.16,
+      100.67,
+      100.4,
+      101.43,
+      96.66,
+      96.63,
+      97.05,
+      99.37,
+      99.82,
+      99.52,
+      100.3,
+      96.33,
+      94.86,
+      93.91,
+      98.51,
+      100.58,
+      97.09,
+      98.42,
+      99.78,
+      96.41,
+      98.18,
+      100.09,
+      97.54,
+      96.69,
+      95.84,
+      94.32,
+      95.43,
+      96.3,
+      94.22,
+      93.57,
+      96.01,
+      94.2,
+      94.35,
+      93.76,
+      94.7,
+      94.59,
+      95.78,
+      99.02,
+      100.77,
+      101.06,
+      97.39,
+      96.19,
+      97.63,
+      98.38,
+      98.68,
+      100.57,
+      100.2,
+      100.42,
+      100.0,
+      101.24,
+      102.27,
+      101.23,
+      99.49,
+      100.81,
+      103.74,
+      103.48,
+      102.46,
+      104.37,
+      102.86,
+      101.85,
+      99.64,
+      98.39,
+      96.83,
+      96.71,
+      97.5,
+      96.2,
+      95.15,
+      95.21,
+      94.62,
+      95.8,
+      95.24,
+      95.44,
+      93.65,
+      93.85,
+      92.5,
+      93.3,
+      92.26,
+      92.57,
+      92.57,
+      91.7,
+      91.42,
+      90.35,
+      88.7,
+      86.61,
+      87.54,
+      88.03,
+      88.48,
+      88.36,
+      88.11,
+      89.32,
+      89.43,
+      90.03,
+      89.6,
+      90.26,
+      92.69,
+      93.87,
+      91.77,
+      93.19,
+      92.21,
+      96.52,
+      93.22,
+      92.44,
+      90.4,
+      89.99,
+      88.08,
+      91.0,
+      94.1,
+      92.07,
+      95.89,
+      97.5,
+      97.86,
+      95.33,
+      95.59,
+      96.95,
+      95.22,
+      95.76,
+      96.09,
+      95.46,
+      96.68,
+      95.64,
+      96.43,
+      94.82,
+      97.02
+     ]
+    },
+    {
+     "name": "Mondelez",
+     "color": "var(--c2)",
+     "v": [
+      100.0,
+      99.67,
+      99.83,
+      97.96,
+      95.69,
+      100.3,
+      102.34,
+      102.02,
+      103.92,
+      106.32,
+      106.45,
+      106.33,
+      107.73,
+      106.54,
+      106.97,
+      108.49,
+      108.73,
+      109.64,
+      107.25,
+      106.46,
+      108.62,
+      109.03,
+      110.48,
+      110.35,
+      112.04,
+      111.5,
+      112.82,
+      112.67,
+      114.19,
+      114.92,
+      116.27,
+      111.2,
+      111.61,
+      108.94,
+      109.23,
+      112.17,
+      113.56,
+      111.68,
+      111.35,
+      114.4,
+      112.28,
+      109.18,
+      109.03,
+      108.08,
+      108.49,
+      108.06,
+      105.11,
+      102.84,
+      100.97,
+      101.97,
+      106.19,
+      107.64,
+      104.9,
+      104.94,
+      104.42,
+      105.63,
+      106.22,
+      106.69,
+      106.97,
+      108.25,
+      108.21,
+      107.08,
+      106.02,
+      106.89,
+      108.45,
+      106.84,
+      109.29,
+      109.77,
+      109.6,
+      107.15,
+      107.45,
+      105.11,
+      106.02,
+      106.35,
+      106.46,
+      104.27,
+      104.14,
+      107.21,
+      107.02,
+      106.67,
+      108.75,
+      113.39,
+      114.14,
+      114.01,
+      114.03,
+      113.99,
+      114.94,
+      113.9,
+      114.34,
+      114.08,
+      114.62,
+      114.29,
+      113.26,
+      112.28,
+      114.51,
+      113.86,
+      114.88,
+      114.25,
+      114.73,
+      113.77,
+      115.64,
+      115.9,
+      113.64,
+      113.41,
+      113.45,
+      113.9,
+      113.3,
+      115.25,
+      114.43,
+      116.91,
+      119.23,
+      117.7,
+      117.02,
+      114.25,
+      115.46,
+      113.06,
+      111.68,
+      110.55,
+      113.43,
+      114.69,
+      113.69,
+      112.93,
+      111.74,
+      107.45,
+      110.25,
+      113.15,
+      109.92,
+      111.87,
+      110.5,
+      108.3,
+      109.29,
+      111.2,
+      109.23,
+      109.08,
+      114.1,
+      113.32,
+      111.96,
+      111.2,
+      113.06,
+      111.55,
+      112.43,
+      112.71,
+      116.07,
+      120.73,
+      117.18,
+      115.75,
+      114.68,
+      115.33,
+      116.29,
+      116.57,
+      116.31,
+      114.3,
+      114.77,
+      115.51,
+      118.02,
+      118.17,
+      115.51,
+      116.4,
+      119.19,
+      119.15,
+      119.73,
+      120.19,
+      117.02,
+      117.05,
+      115.98,
+      115.85,
+      115.31,
+      114.45,
+      116.01,
+      114.16,
+      113.84,
+      114.49,
+      115.96,
+      116.05,
+      115.99,
+      115.9,
+      115.36,
+      115.85,
+      115.25,
+      113.04,
+      111.78,
+      113.47,
+      114.14,
+      113.06,
+      111.93,
+      111.8,
+      110.2,
+      107.41,
+      107.3,
+      108.1,
+      108.66,
+      110.76,
+      110.31,
+      112.71,
+      112.22,
+      114.79,
+      114.25,
+      116.24,
+      117.09,
+      118.73,
+      117.67,
+      118.87,
+      116.55,
+      121.1,
+      118.52,
+      116.98,
+      115.83,
+      114.94,
+      116.16,
+      120.64,
+      123.31,
+      120.97,
+      125.17,
+      124.13,
+      122.65,
+      123.43,
+      123.61,
+      123.91,
+      123.65,
+      125.47,
+      125.47,
+      124.0,
+      123.67,
+      122.03,
+      123.13,
+      123.07,
+      124.48
+     ]
+    }
+   ],
+   "table": [
+    [
+     "Month end",
+     "Hershey",
+     "Mondelez"
+    ],
+    [
+     "2025-12-31",
+     "100",
+     "100"
+    ],
+    [
+     "2026-01-30",
+     "107",
+     "109"
+    ],
+    [
+     "2026-02-27",
+     "130",
+     "114"
+    ],
+    [
+     "2026-03-31",
+     "114",
+     "107"
+    ],
+    [
+     "2026-04-30",
+     "102",
+     "114"
+    ],
+    [
+     "2026-05-29",
+     "107",
+     "114"
+    ],
+    [
+     "2026-06-30",
+     "96",
+     "107"
+    ],
+    [
+     "2026-07-31",
+     "96",
+     "116"
+    ],
+    [
+     "2026-08-31",
+     "97",
+     "115"
+    ],
+    [
+     "2026-09-30",
+     "87",
+     "107"
+    ],
+    [
+     "2026-10-30",
+     "91",
+     "121"
+    ],
+    [
+     "2026-11-24",
+     "97",
+     "124"
+    ]
+   ],
+   "png": "images/hsy-peers.png"
+  },
+  "target": {
+   "type": "heat",
+   "eps": true,
+   "title": "Price target by FY28 EPS and multiple",
+   "sub": "Price $176.56: red = below it, blue = at or above. Target $158.06 (17.6x, $8.97, before rounding).",
+   "cols": [
+    13.6,
+    15.6,
+    17.6,
+    19.6,
+    21.6
+   ],
+   "rows": [
+    8.07,
+    8.52,
+    8.97,
+    9.42,
+    9.87
+   ],
+   "cells": [
+    [
+     109.75,
+     125.89,
+     142.03,
+     158.17,
+     174.31
+    ],
+    [
+     115.87,
+     132.91,
+     149.95,
+     166.99,
+     184.03
+    ],
+    [
+     121.99,
+     139.93,
+     157.87,
+     175.81,
+     193.75
+    ],
+    [
+     128.11,
+     146.95,
+     165.79,
+     184.63,
+     203.47
+    ],
+    [
+     134.23,
+     153.97,
+     173.71,
+     193.45,
+     213.19
+    ]
+   ],
+   "row": 2,
+   "col": 2,
+   "price": 176.56,
+   "year": "FY28",
+   "cents": true,
+   "note": "Rows are my FY28 EPS, from 10% lower to 10% higher.",
+   "png": "images/hsy-target.png"
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2026-02-05",
+   "title": "Q4 2025 results",
+   "note": "Hershey gave its first outlook for 2026, a large recovery in earnings as cocoa costs ease."
+  },
+  {
+   "date": "2026-03-31",
+   "title": "Investor day",
+   "note": "Hershey said it would go back to classic milk and dark chocolate in all Hershey's and Reese's products by 2027, and drop artificial colors by the end of that year."
+  },
+  {
+   "date": "2026-04-30",
+   "title": "Q1 2026 results",
+   "note": "Confectionery prices rose about 12 points and volume fell about 4. Adjusted EPS was $2.35."
+  },
+  {
+   "date": "2026-07-30",
+   "title": "Q2 2026 results",
+   "note": "Prices rose about 14 points and volume fell about 10. Management said the SNAP effect was slightly better than it had planned."
+  },
+  {
+   "date": "2026-10-29",
+   "title": "Q3 2026 results",
+   "note": "Adjusted EPS of $2.64 beat a consensus of $2.11, helped by tariff refunds and hedge timing. Volume fell about 11 points and organic growth for the year was narrowed to about 3%."
+  },
+  {
+   "date": "2026-11-01",
+   "title": "Three more states restrict candy",
+   "note": "Montana, North Dakota and South Carolina, which made ten in 2026."
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Piper Sandler downgrade",
+   "note": "To Neutral from Overweight, with the target at $171 from $178, on softer sales and higher input costs."
+  },
+  {
+   "date": "2027-02-04",
+   "title": "Q4 2026 results",
+   "note": "The first 2027 outlook. I expect flat pricing in 2027, against 2.6% on the Street.",
+   "estimated": true
+  },
+  {
+   "date": "2027-02-15",
+   "title": "Kansas and Missouri restrict candy",
+   "note": "Both start on the same day."
+  },
+  {
+   "date": "2027-02-17",
+   "title": "CAGNY conference",
+   "note": "Hershey usually presents its plans for the year here.",
+   "when": "February 2027",
+   "estimated": true
+  },
+  {
+   "date": "2027-03-01",
+   "title": "Nebraska restricts candy",
+   "note": "The state has asked for this date. Its candy request still needs approval.",
+   "estimated": true
+  },
+  {
+   "date": "2027-04-29",
+   "title": "Q1 2027 results",
+   "note": "The first quarter that laps the 12-point price increase.",
+   "when": "April 2027",
+   "estimated": true
+  },
+  {
+   "date": "2027-07-29",
+   "title": "Q2 2027 results",
+   "note": "Laps the 14-point price increase.",
+   "when": "July 2027",
+   "estimated": true
+  },
+  {
+   "date": "2027-10-28",
+   "title": "Q3 2027 results",
+   "note": "Halloween orders are in this quarter.",
+   "when": "October 2027",
+   "estimated": true
+  },
+  {
+   "date": "2027-12-31",
+   "title": "Natural color deadline",
+   "note": "Hershey's own date for removing artificial colors. My third thesis is that this costs more than management says."
+  },
+  {
+   "date": "2028-02-01",
+   "title": "Nevada restricts candy",
+   "note": "The fourteenth state. Q4 2027 results are due the same month."
+  }
+ ],
+ "commentary": [
+  {
+   "side": "for",
+   "from": "research",
+   "point": 1,
+   "who": "Circana",
+   "where": "Data cited by FoodNavigator",
+   "date": "2026-11-03",
+   "text": "The share of SNAP households buying candy fell to 16.2% from 22.5% in states with restrictions."
+  },
+  {
+   "side": "for",
+   "from": "research",
+   "point": 1,
+   "who": "Numerator",
+   "where": "Estimate cited by FoodNavigator",
+   "date": "2026-11-03",
+   "text": "The restrictions could take about $300M of candy sales a year."
+  },
+  {
+   "side": "for",
+   "from": "management",
+   "point": 2,
+   "who": "CEO Kirk Tanner",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-10-29",
+   "text": "If pressure on shoppers continues or gets worse, 2027 sales growth would land in the lower part of the 2% to 4% range."
+  },
+  {
+   "side": "for",
+   "from": "sellside",
+   "point": 2,
+   "who": "RBC Capital Markets",
+   "where": "Target cut to $206 from $212",
+   "date": "2026-08-21",
+   "text": "Hershey is losing chocolate share, mostly to Mars. Its products look more expensive in more aisles, above all in large packs."
+  },
+  {
+   "side": "for",
+   "from": "sellside",
+   "point": 2,
+   "who": "DA Davidson",
+   "where": "Neutral, target cut to $170 from $190",
+   "date": "2026-10-30",
+   "text": "Volume fell 10% as shoppers reacted to higher prices, and trends softened late in the quarter and into October."
+  },
+  {
+   "side": "for",
+   "from": "research",
+   "point": 2,
+   "who": "Chris Costagli, NIQ",
+   "where": "Halloween sales data",
+   "date": "2026-10-30",
+   "text": "Halloween chocolate sales were down $33M over nine weeks, the largest drop in at least three years."
+  },
+  {
+   "side": "for",
+   "from": "sellside",
+   "point": 3,
+   "who": "Michael Lavery, Piper Sandler",
+   "where": "Downgrade to Neutral, target $171",
+   "date": "2026-12-16",
+   "text": "Input costs are rising and shoppers should stay under pressure through 2027. High cocoa futures are a risk for early 2028."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 1,
+   "who": "CEO Kirk Tanner",
+   "where": "Q2 2026 earnings call",
+   "date": "2026-07-30",
+   "text": "The effect of the SNAP rules was slightly better than planned. Texas and Florida, the largest states, were at the low end."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 2,
+   "who": "CFO Dave Hulays",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-10-29",
+   "text": "Unit declines eased in nearly half of the chocolate brands compared with the first half. Hershey is using pack sizes and targeted promotions instead of broad price cuts."
+  },
+  {
+   "side": "against",
+   "from": "sellside",
+   "point": 2,
+   "who": "Evercore ISI",
+   "where": "Target raised to $255, later $225 with an Outperform rating",
+   "date": "2026-03-20",
+   "text": "Expected stable prices in 2027 as cocoa gets cheaper, with EPS of $10.24. My FY28 number is $8.97."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 3,
+   "who": "CEO Kirk Tanner",
+   "where": "Investor day",
+   "date": "2026-03-31",
+   "text": "The return to classic recipes touches less than 3% of Reese's products and needs only small investments."
+  },
+  {
+   "side": "against",
+   "from": "management",
+   "point": 3,
+   "who": "CFO Dave Hulays",
+   "where": "Q3 2026 earnings call",
+   "date": "2026-10-29",
+   "text": "The cocoa surplus is at a record 500,000 to 600,000 metric tons, so he has a clear view of lower costs in 2027. Gross margin should improve again in 2027, with the mid-40s as the longer goal."
+  }
+ ]
+}
